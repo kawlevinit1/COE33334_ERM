@@ -1,0 +1,340 @@
+(function () {
+  const surveyContainer = document.getElementById("surveyContainer");
+  const riskMatrixTable = document.getElementById("riskMatrixTable");
+ 
+  const BLUE = "#0d6efd";
+  const LIGHT_RED = "#f8d7da";
+ 
+  /* ================== UiPath helpers ================== */
+  function readVar(name) {
+    return App?.getVariable?.(name) ??
+      UiPathApp?.getValue?.(name) ??
+      window[name];
+  }
+ 
+  function writeVar(name, value) {
+    const json = JSON.stringify(value);
+    App?.setVariable?.(name, json) ??
+      UiPathApp?.setValue?.(name, json) ??
+      (window[name] = json);
+  }
+ 
+  function parse(raw) {
+    if (!raw) return [];
+    return typeof raw === "string" ? JSON.parse(raw) : raw;
+  }
+ 
+  function cleanKeys(obj) {
+    const clean = {};
+    Object.keys(obj).forEach(k => clean[k.trim()] = obj[k]);
+    return clean;
+  }
+ 
+  function normalizeText(val) {
+    return (val || "").replace(/\u200B|\u00A0/g, "").trim();
+  }
+ 
+  /* ================== Button Color Logic ================== */
+  function updateAnswerBtnColor(btn, value) {
+    if (normalizeText(value) === "") {
+      btn.style.backgroundColor = LIGHT_RED;
+      btn.style.color = "#000";
+    } else {
+      btn.style.backgroundColor = BLUE;
+      btn.style.color = "#fff";
+    }
+  }
+ 
+  function applyBlue(btn) {
+    btn.style.backgroundColor = BLUE;
+    btn.style.color = "#fff";
+  }
+ 
+  /* ================== Survey Rendering ================== */
+  async function renderSurvey(data) {
+    surveyContainer.innerHTML = "";
+ 
+    const fullName = await readVar("FullName");
+    data = (data || []).map(cleanKeys);
+ 
+    const renderData = data.filter(item =>
+      normalizeText(item.Question) !== ""
+    );
+ 
+    if (!renderData.length) {
+      alert(`Details for ${fullName || "this user"} are not available.`);
+      return;
+    }
+ 
+    renderData.forEach((item) => {
+      const card = document.createElement("div");
+      card.className = "question-container";
+ 
+      const qText = document.createElement("div");
+      qText.className = "question-text";
+      qText.textContent = item.Question;
+ 
+      const divider = document.createElement("div");
+      divider.className = "question-divider";
+ 
+      const actions = document.createElement("div");
+      actions.className = "question-actions";
+ 
+      const answerBtn = document.createElement("button");
+      answerBtn.className = "answer-btn";
+      answerBtn.textContent = "Answer";
+      updateAnswerBtnColor(answerBtn, item.Answer);
+ 
+      const naBtn = document.createElement("button");
+      naBtn.className = "na-btn";
+      naBtn.textContent = "NA";
+      applyBlue(naBtn);
+ 
+      actions.append(answerBtn, naBtn);
+ 
+      const textarea = document.createElement("textarea");
+      textarea.className = "change-answer-input";
+      textarea.placeholder = "Type your answer here...";
+      textarea.value = item.Answer || "";
+ 
+      textarea.addEventListener("input", () => {
+        const index = data.indexOf(item);
+        data[index].Answer = textarea.value;
+        writeVar("tempSurveyDataJson", data);
+        updateAnswerBtnColor(answerBtn, textarea.value);
+        const temp = readVar("tempSurveyDataJson");
+        console.log(temp)
+      });
+ 
+      const submitBtn = document.createElement("button");
+      submitBtn.className = "action-btn";
+      submitBtn.textContent = "Submit";
+      applyBlue(submitBtn);
+ 
+      card.append(qText, divider, actions, textarea, submitBtn);
+      surveyContainer.append(card);
+ 
+      answerBtn.onclick = () => {
+        textarea.style.display = "block";
+        submitBtn.style.display = "inline-block";
+        textarea.focus();
+      };
+ 
+      naBtn.onclick = () => {
+        textarea.style.display = "block";
+        submitBtn.style.display = "inline-block";
+        textarea.value = "Not applicable for me.";
+ 
+        const index = data.indexOf(item);
+        data[index].Answer = "Not applicable for me.";
+        writeVar("tempSurveyDataJson", data);
+        updateAnswerBtnColor(answerBtn, "Not Applicable for me");
+ 
+        textarea.focus();
+      };
+ 
+      submitBtn.onclick = () => {
+        if (!normalizeText(textarea.value)) {
+          alert("Answer is required");
+          return;
+        }
+ 
+        const index = data.indexOf(item);
+        data[index].Answer = textarea.value.trim();
+        writeVar("tempSurveyDataJson", data);
+        updateAnswerBtnColor(answerBtn, textarea.value);
+ 
+        textarea.style.display = "none";
+        submitBtn.style.display = "none";
+      };
+    });
+  }
+ 
+  /* ================== Risk Matrix ================== */
+  function normalizeRow(row) {
+    const clean = {};
+    Object.keys(row).forEach(k => {
+      const key = k.replace(/\u200B|\u00A0/g, "").trim();
+      clean[key] = row[k];
+    });
+    return clean;
+  }
+ 
+  function renderRiskTable(data) {
+  if (!riskMatrixTable) return;
+
+  riskMatrixTable.innerHTML = "";
+
+  const headers = ["#", "Risk Pillar", "Risk Title", "Risk Description"];
+
+  let html =
+    "<thead><tr>" +
+      headers.map(h => `<th>${h}</th>`).join("") +
+    "</tr></thead><tbody>";
+
+    (data || []).forEach((row, i) => {
+      html += `
+        <tr>
+          <td>${row["Column A"] || i + 1}</td>
+          <td>${row["Column B"] || ""}</td>
+          <td>${row["Column C"] || ""}</td>
+          <td>${row["Column D"] || ""}</td>
+        </tr>`;
+    });
+
+    html += "</tbody>";
+    riskMatrixTable.innerHTML = html;
+  }
+
+ 
+  async function loadRiskMatrix() {
+    const raw = await readVar("RiskMatrixJson");
+    renderRiskTable(parse(raw));
+  }
+
+/* ========== CONSOLIDATED COMMENTS =============== */
+function renderConsolidatedComments(data) {
+  const table = document.getElementById("consolidatedCommentsTable");
+  if (!table) return;
+
+  table.innerHTML = "";
+
+  const headers = ["No", "Category", "Question", "Consolidated Comment"];
+
+  let html =
+    "<thead><tr>" +
+      headers.map(h => `<th>${h}</th>`).join("") +
+    "</tr></thead><tbody>";
+
+  (data || []).forEach((row, i) => {
+    html += `
+      <tr>
+        <td>${i + 1}</td>
+        <td>${row["Category"] || ""}</td>
+        <td>${row["Question"] || ""}</td>
+        <td>${row["Cosolidated Comment"] || ""}</td>
+      </tr>`;
+  });
+
+  html += "</tbody>";
+  table.innerHTML = html;
+}
+
+async function loadConsolidatedComments() {
+  const raw = await readVar("ConsolidatedCommentsJson");
+  renderConsolidatedComments(parse(raw));
+}
+
+ 
+  /* ================== MODAL LOGIC ================== */
+  const modal = document.getElementById("ermModalOverlay");
+  const instructionsPanel = document.getElementById("instructionsPanel");
+  const riskPanel = document.getElementById("riskMatrixPanel");
+  const consolidatedCommentsPanel =
+  document.getElementById("consolidatedCommentsPanel");
+  const modalTitle = document.getElementById("ermModalTitle");
+ 
+  document.getElementById("btnInstructions").onclick = () => {
+    modal.classList.remove("hidden");
+    instructionsPanel.classList.remove("hidden");
+    riskPanel.classList.add("hidden");
+    consolidatedCommentsPanel.classList.add("hidden");
+    modalTitle.innerText = "Survey Instructions";
+  };
+ 
+  document.getElementById("btnRiskMatrix").onclick = async () => {
+    modal.classList.remove("hidden");
+    instructionsPanel.classList.add("hidden");
+    consolidatedCommentsPanel.classList.add("hidden");
+    riskPanel.classList.remove("hidden");
+    modalTitle.innerText = "ERM Risk Matrix";
+  await loadRiskMatrix();
+
+  };
+ 
+  document.getElementById("btnConsolidatedComments").onclick = async () => {
+  modal.classList.remove("hidden");
+  instructionsPanel.classList.add("hidden");
+  riskPanel.classList.add("hidden");
+  consolidatedCommentsPanel.classList.remove("hidden");  
+  modalTitle.innerText = "Consolidated Comments";
+  await loadConsolidatedComments();              
+
+};
+
+  document.getElementById("ermModalBack").onclick =
+    document.getElementById("ermModalClose").onclick = () => {
+      modal.classList.add("hidden");
+    };
+ 
+  /* ================== INIT ================== */
+  async function init() {
+    const rawSurvey = await readVar("tempSurveyDataJson");
+    renderSurvey(parse(rawSurvey));
+  }
+ 
+  init();
+ 
+  /* ================== UiPath change listener ================== */
+  if (typeof UiPathApp !== "undefined" && typeof UiPathApp.onValueChanged === "function") {
+    UiPathApp.onValueChanged("ServeyDataJson", async function () {
+      try {
+        const tempRaw = await readVar("tempSurveyDataJson");
+        renderSurvey(parse(tempRaw));
+      } catch (e) {
+        console.error("onValueChanged trigger error", e);
+      }
+    });
+  }
+ 
+  /* ================== Polling fallback ================== */
+  (function setupPolling() {
+    let lastSerialized = null;
+    const POLL_INTERVAL = 800;
+ 
+    async function check() {
+      try {
+        const surveyRaw = await readVar("ServeyDataJson");
+        const serialized = typeof surveyRaw === "string"
+          ? surveyRaw
+          : JSON.stringify(surveyRaw || "");
+ 
+        if (serialized !== lastSerialized) {
+          lastSerialized = serialized;
+          const tempRaw = await readVar("tempSurveyDataJson");
+          renderSurvey(parse(tempRaw));
+        }
+      } catch (e) {
+        console.debug("poll trigger error", e);
+      }
+    }
+ 
+    check();
+    setInterval(check, POLL_INTERVAL);
+  })();
+ 
+})();  
+ 
+ 
+/* ================== Bubble Hide ================== */
+(function enableIframeBubbleHide() {
+  const bubble = document.getElementById("aiHelperBubble");
+  const overlay = document.getElementById("aiOverlay");
+  const iframe = document.getElementById("aiChatFrame");
+  if (!bubble || !overlay || !iframe) return;
+ 
+  function hideBubble() {
+    bubble.classList.add("hide");
+    setTimeout(() => {
+      bubble.remove();
+      overlay.remove();
+    }, 450);
+  }
+ 
+  overlay.addEventListener("click", hideBubble);
+  overlay.addEventListener("mousedown", hideBubble);
+  overlay.addEventListener("touchstart", hideBubble);
+  iframe.addEventListener("mouseenter", hideBubble);
+})();
+ 
+ 

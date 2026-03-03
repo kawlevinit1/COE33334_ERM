@@ -1,0 +1,811 @@
+Received: from AS8PR02MB9790.eurprd02.prod.outlook.com (2603:10a6:20b:61d::8)
+ by AS8PR02MB9259.eurprd02.prod.outlook.com with HTTPS; Mon, 10 Nov 2025
+ 06:02:14 +0000
+Received: from DU2P250CA0027.EURP250.PROD.OUTLOOK.COM (2603:10a6:10:231::32)
+ by AS8PR02MB9790.eurprd02.prod.outlook.com (2603:10a6:20b:61d::8) with
+ Microsoft SMTP Server (version=TLS1_2,
+ cipher=TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384) id 15.20.9298.16; Mon, 10 Nov
+ 2025 06:02:10 +0000
+Received: from DU2PEPF00028D10.eurprd03.prod.outlook.com
+ (2603:10a6:10:231:cafe::cd) by DU2P250CA0027.outlook.office365.com
+ (2603:10a6:10:231::32) with Microsoft SMTP Server (version=TLS1_3,
+ cipher=TLS_AES_256_GCM_SHA384) id 15.20.9298.16 via Frontend Transport; Mon,
+ 10 Nov 2025 06:02:10 +0000
+Authentication-Results: spf=pass (sender IP is 34.195.213.167)
+ smtp.mailfrom=visualcompliance.com; dkim=pass (signature was verified)
+ header.d=visualcompliance.com;dmarc=pass action=none
+ header.from=visualcompliance.com;compauth=pass reason=100
+Received-SPF: Pass (protection.outlook.com: domain of visualcompliance.com
+ designates 34.195.213.167 as permitted sender)
+ receiver=protection.outlook.com; client-ip=34.195.213.167;
+ helo=mail.visualcompliance.com; pr=C
+Received: from mail.visualcompliance.com (34.195.213.167) by
+ DU2PEPF00028D10.mail.protection.outlook.com (10.167.242.24) with Microsoft
+ SMTP Server (version=TLS1_3, cipher=TLS_AES_256_GCM_SHA384) id 15.20.9298.6
+ via Frontend Transport; Mon, 10 Nov 2025 06:02:09 +0000
+From: report@visualcompliance.com
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/simple; d=visualcompliance.com;
+	s=s2; t=1762754528; bh=GDbyn4igvsBnthNbQQ6028UEA0krxmEZ6cmhM3pNJWY=;
+	h=From:Date:Subject:To;
+	b=TUvhu3ji6icjAzL3bT7QhxX1r0cktMzlY8/TL4c6ThM62Xf+ig9gaTnOAj4UqrXyE
+	 K9mpnzZ9Cl5ZFjB04hdY4xyZ+uQn/4k7Rrwc7rdCmboey4ZkRU2nvnIPvm/MIDeulf
+	 Ip0MryGLV7DRiku6ONtdAnN54mdT3Rn5oHHXIUrx6Ml0RwXezU96M8Dzt3v12M2jzL
+	 VQIbHKfHN+clluJixbOkf6A3qrsOIo2EbayzGqM3+hK9vlMxePbIjCpAG5Cv3PZJQr
+	 lHL40EfoilfcDMmS/otbXwgo2jMddsKWj9vuJIyktvQr+nV/AwoSBy0hrNX1Pux45P
+	 AWxrt0cYUSyWg==
+Date: Mon, 10 Nov 2025 06:02:08 +0000
+Subject: RPS Escalated Email Notice - Yellow Alert
+Message-ID: <D9HQIK1RORU4.Q7S1HO73UZNF@webprod05>
+To: exportcontrol@uipath.com
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+Return-Path: report@visualcompliance.com
+X-MS-Exchange-Organization-ExpirationStartTime: 10 Nov 2025 06:02:10.0368
+ (UTC)
+X-MS-Exchange-Organization-ExpirationStartTimeReason: OriginalSubmit
+X-MS-Exchange-Organization-ExpirationInterval: 1:00:00:00.0000000
+X-MS-Exchange-Organization-ExpirationIntervalReason: OriginalSubmit
+X-MS-Exchange-Organization-Network-Message-Id: c54b25ab-cf9c-49de-7e37-08de201eaf99
+X-EOPAttributedMessage: 0
+X-EOPTenantAttributedMessage: d8353d2a-b153-4d17-8827-902c51f72357:0
+X-MS-Exchange-Organization-MessageDirectionality: Incoming
+X-MS-PublicTrafficType: Email
+X-MS-TrafficTypeDiagnostic: DU2PEPF00028D10:EE_|AS8PR02MB9790:EE_|AS8PR02MB9259:EE_
+X-MS-Exchange-Organization-AuthSource: DU2PEPF00028D10.eurprd03.prod.outlook.com
+X-MS-Exchange-Organization-AuthAs: Anonymous
+X-MS-Office365-Filtering-Correlation-Id: c54b25ab-cf9c-49de-7e37-08de201eaf99
+X-MS-Exchange-AtpMessageProperties: SA|SL
+X-MS-Exchange-Organization-SCL: 1
+X-Microsoft-Antispam: BCL:2;ARA:13230040|13102899012|12012899012|3072899012|2092899012|3092899012|5062899012|8096899003|13003099007;
+X-Forefront-Antispam-Report: CIP:34.195.213.167;CTRY:US;LANG:en;SCL:1;SRV:;IPV:NLI;SFV:NSPM;H:mail.visualcompliance.com;PTR:mail.visualcompliance.com;CAT:NONE;SFS:(13230040)(13102899012)(12012899012)(3072899012)(2092899012)(3092899012)(5062899012)(8096899003)(13003099007);DIR:INB;
+X-MS-Exchange-CrossTenant-OriginalArrivalTime: 10 Nov 2025 06:02:09.8521
+ (UTC)
+X-MS-Exchange-CrossTenant-Network-Message-Id: c54b25ab-cf9c-49de-7e37-08de201eaf99
+X-MS-Exchange-CrossTenant-Id: d8353d2a-b153-4d17-8827-902c51f72357
+X-MS-Exchange-CrossTenant-AuthSource: DU2PEPF00028D10.eurprd03.prod.outlook.com
+X-MS-Exchange-CrossTenant-AuthAs: Anonymous
+X-MS-Exchange-CrossTenant-FromEntityHeader: Internet
+X-MS-Exchange-Transport-CrossTenantHeadersStamped: AS8PR02MB9790
+X-MS-Exchange-Transport-EndToEndLatency: 00:00:04.2739767
+X-MS-Exchange-Processed-By-BccFoldering: 15.20.9298.012
+X-Microsoft-Antispam-Mailbox-Delivery:
+	ucf:0;jmr:0;auth:0;dest:I;ENG:(910005)(944506478)(944626604)(920097)(930097)(140003)(1420198);
+X-Microsoft-Antispam-Message-Info:
+	=?windows-1256?Q?NfA4VVNkQOGLk02ue1PCuXmhu8AAhIAVd2/8oFhSvoIqusV/Vfocowdi?=
+ =?windows-1256?Q?/fBcxCVOZFhg1DOTe7wM2YSXA0EJuroH+37ypvOXXHm8n2Yi1SaRgNcs?=
+ =?windows-1256?Q?7atZFyNU2BoTiziU0eszPLgP0zWrE2Uvl5wmzHQnN0wy7/fqT09/ldaQ?=
+ =?windows-1256?Q?/N/ve/8pUeqe5gweBe72b6np8yJzUcgTK2KCCTHwbN0WZe1vEh3fuAhN?=
+ =?windows-1256?Q?cCIPchOVwiFf3BDtlHYKV4TXy1Flr4HL4tw5GNN7n5He2rTB5xhTFb30?=
+ =?windows-1256?Q?sA+s2m+/yGKKQNQe4KzLjHyW5mhgyZgxJf4FMsIV3Mwztj8L/WgmYcWY?=
+ =?windows-1256?Q?BA5RMWacHcBUA/HzYO9SNulN+loBuuNFhP20z396uerwo9YdZNhnWhLP?=
+ =?windows-1256?Q?dPmWM4SEhGqIIBZg1omVFxLfSvL9rWhCEZIIzVTyySd5q750JjCVzp3y?=
+ =?windows-1256?Q?/TjstBCv55SeCsWuVgxBbnwLobOS1TQCkEz6bfNCRH+CxGPf4DFYi2cR?=
+ =?windows-1256?Q?ii0el+mxPwtQ8Yl4vEuvagP7lJNze5VloWjTDIVxc1KyAX1v38UiXPzC?=
+ =?windows-1256?Q?tr3BluYBCnkddLrAKxJ9Qsk3QFjPV4tPrtJ1Nda2EysVdvLpzwnau/yP?=
+ =?windows-1256?Q?+qypRVxvjd0H70d7MtVtUvolXbINNxvXYi+ET317yR2lV30vaLjZzFl6?=
+ =?windows-1256?Q?yqOK8r4Cf3KWOxLIEBmMED5oiRyxE+MTW5zNrSnrdaWH023IA2dRWKVD?=
+ =?windows-1256?Q?mDk4IrM8RQIxWyXV4aq2k3Msly/CNXEDSQRb7/HoHsExElDdwLOgFWct?=
+ =?windows-1256?Q?phD3Rw//GG9Lk5bfjBxFtKFYbcRSRDqjhwGSiSQ06f0rT5RtMW2ERY9u?=
+ =?windows-1256?Q?YWHq6S12Gbfmn6PIumV1YYe2OJgCuzXEOXsHqfI35qI0ixqtoAm7uA0K?=
+ =?windows-1256?Q?sCAePRhbb7J7FGWlQ7eNJcXtmHBZJXsx/cCJ+X50lbURn/XjEuh7Rgex?=
+ =?windows-1256?Q?SbuEnBhscDXdK2P6G+10UYvGRVCf+yXKaGK1LlWa/4L8nQCMUhbErViZ?=
+ =?windows-1256?Q?b22nw5kWNwOv/NBjskcSLmQMwgjHJbBvGsi0+uBBX3L350/+by4bfrTN?=
+ =?windows-1256?Q?Lsce37UEiuUOgKckt65aknxxpsjXzwStEY9kaWkg0DX7DmnB7cxnEmfj?=
+ =?windows-1256?Q?Uu2Ev08BeyZ5V3vZLARQczrji9xvFLOVGqkZCZpv3SqBjLb1a9KLgdL/?=
+ =?windows-1256?Q?pjSdFNqC3PeRYMGilfGr5Hcz4Uj+vwTtCXHswaKzA07dZq3rjcLAkivD?=
+ =?windows-1256?Q?O6uG5gsO0c00dLgzwWLW0p9K/VvDYBQdkyta408VYKL4h3mKsDroOXmE?=
+ =?windows-1256?Q?o54/HeyL8hbb8PambPZnT3Sw4DuCyo50qWoSkjMU6OokzMf2BZGCusp2?=
+ =?windows-1256?Q?H5Ya6bpmh3b0LnE6jki1qg+2kpzpGycPFVFHWxQYu3wEeHIPSR1FiOHI?=
+ =?windows-1256?Q?X21jNwbfc6rX15Tl8pvqWrn9HsgKu4qWqy3AmdwD3rQKC+HAznULlnPY?=
+ =?windows-1256?Q?m+Cm72Kkv4JlEk16LIO5AfgTIBeuOxytyVZWP2l+o8h1vpcl2sH3xtz0?=
+ =?windows-1256?Q?6+eY/2xMfJW957ABe3IqXvhb9UX+5VbpTmaGhI56o1ukYGHPtWwyDSbn?=
+ =?windows-1256?Q?Gk2VahK2NcjxtbgdpONBYUL6bFg1sJIT+whm0dtn4NBqhyNvSUaJ2C8d?=
+ =?windows-1256?Q?Z1lk64TlZrJM/y43YsEwRlBdq2JzCko6CBbUNJKkJmZ9OOaWbJ418DiE?=
+ =?windows-1256?Q?X4fiiogAEtPnYpP+byL88HGkmfm0gX+s31GSJn3QqG+fW+1rfPEk1bMs?=
+ =?windows-1256?Q?7bug/IH6zQEumM+F8C56n6LcOp9jgC7BYngcrZgRi2+3sscK4Xti8o15?=
+ =?windows-1256?Q?1ASF+PQy4nvTNXQhN51seJ+bATVAnBMlNU5zVG5Ttg0XpkFLM3qqLiuZ?=
+ =?windows-1256?Q?8VGIst4MSVW9WsH6RfSlYSBcRZHQL9Vpg7n4ZQFHE9myfMZMpNnw00+I?=
+ =?windows-1256?Q?FP5VjGFwcVM76GMauEiv3H6Y3pI3lnqrlwHiKCJ+ENYiUW5XQSlVwSIW?=
+ =?windows-1256?Q?d0QHKzPNOu2uq1h1XIh3cX2rhvH14xtuaGr0qtxqcgva4fIxe9+SXMPN?=
+ =?windows-1256?Q?I/84SSDcXc7FuMqCENUg82n9Av8jbidLWWIHDohS2uRb8FkUzd7GXz8z?=
+ =?windows-1256?Q?CU/ObQG7cYpTyLwBQnEObhDiR5geGDWcmjBVIHHLCwB/NI/k8Ga3WXkr?=
+ =?windows-1256?Q?tv4eznsPq6sZtj6JIibzZY+LsS7BguwXaS87MDmr3cSJWOnGPCLdwg/j?=
+ =?windows-1256?Q?WZJ7SXfjSQiVTVfyKNGTR73ZaBThiSu62SkJ7PGxGP/fGNXl1rx/nTxK?=
+ =?windows-1256?Q?04UkVid5MZ9DnRgDXWXg1yCyD11yVewLsbEZYLZ9Nm912VytfGS++Bbv?=
+ =?windows-1256?Q?34KwOu9AW54bnozu8BZ1T42YFWEuXq2Ev0Uzc4e47vs9XUg+BAHbcmQj?=
+ =?windows-1256?Q?4X/gNDxupjnFQQa/qg7QA/fsGFb4I3fXAnuZ8doRByQ9jZ5a84BCq67V?=
+ =?windows-1256?Q?hnsBu3dIEC5Ix/IvSGHcHL5dWhNRux9oMqrtOATL8mXMRs/EiN08XFcl?=
+ =?windows-1256?Q?i9bdi8UzgySsFSjk6hQyoRuOZN56ivhMEkhI1SU1hp9HYCwTPoGO4DSb?=
+ =?windows-1256?Q?DNlg0/maXdpOgxANXXmIkxjN3qjA43gH6V3JFGSvmMniV4PT+RiP5T+E?=
+ =?windows-1256?Q?URX+0v+v07C80vHHlxzio6FjyOFK9VeA4X7R+89gyM7SYrxpy/JQE04n?=
+ =?windows-1256?Q?vHwLIQEm7CUywRktwWKMYSyTJ+KtiYpg5i8t3jIjo39l5b9+FQ9GqavF?=
+ =?windows-1256?Q?332ltV4/AR7zIaGnXC8zzeCuWvF/ko6g0acjv6dGFHtLLpvmXB848xqW?=
+ =?windows-1256?Q?6BekMe+lEUd0CpPj04ZzcFqGIkMfD0FaaJpkjaccOh2DuuoxOJ4OXzW/?=
+ =?windows-1256?Q?0wfBEn8/LK0vQu7lE2qxqA8hC6qjjNfjEWxxgwU4dWQlkdm4Xq1hrvZ8?=
+ =?windows-1256?Q?e6R9B15kyMG4dsyxRN1cLiMKiCmJftLWfRt3sDxGeAF7gZMSj7WPkJfQ?=
+ =?windows-1256?Q?m7tHezTSH6OR3JX/olemUs3Sq7NgO9X7?=
+MIME-Version: 1.0
+
+<!DOCTYPE html public "-//w3c//dtd html 4.0 transitional//en"><html><head>
+<meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3Dutf-8"><t=
+itle>Visual Compliance Mail Report</title>
+		</head>
+		<body bgcolor=3D"#FFFFFF">
+			<table border=3D"0" cellpadding=3D"3" cellspacing=3D"3" name=3D"NoRecord=
+s" width=3D"800">
+				<tr>
+					<td colspan=3D"2">
+						<table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%=
+">
+							<tr>
+								<td align=3D"left" valign=3D"bottom"><font style=3D"font-size:12px;=
+ font-family:Verdana, Arial, Helvetica, sans-serif; color:#9F001E;"><b>RPS =
+ESCALATED NOTICE - YELLOW ALERT</b></font></td>
+								<td align=3D"right"></td>
+							</tr>
+							<tr>
+								<td colspan=3D"2">&nbsp;<br>&nbsp;</td>
+							</tr>
+							<tr>
+								<td colspan=3D"2" style=3D"border-bottom:1pt solid black;height:2px=
+;">
+									<div style=3D"width:100%;height:2px;border-bottom:1px solid #9F001=
+E"></div>
+								</td>
+							</tr>
+							<tr>
+								<td colspan=3D"2">&nbsp;<br>&nbsp;</td>
+							</tr>
+						</table>
+					</td>
+				</tr>
+			=09
+				<tr>
+					<td align=3D"left" valign=3D"top" width=3D"155">=20
+						<p><font style=3D"font-size:12px; font-family:Verdana, Arial, Helveti=
+ca, sans-serif; color:#000066;"><b>Performed by:</b></font></p>
+					</td>
+					<td align=3D"left">=20
+						<p><font style=3D"font-size:12px; font-family:Verdana, Arial, Helveti=
+ca, sans-serif;">A Visual Compliance Restricted Party Screening search [EIM=
+UIPATH] at UIPATH,[UIPATH] (7QBY3)</font></p>
+					</td>
+				</tr>
+				<tr>
+					<td align=3D"left" valign=3D"top" width=3D"155">=20
+						<p><font style=3D"font-size:12px; font-family:Verdana, Arial, Helveti=
+ca, sans-serif; color:#000066;"><b>Attention:</b></font></p>
+					</td>
+					<td align=3D"left">=20
+						<p><font style=3D"font-size:12px; font-family:Verdana, Arial, Helveti=
+ca, sans-serif;">EIM SCREENING </font></p>
+					</td>
+				</tr>
+				<tr>
+					<td valign=3D"top">=20
+						<p><font style=3D"font-size:12px; font-family:Verdana, Arial, Helveti=
+ca, sans-serif; color:#000066;"><b>Search criteria:</b></font></p>
+					</td>
+					<td align=3D"left">=20
+						<table border=3D"0" cellpadding=3D"2" cellspacing=3D"2" name=3D"Recor=
+ds" width=3D"500">=20
+							<tr>
+								<td width=3D"20%"><p><font style=3D"font-size:12px; font-family:Ver=
+dana, Arial, Helvetica, sans-serif; color:#000066;"><i>Name:</i></font></td=
+>
+								<td><p><font style=3D"font-size:12px; font-family:Verdana, Arial, H=
+elvetica, sans-serif;"><b></b></font></p></td>
+							</tr>
+							<tr>
+								<td><p><font style=3D"font-size:12px; font-family:Verdana, Arial, H=
+elvetica, sans-serif; color:#000066;"><i>Company:</i></font></td>
+								<td><p><font style=3D"font-size:12px; font-family:Verdana, Arial, H=
+elvetica, sans-serif;">ZEIN Co., Ltd. [ZEIN]</font></p></td>
+							</tr>
+							<tr>
+								<td><p><font style=3D"font-size:12px; font-family:Verdana, Arial, H=
+elvetica, sans-serif; color:#000066;"><i>Address:</i></font></td>
+								<td><p><font style=3D"font-size:12px; font-family:Verdana, Arial, H=
+elvetica, sans-serif;"></font></p></td>
+							</tr>
+							<tr>
+								<td><p><font style=3D"font-size:12px; font-family:Verdana, Arial, H=
+elvetica, sans-serif; color:#000066;"><i>City:</i></font></td>
+								<td><p><font style=3D"font-size:12px; font-family:Verdana, Arial, H=
+elvetica, sans-serif;"></font></p></td>
+							</tr>
+							<tr>
+								<td><p><font style=3D"font-size:12px; font-family:Verdana, Arial, H=
+elvetica, sans-serif; color:#000066;"><i>State:</i></font></td>
+								<td><p><font style=3D"font-size:12px; font-family:Verdana, Arial, H=
+elvetica, sans-serif;"></font></p></td>
+							</tr>
+							<tr>
+								<td><p><font style=3D"font-size:12px; font-family:Verdana, Arial, H=
+elvetica, sans-serif; color:#000066;"><i>Country:</i></font></td>
+								<td><p><font style=3D"font-size:12px; font-family:Verdana, Arial, H=
+elvetica, sans-serif;">Japan [JP]</font></p></td>
+							</tr></div>
+						</table>
+					</td>
+				</tr>
+				<tr>
+					<td align=3D"left" valign=3D"top"> <p><font style=3D"font-size:12px; f=
+ont-family:Verdana, Arial, Helvetica, sans-serif; color:#000066;"><b>Search=
+ type:</b></font></p></td>
+					<td align=3D"left">=20
+						<p><font style=3D"font-size:12px; font-family:Verdana, Arial, Helveti=
+ca, sans-serif;"><b>Exact</b> matches, which returned <b>17</b> results<br>=
+  Stemming on, Thesaurus off, Field Specific on, Business words removal<br>=
+ [Export, Sanction, GSA, Police, PEP, International data groups]</font></p>=
+</td>
+				</tr>
+				<tr>
+					<td align=3D"left"> <p><font style=3D"font-size:12px; font-family:Verd=
+ana, Arial, Helvetica, sans-serif; color:#000066;"><b>Date of search:</b></=
+font></p></td>
+					<td align=3D"left"> <p><font style=3D"font-size:12px; font-family:Verd=
+ana, Arial, Helvetica, sans-serif;"><b>Mon, Nov 10,2025</b></font></p></td>
+				</tr>
+				<tr>
+					<td align=3D"left"> <p><font style=3D"font-size:12px; font-family:Verd=
+ana, Arial, Helvetica, sans-serif; color:#000066;"><b>Time of search:</b></=
+font></p></td>
+					<td> <p><font style=3D"font-size:12px; font-family:Verdana, Arial, Hel=
+vetica, sans-serif;"><b>6:02 AM Coordinated Universal Time</b></font></p></=
+td>
+				</tr>
+				<tr>
+					<td align=3D"left"> <p><font style=3D"font-size:12px; font-family:Verd=
+ana, Arial, Helvetica, sans-serif; color:#000066;"><b>Alert Type:</b></font=
+></p></td>
+					<td> <p><font style=3D"font-size:12px; font-family:Verdana, Arial, Hel=
+vetica, sans-serif;"><b>Yellow</b></font></p></td>
+				</tr>
+				<tr>
+					<td align=3D"left"> <p><font style=3D"font-size:12px; font-family:Verd=
+ana, Arial, Helvetica, sans-serif; color:#000066;"><b>Comments:</b></font><=
+/p></td>
+					<td> <p><font style=3D"font-size:12px; font-family:Verdana, Arial, Hel=
+vetica, sans-serif;"><b>https://uipath.coupahost.com/supplier_information/e=
+asy_form_responses/27272</b></font></p></td>
+				</tr>
+				<tr>
+					<td align=3D"left" valign=3D"top"> <p><font style=3D"font-size:12px; f=
+ont-family:Verdana, Arial, Helvetica, sans-serif; color:#000066;"><b>Countr=
+y Notes:</b></font></p></td>
+					<td align=3D"left"> <p><font style=3D"font-size:12px; font-family:Verd=
+ana, Arial, Helvetica, sans-serif;">No Risk Country alerts.</font></p></td>
+				</tr>
+				<tr>
+					<td colspan=3D"2">
+						<table width=3D"800" bgcolor=3D"#D8D8E8" cellpadding=3D"0" cellspacin=
+g=3D"0">
+							<tr>
+								<td>
+									<table cellspacing=3D"2" cellpadding=3D"8" border=3D"0" width=3D"1=
+00%"><tr bgcolor=3D"#EEEEEE"><td width=3D"18%"><p><font style=3D"font-size:=
+12px; font-family:Verdana, Arial, Helvetica, sans-serif;"><i><b>Reference</=
+b></i></font></p></td><td width=3D"40%"><p><font style=3D"font-size:12px; f=
+ont-family:Verdana, Arial, Helvetica, sans-serif;"><i><b>Name</b></i></font=
+></p></td><td width=3D"25%"><p><font style=3D"font-size:12px; font-family:V=
+erdana, Arial, Helvetica, sans-serif;"><i><b>FRC/Notes</b></i></font></p></=
+td><td><p><font style=3D"font-size:12px; font-family:Verdana, Arial, Helvet=
+ica, sans-serif;"><i><b>Alert</b></i></font></p></td></tr><tr bgcolor=3D"#F=
+FFFFF"><td style=3D"vertical-align:top;"><p><font style=3D"font-size:12px; =
+font-family:Verdana, Arial, Helvetica, sans-serif;">SDN063157</font></p></t=
+d><td style=3D"vertical-align:top;"><p><font style=3D"font-size:12px; font-=
+family:Verdana, Arial, Helvetica, sans-serif;"><font style=3D"font-size:12p=
+x; font-family:Verdana, Arial, Helvetica, sans-serif;">PATEK, Umar</font><b=
+r><font style=3D"font-size:12px; font-family:Verdana, Arial, Helvetica, san=
+s-serif;" color=3D"5D74A0"><b> AKA  </b></font><font style=3D"font-size:12p=
+x; font-family:Verdana, Arial, Helvetica, sans-serif;">KECIL, Umar</font><b=
+r><font style=3D"font-size:12px; font-family:Verdana, Arial, Helvetica, san=
+s-serif;" color=3D"5D74A0"><b> AKA  </b></font><font style=3D"font-size:12p=
+x; font-family:Verdana, Arial, Helvetica, sans-serif;">PATEK, Omar</font><b=
+r><font style=3D"font-size:12px; font-family:Verdana, Arial, Helvetica, san=
+s-serif;" color=3D"5D74A0"><b> AKA  </b></font><font style=3D"font-size:12p=
+x; font-family:Verdana, Arial, Helvetica, sans-serif;">&quot;Al Abu Syekh A=
+l Zacky&quot;</font><br><font style=3D"font-size:12px; font-family:Verdana,=
+ Arial, Helvetica, sans-serif;" color=3D"5D74A0"><b> AKA  </b></font><font =
+style=3D"font-size:12px; font-family:Verdana, Arial, Helvetica, sans-serif;=
+">&quot;Pak Taek&quot;</font><br><font style=3D"font-size:12px; font-family=
+:Verdana, Arial, Helvetica, sans-serif;" color=3D"5D74A0"><b> AKA  </b></fo=
+nt><font style=3D"font-size:12px; font-family:Verdana, Arial, Helvetica, sa=
+ns-serif;">&quot;Pa'tek&quot;</font><br><font style=3D"font-size:12px; font=
+-family:Verdana, Arial, Helvetica, sans-serif;" color=3D"5D74A0"><b> AKA  <=
+/b></font><font style=3D"font-size:12px; font-family:Verdana, Arial, Helvet=
+ica, sans-serif;">&quot;Umangis Mike&quot;</font><br><font style=3D"font-si=
+ze:12px; font-family:Verdana, Arial, Helvetica, sans-serif;" color=3D"5D74A=
+0"><b> AKA  </b></font><font style=3D"font-size:12px; font-family:Verdana, =
+Arial, Helvetica, sans-serif;">ARSALAN, Mike</font><br><font style=3D"font-=
+size:12px; font-family:Verdana, Arial, Helvetica, sans-serif;" color=3D"5D7=
+4A0"><b> AKA  </b></font><font style=3D"font-size:12px; font-family:Verdana=
+, Arial, Helvetica, sans-serif;">BIN ZEIN, Hisyam</font><br><font style=3D"=
+font-size:12px; font-family:Verdana, Arial, Helvetica, sans-serif;" color=
+=3D"5D74A0"><b> AKA  </b></font><font style=3D"font-size:12px; font-family:=
+Verdana, Arial, Helvetica, sans-serif;">JAFAR, Anis Alawi</font><br><font s=
+tyle=3D"font-size:12px; font-family:Verdana, Arial, Helvetica, sans-serif;"=
+ color=3D"5D74A0"><b> AKA  </b></font><font style=3D"font-size:12px; font-f=
+amily:Verdana, Arial, Helvetica, sans-serif;">&quot;Patek&quot;</font><br><=
+/font></p></td><td style=3D"vertical-align:top;"><p><font style=3D"font-siz=
+e:12px; font-family:Verdana, Arial, Helvetica, sans-serif;">Nationality: ID=
+.<br>DOB: (07/20/1966) POB: (Central Java, ID).<br>DOB 20 Jul 1966; POB Cen=
+tral Java, Indonesia; nationality Indonesia [SDGT].<br><br></font></p></td>=
+<td style=3D"vertical-align:top;text-align:center;"><p><font style=3D"font-=
+size:12px; font-family:Verdana, Arial, Helvetica, sans-serif;">Yellow<br>Le=
+vel 1<br></font></p></td></tr><tr bgcolor=3D"#FFFFFF"><td style=3D"vertical=
+-align:top;"><p><font style=3D"font-size:12px; font-family:Verdana, Arial, =
+Helvetica, sans-serif;">SDN081666</font></p></td><td style=3D"vertical-alig=
+n:top;"><p><font style=3D"font-size:12px; font-family:Verdana, Arial, Helve=
+tica, sans-serif;"><font style=3D"font-size:12px; font-family:Verdana, Aria=
+l, Helvetica, sans-serif;">AL-ZEIN, Mazen Hassan</font><br><font style=3D"f=
+ont-size:12px; font-family:Verdana, Arial, Helvetica, sans-serif;" color=3D=
+"5D74A0"><b> AKA  </b></font><font style=3D"font-size:12px; font-family:Ver=
+dana, Arial, Helvetica, sans-serif;">=D8=A7=D9=84=D8=B2=D9=8A=D9=86, =D9=85=
+=D8=A7=D8=B2=D9=86 =D8=AD=D8=B3=D8=A7=D9=86</font><br><font style=3D"font-s=
+ize:12px; font-family:Verdana, Arial, Helvetica, sans-serif;" color=3D"5D74=
+A0"><b> AKA  </b></font><font style=3D"font-size:12px; font-family:Verdana,=
+ Arial, Helvetica, sans-serif;">EL ZEIN, Mazen Hassan</font><br><font style=
+=3D"font-size:12px; font-family:Verdana, Arial, Helvetica, sans-serif;" col=
+or=3D"5D74A0"><b> AKA  </b></font><font style=3D"font-size:12px; font-famil=
+y:Verdana, Arial, Helvetica, sans-serif;">&quot;AL-ZAYN, Mazin&quot;</font>=
+<br><font style=3D"font-size:12px; font-family:Verdana, Arial, Helvetica, s=
+ans-serif;" color=3D"5D74A0"><b> AKA  </b></font><font style=3D"font-size:1=
+2px; font-family:Verdana, Arial, Helvetica, sans-serif;">&quot;EL ZEIN, Maz=
+en&quot;</font><br>Dubai<br>United Arab Emirates</font></p></td><td style=
+=3D"vertical-align:top;"><p><font style=3D"font-size:12px; font-family:Verd=
+ana, Arial, Helvetica, sans-serif;">SDN List Executive Order 13224 (Terrori=
+sm).<br>Nationality: LB;.<br>DOB:(6/21/1974) POB:(Beirut, Lebanon).<br>Iden=
+tification Number ( Issued By - United Kingdom; Validity - Valid; Number - =
+178295160001;) National ID No. ( Issued By - Lebanon; Validity - Valid; Num=
+ber - 784197494718279;) Secondary sanctions risk:: section 1(b) of Executiv=
+e Order 13224, as amended by Executive Order 13886; ; Gender: Male; ; Addit=
+ional Sanctions Information -: Subject to Secondary Sanctions Pursuant to t=
+he Hizballah Financial Sanctions Regulations; ; Acting for or on behalf of:=
+ Moukalled Hassan Ahmed =D9=85=D9=82=D9=84=D8=AF =D8=AD=D8=B3=D9=86 =D8=A7=
+=D8=AD=D9=85=D8=AF; [SDGT].<br><br><i>Locations at:</i> Burj Daman Tower, A=
+partment 3406, Dubai International Financial Center, Dubai, 99573, United A=
+rab Emirates; Al Mustaqbal Street, Iris Bay Building, Apt. No. 2304, Busine=
+ss Bay, Dubai, United Arab Emirates;<br></font></p></td><td style=3D"vertic=
+al-align:top;text-align:center;"><p><font style=3D"font-size:12px; font-fam=
+ily:Verdana, Arial, Helvetica, sans-serif;">Yellow<br>Level 1<br></font></p=
+></td></tr><tr bgcolor=3D"#FFFFFF"><td style=3D"vertical-align:top;"><p><fo=
+nt style=3D"font-size:12px; font-family:Verdana, Arial, Helvetica, sans-ser=
+if;">LEIE81869</font></p></td><td style=3D"vertical-align:top;"><p><font st=
+yle=3D"font-size:12px; font-family:Verdana, Arial, Helvetica, sans-serif;">=
+<font style=3D"font-size:12px; font-family:Verdana, Arial, Helvetica, sans-=
+serif;">ZEINER, Linda K</font><br>PLANO<br>TX<br>United States</font></p></=
+td><td style=3D"vertical-align:top;"><p><font style=3D"font-size:12px; font=
+-family:Verdana, Arial, Helvetica, sans-serif;">OIG Program Exclusion Autho=
+rities: <a href=3D"https://eur02.safelinks.protection.outlook.com/?url=3Dht=
+tp%3A%2F%2Foig.hhs.gov%2Fexclusions%2Fauthorities.asp&amp;data=3D05%7C02%7C=
+exportcontrol%40uipath.com%7Cc54b25abcf9c49de7e3708de201eaf99%7Cd8353d2ab15=
+34d178827902c51f72357%7C0%7C0%7C638983513345748494%7CUnknown%7CTWFpbGZsb3d8=
+eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCI=
+sIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=3D3QdX7XqvfPd%2FWlNIoL9Dl77SNzO9zA=
+Dd2GSbHSZuQFY%3D&amp;reserved=3D0" originalsrc=3D"http://oig.hhs.gov/exclus=
+ions/authorities.asp" target=3D" blank">1128b4</a><br>D.O.B.: 1965-07-26<br=
+>IND- LIC HC SERV PRO<br>NURSE/NURSES AIDE<br><br><br><br></font></p></td><=
+td style=3D"vertical-align:top;text-align:center;"><p><font style=3D"font-s=
+ize:12px; font-family:Verdana, Arial, Helvetica, sans-serif;">Yellow<br>Lev=
+el 1<br></font></p></td></tr><tr bgcolor=3D"#FFFFFF"><td style=3D"vertical-=
+align:top;"><p><font style=3D"font-size:12px; font-family:Verdana, Arial, H=
+elvetica, sans-serif;">REL114439</font></p></td><td style=3D"vertical-align=
+:top;"><p><font style=3D"font-size:12px; font-family:Verdana, Arial, Helvet=
+ica, sans-serif;"><font style=3D"font-size:12px; font-family:Verdana, Arial=
+, Helvetica, sans-serif;">Mazen Hassan EL ZEIN</font><br>DUBAI<br>United Ar=
+ab Emirates</font></p></td><td style=3D"vertical-align:top;"><p><font style=
+=3D"font-size:12px; font-family:Verdana, Arial, Helvetica, sans-serif;">Cod=
+e: {/} Agency: TREAS-OFAC Status: Prohibition/Restriction - PII data has be=
+en masked from view<br>References: MAZEN HASSAN AL-ZEIN<br><br></font></p><=
+/td><td style=3D"vertical-align:top;text-align:center;"><p><font style=3D"f=
+ont-size:12px; font-family:Verdana, Arial, Helvetica, sans-serif;">Yellow<b=
+r>Level 1<br></font></p></td></tr><tr bgcolor=3D"#FFFFFF"><td style=3D"vert=
+ical-align:top;"><p><font style=3D"font-size:12px; font-family:Verdana, Ari=
+al, Helvetica, sans-serif;">REL112932</font></p></td><td style=3D"vertical-=
+align:top;"><p><font style=3D"font-size:12px; font-family:Verdana, Arial, H=
+elvetica, sans-serif;"><font style=3D"font-size:12px; font-family:Verdana, =
+Arial, Helvetica, sans-serif;">Mazen Hassan AL-ZEIN</font><br>DUBAI<br>Unit=
+ed Arab Emirates</font></p></td><td style=3D"vertical-align:top;"><p><font =
+style=3D"font-size:12px; font-family:Verdana, Arial, Helvetica, sans-serif;=
+">Code: {/} Agency: TREAS-OFAC Status: Prohibition/Restriction - PII data h=
+as been masked from view<br>References: MAZEN HASSAN EL ZEIN<br><br></font>=
+</p></td><td style=3D"vertical-align:top;text-align:center;"><p><font style=
+=3D"font-size:12px; font-family:Verdana, Arial, Helvetica, sans-serif;">Yel=
+low<br>Level 1<br></font></p></td></tr><tr bgcolor=3D"#FFFFFF"><td style=3D=
+"vertical-align:top;"><p><font style=3D"font-size:12px; font-family:Verdana=
+, Arial, Helvetica, sans-serif;">REL100543</font></p></td><td style=3D"vert=
+ical-align:top;"><p><font style=3D"font-size:12px; font-family:Verdana, Ari=
+al, Helvetica, sans-serif;"><font style=3D"font-size:12px; font-family:Verd=
+ana, Arial, Helvetica, sans-serif;">Mohamed EL ZEIN</font><br>BEIRUT<br>Leb=
+anon</font></p></td><td style=3D"vertical-align:top;"><p><font style=3D"fon=
+t-size:12px; font-family:Verdana, Arial, Helvetica, sans-serif;">Code: {/} =
+Agency: TREAS-OFAC Status: Prohibition/Restriction - PII data has been mask=
+ed from view<br>References: MUHAMMAD AL-ZAYN, MUHAMMAD 'ALI AL-ZAYN<br><br>=
+</font></p></td><td style=3D"vertical-align:top;text-align:center;"><p><fon=
+t style=3D"font-size:12px; font-family:Verdana, Arial, Helvetica, sans-seri=
+f;">Yellow<br>Level 1<br></font></p></td></tr><tr bgcolor=3D"#FFFFFF"><td s=
+tyle=3D"vertical-align:top;"><p><font style=3D"font-size:12px; font-family:=
+Verdana, Arial, Helvetica, sans-serif;">REL087538</font></p></td><td style=
+=3D"vertical-align:top;"><p><font style=3D"font-size:12px; font-family:Verd=
+ana, Arial, Helvetica, sans-serif;"><font style=3D"font-size:12px; font-fam=
+ily:Verdana, Arial, Helvetica, sans-serif;">Waleed Ahmed ZEIN</font><br>MOM=
+BASA<br>Kenya</font></p></td><td style=3D"vertical-align:top;"><p><font sty=
+le=3D"font-size:12px; font-family:Verdana, Arial, Helvetica, sans-serif;">C=
+ode: {/} Agency: TREAS-OFAC Status: Prohibition/Restriction - PII data has =
+been masked from view<br></font></p></td><td style=3D"vertical-align:top;te=
+xt-align:center;"><p><font style=3D"font-size:12px; font-family:Verdana, Ar=
+ial, Helvetica, sans-serif;">Yellow<br>Level 1<br></font></p></td></tr><tr =
+bgcolor=3D"#FFFFFF"><td style=3D"vertical-align:top;"><p><font style=3D"fon=
+t-size:12px; font-family:Verdana, Arial, Helvetica, sans-serif;">REL084390<=
+/font></p></td><td style=3D"vertical-align:top;"><p><font style=3D"font-siz=
+e:12px; font-family:Verdana, Arial, Helvetica, sans-serif;"><font style=3D"=
+font-size:12px; font-family:Verdana, Arial, Helvetica, sans-serif;">Linda K=
+ ZEINER</font><br>PLANO<br>TX<br>United States</font></p></td><td style=3D"=
+vertical-align:top;"><p><font style=3D"font-size:12px; font-family:Verdana,=
+ Arial, Helvetica, sans-serif;">Code: {/} Agency: HHS Status: Prohibition/R=
+estriction<br></font></p></td><td style=3D"vertical-align:top;text-align:ce=
+nter;"><p><font style=3D"font-size:12px; font-family:Verdana, Arial, Helvet=
+ica, sans-serif;">Yellow<br>Level 1<br></font></p></td></tr><tr bgcolor=3D"=
+#FFFFFF"><td style=3D"vertical-align:top;"><p><font style=3D"font-size:12px=
+; font-family:Verdana, Arial, Helvetica, sans-serif;">REL055738</font></p><=
+/td><td style=3D"vertical-align:top;"><p><font style=3D"font-size:12px; fon=
+t-family:Verdana, Arial, Helvetica, sans-serif;"><font style=3D"font-size:1=
+2px; font-family:Verdana, Arial, Helvetica, sans-serif;">Hisyam BIN ZEIN</f=
+ont><br></font></p></td><td style=3D"vertical-align:top;"><p><font style=3D=
+"font-size:12px; font-family:Verdana, Arial, Helvetica, sans-serif;">Code: =
+{03-SDGT-01/} Agency: TREAS-OFAC Status: Prohibition/Restriction - PII data=
+ has been masked from view<br>References: UMAR PATEK, OMAR PATEK, UMAR KECI=
+L, MIKE ARSALAN, ANIS ALAWI JAFAR<br><br></font></p></td><td style=3D"verti=
+cal-align:top;text-align:center;"><p><font style=3D"font-size:12px; font-fa=
+mily:Verdana, Arial, Helvetica, sans-serif;">Yellow<br>Level 1<br></font></=
+p></td></tr><tr bgcolor=3D"#FFFFFF"><td style=3D"vertical-align:top;"><p><f=
+ont style=3D"font-size:12px; font-family:Verdana, Arial, Helvetica, sans-se=
+rif;">BEC063031</font></p></td><td style=3D"vertical-align:top;"><p><font s=
+tyle=3D"font-size:12px; font-family:Verdana, Arial, Helvetica, sans-serif;"=
+><font style=3D"font-size:12px; font-family:Verdana, Arial, Helvetica, sans=
+-serif;">PATEK, Umar</font><br><font style=3D"font-size:12px; font-family:V=
+erdana, Arial, Helvetica, sans-serif;" color=3D"5D74A0"><b> AKA  </b></font=
+><font style=3D"font-size:12px; font-family:Verdana, Arial, Helvetica, sans=
+-serif;">PATEK, Omar</font><br><font style=3D"font-size:12px; font-family:V=
+erdana, Arial, Helvetica, sans-serif;" color=3D"5D74A0"><b> AKA  </b></font=
+><font style=3D"font-size:12px; font-family:Verdana, Arial, Helvetica, sans=
+-serif;">ARSALAN, Mike</font><br><font style=3D"font-size:12px; font-family=
+:Verdana, Arial, Helvetica, sans-serif;" color=3D"5D74A0"><b> AKA  </b></fo=
+nt><font style=3D"font-size:12px; font-family:Verdana, Arial, Helvetica, sa=
+ns-serif;">BIN ZEIN, Hisyam</font><br><font style=3D"font-size:12px; font-f=
+amily:Verdana, Arial, Helvetica, sans-serif;" color=3D"5D74A0"><b> AKA  </b=
+></font><font style=3D"font-size:12px; font-family:Verdana, Arial, Helvetic=
+a, sans-serif;">JAFAR, Anis Alawi</font><br><font style=3D"font-size:12px; =
+font-family:Verdana, Arial, Helvetica, sans-serif;" color=3D"5D74A0"><b> AK=
+A  </b></font><font style=3D"font-size:12px; font-family:Verdana, Arial, He=
+lvetica, sans-serif;">&quot;Pa'tek&quot;</font><br><font style=3D"font-size=
+:12px; font-family:Verdana, Arial, Helvetica, sans-serif;" color=3D"5D74A0"=
+><b> AKA  </b></font><font style=3D"font-size:12px; font-family:Verdana, Ar=
+ial, Helvetica, sans-serif;">&quot;Pak Taek&quot;</font><br><font style=3D"=
+font-size:12px; font-family:Verdana, Arial, Helvetica, sans-serif;" color=
+=3D"5D74A0"><b> AKA  </b></font><font style=3D"font-size:12px; font-family:=
+Verdana, Arial, Helvetica, sans-serif;">&quot;Umar Kecil&quot;</font><br><f=
+ont style=3D"font-size:12px; font-family:Verdana, Arial, Helvetica, sans-se=
+rif;" color=3D"5D74A0"><b> AKA  </b></font><font style=3D"font-size:12px; f=
+ont-family:Verdana, Arial, Helvetica, sans-serif;">&quot;Al Abu Syekh Al Za=
+cky&quot;</font><br><font style=3D"font-size:12px; font-family:Verdana, Ari=
+al, Helvetica, sans-serif;" color=3D"5D74A0"><b> AKA  </b></font><font styl=
+e=3D"font-size:12px; font-family:Verdana, Arial, Helvetica, sans-serif;">&q=
+uot;Umangis Mike&quot;</font><br>Indonesia</font></p></td><td style=3D"vert=
+ical-align:top;"><p><font style=3D"font-size:12px; font-family:Verdana, Ari=
+al, Helvetica, sans-serif;">Al-Qaida.<br>Nationality: ID.<br>DOB: (07/20/19=
+66)(07/20/1970) POB: (Central Java,ID).<br>Other Information: (UK Sanctions=
+ List Ref): AQD0331 (UN Ref): QDi.294. Also referred to as Pa'tek, Pak Taek=
+, Umar Kecil, Al Abu Syekh Al Zacky and Umangis Mike. (Further Identifying =
+Information): Senior member of Jemaah Islamiyah (QDe.092) involved in plann=
+ing and funding multiple terrorist attacks in the Philippines and Indonesia=
+. Provided training to Abu Sayyaf Group (QDe.001). Convicted for his role i=
+n the 2002 Bali bombings and sentenced to 20 years in prison in Jun. 2012. =
+Remains in custody in Indonesia as at May 2015. Review pursuant to Security=
+ Council resolution 2368 (2017) was concluded on 15 November 2021. Photos i=
+ncluded in INTERPOL-UN Security Council Special Notice web link: https://ww=
+w.interpol.int/en/notice/search/un/4173385.<br><br></font></p></td><td styl=
+e=3D"vertical-align:top;text-align:center;"><p><font style=3D"font-size:12p=
+x; font-family:Verdana, Arial, Helvetica, sans-serif;">Yellow<br>Level 1<br=
+></font></p></td></tr><tr bgcolor=3D"#FFFFFF"><td style=3D"vertical-align:t=
+op;"><p><font style=3D"font-size:12px; font-family:Verdana, Arial, Helvetic=
+a, sans-serif;">AFA062961</font></p></td><td style=3D"vertical-align:top;">=
+<p><font style=3D"font-size:12px; font-family:Verdana, Arial, Helvetica, sa=
+ns-serif;"><font style=3D"font-size:12px; font-family:Verdana, Arial, Helve=
+tica, sans-serif;">Umar Patek</font><br><font style=3D"font-size:12px; font=
+-family:Verdana, Arial, Helvetica, sans-serif;" color=3D"5D74A0"><b> AKA  <=
+/b></font><font style=3D"font-size:12px; font-family:Verdana, Arial, Helvet=
+ica, sans-serif;">Mike Arsalan</font><br><font style=3D"font-size:12px; fon=
+t-family:Verdana, Arial, Helvetica, sans-serif;" color=3D"5D74A0"><b> AKA  =
+</b></font><font style=3D"font-size:12px; font-family:Verdana, Arial, Helve=
+tica, sans-serif;">Hisyam Bin Zein</font><br><font style=3D"font-size:12px;=
+ font-family:Verdana, Arial, Helvetica, sans-serif;" color=3D"5D74A0"><b> A=
+KA  </b></font><font style=3D"font-size:12px; font-family:Verdana, Arial, H=
+elvetica, sans-serif;">Anis Alawi Jafar</font><br><font style=3D"font-size:=
+12px; font-family:Verdana, Arial, Helvetica, sans-serif;" color=3D"5D74A0">=
+<b> AKA  </b></font><font style=3D"font-size:12px; font-family:Verdana, Ari=
+al, Helvetica, sans-serif;">Omar Patek</font><br><font style=3D"font-size:1=
+2px; font-family:Verdana, Arial, Helvetica, sans-serif;" color=3D"5D74A0"><=
+b> AKA  </b></font><font style=3D"font-size:12px; font-family:Verdana, Aria=
+l, Helvetica, sans-serif;">Pa'tek</font><br><font style=3D"font-size:12px; =
+font-family:Verdana, Arial, Helvetica, sans-serif;" color=3D"5D74A0"><b> AK=
+A  </b></font><font style=3D"font-size:12px; font-family:Verdana, Arial, He=
+lvetica, sans-serif;">Patek</font><br><font style=3D"font-size:12px; font-f=
+amily:Verdana, Arial, Helvetica, sans-serif;" color=3D"5D74A0"><b> AKA  </b=
+></font><font style=3D"font-size:12px; font-family:Verdana, Arial, Helvetic=
+a, sans-serif;">Pak Taek</font><br><font style=3D"font-size:12px; font-fami=
+ly:Verdana, Arial, Helvetica, sans-serif;" color=3D"5D74A0"><b> AKA  </b></=
+font><font style=3D"font-size:12px; font-family:Verdana, Arial, Helvetica, =
+sans-serif;">Umar Kecil</font><br><font style=3D"font-size:12px; font-famil=
+y:Verdana, Arial, Helvetica, sans-serif;" color=3D"5D74A0"><b> AKA  </b></f=
+ont><font style=3D"font-size:12px; font-family:Verdana, Arial, Helvetica, s=
+ans-serif;">Al Abu Syekh Al Zacky</font><br><font style=3D"font-size:12px; =
+font-family:Verdana, Arial, Helvetica, sans-serif;" color=3D"5D74A0"><b> AK=
+A  </b></font><font style=3D"font-size:12px; font-family:Verdana, Arial, He=
+lvetica, sans-serif;">Umangis Mike</font><br>Indonesia</font></p></td><td s=
+tyle=3D"vertical-align:top;"><p><font style=3D"font-size:12px; font-family:=
+Verdana, Arial, Helvetica, sans-serif;">[ISIL Da'esh and Al-Qaida - 1267/19=
+89/2253 , 1267/1989/2253 (ISIL (Da'esh) and Al-Qaida)].<br>Citizen: ID;.<br=
+>DOB: (7/20/1966) POB: (Central Java, ID).<br> Listing Information: Listed =
+on 19 Jul. 2011 (amended on 23 Feb. 2012, 22 Sep. 2017).; Additional Inform=
+ation: Senior member of Jemaah Islamiyah (Qde.092) involved in planning and=
+ funding multiple terrorist attacks in the Philippines and Indonesia. Provi=
+ded training to Abu Sayyaf Group (Qde.001). Convicted for his role in the 2=
+002 Bali bombings and sentenced to 20 years in prison in Jun. 2012. Remains=
+ in custody in Indonesia as at May 2015. Photos included in . Review pursua=
+nt to Security Council resolution 2368 (2017) was concluded on 15 November =
+2021 [<a href=3D"https://eur02.safelinks.protection.outlook.com/?url=3Dhttp=
+s%3A%2F%2Fwww.interpol.int%2Fen%2Fnotice%2Fsearch%2Fun%2F4173385&amp;data=
+=3D05%7C02%7Cexportcontrol%40uipath.com%7Cc54b25abcf9c49de7e3708de201eaf99%=
+7Cd8353d2ab1534d178827902c51f72357%7C0%7C0%7C638983513345811141%7CUnknown%7=
+CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIk=
+FOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=3DjlgEK%2BT%2B8Dd9acY=
+2%2Bx89VEAWBSkjiyQap%2BBACjaGgi8%3D&amp;reserved=3D0" originalsrc=3D"https:=
+//www.interpol.int/en/notice/search/un/4173385">https://www.interpol.int/en=
+/notice/search/un/4173385</a>];.<br><br></font></p></td><td style=3D"vertic=
+al-align:top;text-align:center;"><p><font style=3D"font-size:12px; font-fam=
+ily:Verdana, Arial, Helvetica, sans-serif;">Yellow<br>Level 1<br></font></p=
+></td></tr><tr bgcolor=3D"#FFFFFF"><td style=3D"vertical-align:top;"><p><fo=
+nt style=3D"font-size:12px; font-family:Verdana, Arial, Helvetica, sans-ser=
+if;">OCI063410</font></p></td><td style=3D"vertical-align:top;"><p><font st=
+yle=3D"font-size:12px; font-family:Verdana, Arial, Helvetica, sans-serif;">=
+<font style=3D"font-size:12px; font-family:Verdana, Arial, Helvetica, sans-=
+serif;">PATEK, Umar</font><br><font style=3D"font-size:12px; font-family:Ve=
+rdana, Arial, Helvetica, sans-serif;" color=3D"5D74A0"><b> AKA  </b></font>=
+<font style=3D"font-size:12px; font-family:Verdana, Arial, Helvetica, sans-=
+serif;">PATEK, Omar</font><br><font style=3D"font-size:12px; font-family:Ve=
+rdana, Arial, Helvetica, sans-serif;" color=3D"5D74A0"><b> AKA  </b></font>=
+<font style=3D"font-size:12px; font-family:Verdana, Arial, Helvetica, sans-=
+serif;">TAEK, Pak</font><br><font style=3D"font-size:12px; font-family:Verd=
+ana, Arial, Helvetica, sans-serif;" color=3D"5D74A0"><b> AKA  </b></font><f=
+ont style=3D"font-size:12px; font-family:Verdana, Arial, Helvetica, sans-se=
+rif;">KECIL, Umar</font><br><font style=3D"font-size:12px; font-family:Verd=
+ana, Arial, Helvetica, sans-serif;" color=3D"5D74A0"><b> AKA  </b></font><f=
+ont style=3D"font-size:12px; font-family:Verdana, Arial, Helvetica, sans-se=
+rif;">AL ZACKY, Al Abu Syekh</font><br><font style=3D"font-size:12px; font-=
+family:Verdana, Arial, Helvetica, sans-serif;" color=3D"5D74A0"><b> AKA  </=
+b></font><font style=3D"font-size:12px; font-family:Verdana, Arial, Helveti=
+ca, sans-serif;">MIKE, Umangis</font><br><font style=3D"font-size:12px; fon=
+t-family:Verdana, Arial, Helvetica, sans-serif;" color=3D"5D74A0"><b> AKA  =
+</b></font><font style=3D"font-size:12px; font-family:Verdana, Arial, Helve=
+tica, sans-serif;">ARSALAN, Mike</font><br><font style=3D"font-size:12px; f=
+ont-family:Verdana, Arial, Helvetica, sans-serif;" color=3D"5D74A0"><b> AKA=
+  </b></font><font style=3D"font-size:12px; font-family:Verdana, Arial, Hel=
+vetica, sans-serif;">ZEIN, Hisyam Bin</font><br><font style=3D"font-size:12=
+px; font-family:Verdana, Arial, Helvetica, sans-serif;" color=3D"5D74A0"><b=
+> AKA  </b></font><font style=3D"font-size:12px; font-family:Verdana, Arial=
+, Helvetica, sans-serif;">JAFAR, Anis Alawi</font><br><font style=3D"font-s=
+ize:12px; font-family:Verdana, Arial, Helvetica, sans-serif;" color=3D"5D74=
+A0"><b> AKA  </b></font><font style=3D"font-size:12px; font-family:Verdana,=
+ Arial, Helvetica, sans-serif;">PA'TEK</font><br><font style=3D"font-size:1=
+2px; font-family:Verdana, Arial, Helvetica, sans-serif;" color=3D"5D74A0"><=
+b> AKA  </b></font><font style=3D"font-size:12px; font-family:Verdana, Aria=
+l, Helvetica, sans-serif;">PATEK</font><br>Indonesia</font></p></td><td sty=
+le=3D"vertical-align:top;"><p><font style=3D"font-size:12px; font-family:Ve=
+rdana, Arial, Helvetica, sans-serif;">In custody in Indonesia as of May 201=
+5.<br>Nationality: ID.<br>DOB: (07/20/1966) POB: (Central Java,ID).<br>UNSC=
+ (July 18, 2011); UNSC (February 23, 2012); UNSC (September 22, 2017).<br><=
+br></font></p></td><td style=3D"vertical-align:top;text-align:center;"><p><=
+font style=3D"font-size:12px; font-family:Verdana, Arial, Helvetica, sans-s=
+erif;">Yellow<br>Level 1<br></font></p></td></tr><tr bgcolor=3D"#FFFFFF"><t=
+d style=3D"vertical-align:top;"><p><font style=3D"font-size:12px; font-fami=
+ly:Verdana, Arial, Helvetica, sans-serif;">SDN077185</font></p></td><td sty=
+le=3D"vertical-align:top;"><p><font style=3D"font-size:12px; font-family:Ve=
+rdana, Arial, Helvetica, sans-serif;"><font style=3D"font-size:12px; font-f=
+amily:Verdana, Arial, Helvetica, sans-serif;">EL ZEIN, Mohamed</font><br><f=
+ont style=3D"font-size:12px; font-family:Verdana, Arial, Helvetica, sans-se=
+rif;" color=3D"5D74A0"><b> AKA  </b></font><font style=3D"font-size:12px; f=
+ont-family:Verdana, Arial, Helvetica, sans-serif;">AL-ZAYN, Muhammad</font>=
+<br><font style=3D"font-size:12px; font-family:Verdana, Arial, Helvetica, s=
+ans-serif;" color=3D"5D74A0"><b> AKA  </b></font><font style=3D"font-size:1=
+2px; font-family:Verdana, Arial, Helvetica, sans-serif;">AL-ZAYN, Muhammad =
+'Ali</font><br><font style=3D"font-size:12px; font-family:Verdana, Arial, H=
+elvetica, sans-serif;" color=3D"5D74A0"><b> AKA  </b></font><font style=3D"=
+font-size:12px; font-family:Verdana, Arial, Helvetica, sans-serif;">AL-ZAYN=
+, Muhammad Ali</font><br>IR LB</font></p></td><td style=3D"vertical-align:t=
+op;"><p><font style=3D"font-size:12px; font-family:Verdana, Arial, Helvetic=
+a, sans-serif;">SDN List Executive Order 13224 (Terrorism).<br>Passport:(LB=
+;3090014; Expiry: 3/9/2020) Nationality: LB;.<br>DOB:(2/17/1987).<br>Gender=
+: Male; ; Secondary sanctions risk:: section 1(b) of Executive Order 13224,=
+ as amended by Executive Order 13886; ; Providing support to: HIZBALLAH; Pr=
+oviding support to: ISLAMIC REVOLUTIONARY GUARD CORPS (IRGC)-QODS FORCE; [S=
+DGT].<br><br><i>Locations at:</i> Beirut, Lebanon; Tehran, Iran (Islamic Re=
+public of);<br></font></p></td><td style=3D"vertical-align:top;text-align:c=
+enter;"><p><font style=3D"font-size:12px; font-family:Verdana, Arial, Helve=
+tica, sans-serif;">Yellow<br>Level 1<br></font></p></td></tr><tr bgcolor=3D=
+"#FFFFFF"><td style=3D"vertical-align:top;"><p><font style=3D"font-size:12p=
+x; font-family:Verdana, Arial, Helvetica, sans-serif;">SDN071879</font></p>=
+</td><td style=3D"vertical-align:top;"><p><font style=3D"font-size:12px; fo=
+nt-family:Verdana, Arial, Helvetica, sans-serif;"><font style=3D"font-size:=
+12px; font-family:Verdana, Arial, Helvetica, sans-serif;">ZEIN, Waleed Ahme=
+d</font><br>Mombasa<br>Kenya</font></p></td><td style=3D"vertical-align:top=
+;"><p><font style=3D"font-size:12px; font-family:Verdana, Arial, Helvetica,=
+ sans-serif;">SDN List Executive Order 13224 (Terrorism).<br>Passport:(KE;A=
+120391).<br>DOB:(3/14/1991).<br>National ID No. ( Issued By - Kenya Validit=
+y - Valid; Number - 33987482;) Providing support to: ISLAMIC STATE OF IRAQ =
+AND THE LEVANT.<br><br></font></p></td><td style=3D"vertical-align:top;text=
+-align:center;"><p><font style=3D"font-size:12px; font-family:Verdana, Aria=
+l, Helvetica, sans-serif;">Yellow<br>Level 1<br></font></p></td></tr><tr bg=
+color=3D"#FFFFFF"><td style=3D"vertical-align:top;"><p><font style=3D"font-=
+size:12px; font-family:Verdana, Arial, Helvetica, sans-serif;">UNC000340</f=
+ont></p></td><td style=3D"vertical-align:top;"><p><font style=3D"font-size:=
+12px; font-family:Verdana, Arial, Helvetica, sans-serif;"><font style=3D"fo=
+nt-size:12px; font-family:Verdana, Arial, Helvetica, sans-serif;">PATEK, Um=
+ar</font><br><font style=3D"font-size:12px; font-family:Verdana, Arial, Hel=
+vetica, sans-serif;" color=3D"5D74A0"><b> AKA  </b></font><font style=3D"fo=
+nt-size:12px; font-family:Verdana, Arial, Helvetica, sans-serif;">Omar Pate=
+k</font><br><font style=3D"font-size:12px; font-family:Verdana, Arial, Helv=
+etica, sans-serif;" color=3D"5D74A0"><b> AKA  </b></font><font style=3D"fon=
+t-size:12px; font-family:Verdana, Arial, Helvetica, sans-serif;">Mike Arsal=
+an</font><br><font style=3D"font-size:12px; font-family:Verdana, Arial, Hel=
+vetica, sans-serif;" color=3D"5D74A0"><b> AKA  </b></font><font style=3D"fo=
+nt-size:12px; font-family:Verdana, Arial, Helvetica, sans-serif;">Hisyam Bi=
+n Zein</font><br><font style=3D"font-size:12px; font-family:Verdana, Arial,=
+ Helvetica, sans-serif;" color=3D"5D74A0"><b> AKA  </b></font><font style=
+=3D"font-size:12px; font-family:Verdana, Arial, Helvetica, sans-serif;">Ani=
+s Alawi Jafar</font><br><font style=3D"font-size:12px; font-family:Verdana,=
+ Arial, Helvetica, sans-serif;" color=3D"5D74A0"><b> AKA  </b></font><font =
+style=3D"font-size:12px; font-family:Verdana, Arial, Helvetica, sans-serif;=
+">Pa'tek</font><br><font style=3D"font-size:12px; font-family:Verdana, Aria=
+l, Helvetica, sans-serif;" color=3D"5D74A0"><b> AKA  </b></font><font style=
+=3D"font-size:12px; font-family:Verdana, Arial, Helvetica, sans-serif;">Pat=
+ek</font><br><font style=3D"font-size:12px; font-family:Verdana, Arial, Hel=
+vetica, sans-serif;" color=3D"5D74A0"><b> AKA  </b></font><font style=3D"fo=
+nt-size:12px; font-family:Verdana, Arial, Helvetica, sans-serif;">Pak Taek<=
+/font><br><font style=3D"font-size:12px; font-family:Verdana, Arial, Helvet=
+ica, sans-serif;" color=3D"5D74A0"><b> AKA  </b></font><font style=3D"font-=
+size:12px; font-family:Verdana, Arial, Helvetica, sans-serif;">Umar Kecil</=
+font><br><font style=3D"font-size:12px; font-family:Verdana, Arial, Helveti=
+ca, sans-serif;" color=3D"5D74A0"><b> AKA  </b></font><font style=3D"font-s=
+ize:12px; font-family:Verdana, Arial, Helvetica, sans-serif;">Al Abu Syekh =
+Al Zacky</font><br><font style=3D"font-size:12px; font-family:Verdana, Aria=
+l, Helvetica, sans-serif;" color=3D"5D74A0"><b> AKA  </b></font><font style=
+=3D"font-size:12px; font-family:Verdana, Arial, Helvetica, sans-serif;">Uma=
+ngis Mike</font><br>Indonesia</font></p></td><td style=3D"vertical-align:to=
+p;"><p><font style=3D"font-size:12px; font-family:Verdana, Arial, Helvetica=
+, sans-serif;">Nationality: ID;.<br>DOB: (7/20/1966) POB: (Central Java, ID=
+).<br>[Al-Qaida - QD, Security Council Committee established pursuant to re=
+solutions 1267 (1999) 1989 (2011) and 2253 (2015) concerning Islamic State =
+in Iraq and the Levant (Da=E2=80=99esh), Al-Qaida and associated individual=
+s, groups, undertakings and entities] UN Reference: QDi.294; List Type: UN =
+List - Al-Qaida; Senior member of Jemaah Islamiyah (QDe.092) involved in pl=
+anning and funding multiple terrorist attacks in the Philippines and Indone=
+sia. Provided training to Abu Sayyaf Group (QDe.001). Convicted for his rol=
+e in the 2002 Bali bombings and sentenced to 20 years in prison in Jun. 201=
+2. Remains in custody in Indonesia as at May 2015. Review pursuant to Secur=
+ity Council resolution 2368 (2017) was concluded on 15 November 2021. Photo=
+s included in [<a href=3D"https://eur02.safelinks.protection.outlook.com/?u=
+rl=3Dhttps%3A%2F%2Fwww.interpol.int%2Fen%2FHow-we-work%2FNotices%2FView-UN-=
+Notices-Individuals&amp;data=3D05%7C02%7Cexportcontrol%40uipath.com%7Cc54b2=
+5abcf9c49de7e3708de201eaf99%7Cd8353d2ab1534d178827902c51f72357%7C0%7C0%7C63=
+8983513345865691%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLj=
+AuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp=
+;sdata=3D5i6tFDP0cIAwzkoDZjjAPe%2FykUzhUxQEU4JT%2BI93u80%3D&amp;reserved=3D=
+0" originalsrc=3D"https://www.interpol.int/en/How-we-work/Notices/View-UN-N=
+otices-Individuals">https://www.interpol.int/en/How-we-work/Notices/View-UN=
+-Notices-Individuals</a>];.<br><br></font></p></td><td style=3D"vertical-al=
+ign:top;text-align:center;"><p><font style=3D"font-size:12px; font-family:V=
+erdana, Arial, Helvetica, sans-serif;">Yellow<br>Level 1<br></font></p></td=
+></tr><tr bgcolor=3D"#FFFFFF"><td style=3D"vertical-align:top;"><p><font st=
+yle=3D"font-size:12px; font-family:Verdana, Arial, Helvetica, sans-serif;">=
+SDN074847</font></p></td><td style=3D"vertical-align:top;"><p><font style=
+=3D"font-size:12px; font-family:Verdana, Arial, Helvetica, sans-serif;"><fo=
+nt style=3D"font-size:12px; font-family:Verdana, Arial, Helvetica, sans-ser=
+if;">HADWAN, Hasib Muhammad</font><br><font style=3D"font-size:12px; font-f=
+amily:Verdana, Arial, Helvetica, sans-serif;" color=3D"5D74A0"><b> AKA  </b=
+></font><font style=3D"font-size:12px; font-family:Verdana, Arial, Helvetic=
+a, sans-serif;">HADWAN, Hasib</font><br><font style=3D"font-size:12px; font=
+-family:Verdana, Arial, Helvetica, sans-serif;" color=3D"5D74A0"><b> AKA  <=
+/b></font><font style=3D"font-size:12px; font-family:Verdana, Arial, Helvet=
+ica, sans-serif;">&quot;ZAYN, Hajj&quot;</font><br><font style=3D"font-size=
+:12px; font-family:Verdana, Arial, Helvetica, sans-serif;" color=3D"5D74A0"=
+><b> AKA  </b></font><font style=3D"font-size:12px; font-family:Verdana, Ar=
+ial, Helvetica, sans-serif;">&quot;ZAYN, Hajj Mustafa&quot;</font><br><font=
+ style=3D"font-size:12px; font-family:Verdana, Arial, Helvetica, sans-serif=
+;" color=3D"5D74A0"><b> AKA  </b></font><font style=3D"font-size:12px; font=
+-family:Verdana, Arial, Helvetica, sans-serif;">&quot;ZEIN, Hajj&quot;</fon=
+t><br>Lebanon</font></p></td><td style=3D"vertical-align:top;"><p><font sty=
+le=3D"font-size:12px; font-family:Verdana, Arial, Helvetica, sans-serif;">S=
+DN List Executive Order 13224 (Terrorism).<br>Nationality: LB;.<br>DOB:(195=
+9) POB:(Hazin, LB).<br>National ID No. ( Issued By - Lebanon; Validity - Va=
+lid; Number - 2288073;) Gender: Male; Additional Sanctions Information -: S=
+ubject to Secondary Sanctions Pursuant to the Hizballah Financial Sanctions=
+ Regulations; Acting for or on behalf of: HIZBALLAH; [SDGT].<br><br></font>=
+</p></td><td style=3D"vertical-align:top;text-align:center;"><p><font style=
+=3D"font-size:12px; font-family:Verdana, Arial, Helvetica, sans-serif;">Yel=
+low<br>Level 1<br></font></p></td></tr><tr bgcolor=3D"#FFFFFF"><td style=3D=
+"vertical-align:top;"><p><font style=3D"font-size:12px; font-family:Verdana=
+, Arial, Helvetica, sans-serif;">EUC064881</font></p></td><td style=3D"vert=
+ical-align:top;"><p><font style=3D"font-size:12px; font-family:Verdana, Ari=
+al, Helvetica, sans-serif;"><font style=3D"font-size:12px; font-family:Verd=
+ana, Arial, Helvetica, sans-serif;">PATEK, Umar</font><br><font style=3D"fo=
+nt-size:12px; font-family:Verdana, Arial, Helvetica, sans-serif;" color=3D"=
+5D74A0"><b> AKA  </b></font><font style=3D"font-size:12px; font-family:Verd=
+ana, Arial, Helvetica, sans-serif;">PATEK, Omar</font><br><font style=3D"fo=
+nt-size:12px; font-family:Verdana, Arial, Helvetica, sans-serif;" color=3D"=
+5D74A0"><b> AKA  </b></font><font style=3D"font-size:12px; font-family:Verd=
+ana, Arial, Helvetica, sans-serif;">Pa'tek</font><br><font style=3D"font-si=
+ze:12px; font-family:Verdana, Arial, Helvetica, sans-serif;" color=3D"5D74A=
+0"><b> AKA  </b></font><font style=3D"font-size:12px; font-family:Verdana, =
+Arial, Helvetica, sans-serif;">Patek</font><br><font style=3D"font-size:12p=
+x; font-family:Verdana, Arial, Helvetica, sans-serif;" color=3D"5D74A0"><b>=
+ AKA  </b></font><font style=3D"font-size:12px; font-family:Verdana, Arial,=
+ Helvetica, sans-serif;">Pak Taek</font><br><font style=3D"font-size:12px; =
+font-family:Verdana, Arial, Helvetica, sans-serif;" color=3D"5D74A0"><b> AK=
+A  </b></font><font style=3D"font-size:12px; font-family:Verdana, Arial, He=
+lvetica, sans-serif;">Umar Kecil</font><br><font style=3D"font-size:12px; f=
+ont-family:Verdana, Arial, Helvetica, sans-serif;" color=3D"5D74A0"><b> AKA=
+  </b></font><font style=3D"font-size:12px; font-family:Verdana, Arial, Hel=
+vetica, sans-serif;">Al Abu Syekh Al Zacky</font><br><font style=3D"font-si=
+ze:12px; font-family:Verdana, Arial, Helvetica, sans-serif;" color=3D"5D74A=
+0"><b> AKA  </b></font><font style=3D"font-size:12px; font-family:Verdana, =
+Arial, Helvetica, sans-serif;">Umangis Mike</font><br><font style=3D"font-s=
+ize:12px; font-family:Verdana, Arial, Helvetica, sans-serif;" color=3D"5D74=
+A0"><b> AKA  </b></font><font style=3D"font-size:12px; font-family:Verdana,=
+ Arial, Helvetica, sans-serif;">Mike Arsalan</font><br><font style=3D"font-=
+size:12px; font-family:Verdana, Arial, Helvetica, sans-serif;" color=3D"5D7=
+4A0"><b> AKA  </b></font><font style=3D"font-size:12px; font-family:Verdana=
+, Arial, Helvetica, sans-serif;">Hisyam Bin Zein</font><br><font style=3D"f=
+ont-size:12px; font-family:Verdana, Arial, Helvetica, sans-serif;" color=3D=
+"5D74A0"><b> AKA  </b></font><font style=3D"font-size:12px; font-family:Ver=
+dana, Arial, Helvetica, sans-serif;">Anis Alawi Jafar</font><br>Indonesia</=
+font></p></td><td style=3D"vertical-align:top;"><p><font style=3D"font-size=
+:12px; font-family:Verdana, Arial, Helvetica, sans-serif;">Citizen: ID;.<br=
+>DOB: (7/20/1970) POB: (Central Java, ID).<br>[TAQA - 2017/1773 (OJ L251), =
+http://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=3DCELEX:32017R1773&a=
+mp;from=3DEN] Date of listing: 19.7.2011.<br><br></font></p></td><td style=
+=3D"vertical-align:top;text-align:center;"><p><font style=3D"font-size:12px=
+; font-family:Verdana, Arial, Helvetica, sans-serif;">Yellow<br>Level 1<br>=
+</font></p></td></tr></table>
+									</table>
+								</td>
+							</tr>
+						</table>
+					</td>
+				</tr>
+
+				<tr>
+					<td colspan=3D"2">
+						<br><br><font style=3D"font-size:12px; font-family:Verdana, Arial, He=
+lvetica, sans-serif;">Thank you for using the Visual Compliance Restricted =
+Party Screening Escalated Email Service.</font><br><br>
+						<table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%=
+">
+						<tr><td><font style=3D"font-size:10px; font-family:Verdana, Arial, He=
+lvetica, sans-serif;">CONFIDENTIALITY NOTE: This electronic transmission, i=
+ncluding all attachments, is directed in confidence solely to the person(s)=
+ to whom it is addressed, or an authorized recipient, and may not otherwise=
+ be distributed, copied or disclosed. The contents of the transmission may =
+also be subject to intellectual property rights and all such rights are exp=
+ressly claimed and are not waived. If you have received this transmission i=
+n error, please notify the sender immediately by return electronic transmis=
+sion and then immediately delete this transmission, including all attachmen=
+ts, without copying, distributing or disclosing same.</font></td></tr>
+						</table>
+					</td>
+				</tr>
+			</table>
+		</body>
+	</html>=

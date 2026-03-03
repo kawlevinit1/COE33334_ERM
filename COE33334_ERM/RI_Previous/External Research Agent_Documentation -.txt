@@ -1,0 +1,124 @@
+External Research Agent - 
+
+1. External Research Agent (Agent)
+2. Read Excel (RPA in Studio Web) [Try Catch]
+3. Validator Agent (Agent)
+4. Validation Report (RPA in Studio Web) [Try Catch]
+5. Research Summary Creation (RPA in Studio Web) [Try Catch]
+6. ERM_RI_Risk_Research_Summary (RPA in Studio Desktop) [Try Catch] [mentioned below]
+-------------------------------
+
+
+Questionnaire Preparation - 
+
+1. Agent Context Input (RPA in Studio Web) []
+2. Questionnaire Preparation Agent (Agent)
+3. Upload to Data Fabric (RPA in Studio Web) []
+
+-----------------------------------
+
+
+Risk Relevance Agent - 
+
+1. Questionnaire Input (RPA in Studio Web) []
+2. Risk Relevance Agent (Agent)
+3. Excel Creation (RPA in Studio Web) []
+
+----------------------------------------
+
+Summarizing Agent - 
+
+1. ERM_RI_Read_C_Suite_Responses (RPA in Studio Desktop) [mentioned below] 
+2. Summarizing Agent (Agent)
+3. Write Output (RPA in Studio Web)
+4. Agent Input tool (RPA in Studio Web)
+5. Intial_Survey_Draft (Agent)
+6. Upload_Initial_Survey_Draft (RPA in Studio Web)
+
+
+----------------------------------------------------
+----------------------------------------------------
+RPA - 
+
+1. ERM_RI_Initial_Draft_Survey_Creation
+
+Package :
+UAT - COE-33334-ERM_RI_Initial_Draft_Survey_Creation [1.0.10]
+NEW - COE33334_ERM_RI_Initial_Draft_Survey_Creation [1.0.15]
+
+2. ERM_RI_SME_Questionnaire_Validation
+
+Package: 
+UAT - COE-33334-ERM_RI_SME_Questionnaire_Validation [1.0.15]
+NEW - COE33334_ERM_RI_SME_Questionnaire_Validation [1.0.20]
+
+3. Risk Research Summary [Agent1] [foreground conversion pending]
+
+Package:
+UAT - COE-33334-ERM_RI_Risk_Research_Summary [1.0.21]
+NEW - COE33334_ERM_RI_Risk_Research_Summary [1.0.23]
+
+4. ERM_RI_Enterprise_Risk_Survey_Creation [App]
+
+Package:
+UAT - COE-33334-ERM_RI_Enterprise_Risk_Survey_Creation [1.0.6]
+NEW - COE33334_ERM_RI_Enterprise_Risk_Survay_Creation [1.0.10]
+
+5. Read C-Suite Responses [Agent4]
+
+Package:
+UAT - COE-33334-ERM_RI_Read_C-Suite Responses [1.0.15]
+NEW - COE33334_ERM_RI_Read_C_Suite_Responses [1.0.17]
+
+6. Read Output Results [App]
+
+Package:
+UAT - COE-33334-ERM_RI_Read_Individual_Responses [1.0.13]
+NEW - COE33334_ERM_RI_Read_Individual_Responses [1.0.16]
+
+7. Risk Identification Reporting
+
+Package:
+UAT - COE-33334-ERM_RI_Risk_Identification_Reporting [1.0.21]
+NEW - COE33334_ERM_RI_Risk_Identification_Reporting [1.0.26]
+
+========================================================
+
+
+Agentic Process - 
+
+1. COE-33334_ERM_RI_Risk_Identification_Agentic_Proces [DEV]
+
+2. COE-33334-ERM_RI_Risk_Identification_Agentic_Proces [UAT]
+
+3. COE-33334_ERM_RI_RiskIdentificationAgenticProces [OLD]
+
+===========================================
+
+
+Agents - 
+
+1. External Research Agent
+
+Package - COE-33334-ERM_RI_External_Research_Agent 1.0.2
+DEV Deploy - COE-33334-ERM_RI_External_Research_Agent
+UAT Deploy - COE-33334_ERM_RI_External_Research_Agent
+
+2. Questionnaire Preparation Agent
+
+Package - COE-33334-ERM_RI_Questionnaire_Preparation_Agent 1.0.1
+DEV Deploy - COE-33334-ERM_RI_Questionnaire_Preparation_Agent
+UAT Deploy - COE-33334_ERM_RI_Questionnaire_Preparation_Agent
+
+3. Risk Relevance Agent
+
+Package - COE-33334-ERM_RI_Risk_Relevance_Agent 1.0.2
+Dev Deploy - COE-33334-ERM_RI_Risk_Relevance_Agent
+UAT Deploy - COE-33334_ERM_RI_Risk_Relevance_Agent
+
+4. Summarization Agent
+
+Package - COE-33334-ERM_RI_Summerization_Agent 1.0.1
+DEV Deploy - COE-33334-ERM_RI_Summarization_Agent
+UAT Deploy - COE-33334_ERM_RI_Summarization_Agent
+

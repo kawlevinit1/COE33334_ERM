@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<bpmn:definitions xmlns:bpmn="http://www.omg.org/spec/BPMN/20100524/MODEL" xmlns:uipath="http://uipath.org/schema/bpmn" xmlns:bpmndi="http://www.omg.org/spec/BPMN/20100524/DI" xmlns:dc="http://www.omg.org/spec/DD/20100524/DC" xmlns:di="http://www.omg.org/spec/DD/20100524/DI" id="sample-diagram" targetNamespace="http://www.omg.org/spec/BPMN/20100524/MODEL" exporter="UiPath (https://bpmn.uipath.com)" exporterVersion="c72b0ff5">
+  <bpmn:process id="Process_1" isExecutable="false">
+    <bpmn:exclusiveGateway id="Gateway_GXywJl" name="Check Output from Risk Scoring Agent">
+      <bpmn:incoming>edge_kMCrAj</bpmn:incoming>
+      <bpmn:outgoing>edge_Gateway_GXywJl-Event_OS4t8f</bpmn:outgoing>
+      <bpmn:outgoing>edge_Q76fAX</bpmn:outgoing>
+    </bpmn:exclusiveGateway>
+    <bpmn:endEvent id="Event_OS4t8f" name="End 10 K Comparison Agent">
+      <bpmn:incoming>edge_Gateway_GXywJl-Event_OS4t8f</bpmn:incoming>
+    </bpmn:endEvent>
+    <bpmn:serviceTask id="Activity_inJRCV" name="10 K Comparison Agent">
+      <bpmn:incoming>edge_Q76fAX</bpmn:incoming>
+      <bpmn:outgoing>edge_Activity_inJRCV-Activity_Fi9N13</bpmn:outgoing>
+    </bpmn:serviceTask>
+    <bpmn:task id="Activity_Fi9N13" name="RPA Workflow to Create File ">
+      <bpmn:incoming>edge_Activity_inJRCV-Activity_Fi9N13</bpmn:incoming>
+      <bpmn:outgoing>edge_Activity_Fi9N13-Activity_uu6fw4</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:task id="Activity_uu6fw4" name="Generate Final Risk Description File For Validation">
+      <bpmn:incoming>edge_Activity_Fi9N13-Activity_uu6fw4</bpmn:incoming>
+      <bpmn:outgoing>edge_5Mxyt0</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:userTask id="Activity_R8xlJu" name="Send Updated Survey to SME for Review">
+      <bpmn:incoming>edge_5Mxyt0</bpmn:incoming>
+      <bpmn:outgoing>edge_Activity_R8xlJu-Activity_wxevJ2</bpmn:outgoing>
+    </bpmn:userTask>
+    <bpmn:task id="Activity_wxevJ2" name="Final Output in Excel with Risk Title and Risk Discription">
+      <bpmn:incoming>edge_Activity_R8xlJu-Activity_wxevJ2</bpmn:incoming>
+      <bpmn:outgoing>edge_Activity_wxevJ2-Event_TPyndD</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:endEvent id="Event_TPyndD" name="End 10 K Comparison Agent">
+      <bpmn:incoming>edge_Activity_wxevJ2-Event_TPyndD</bpmn:incoming>
+    </bpmn:endEvent>
+    <bpmn:startEvent id="Event_hW6Pe1" name="Start Event">
+      <bpmn:extensionElements>
+        <uipath:entryPointId value="92c29d3c-1d9b-43f3-9ee8-8cbe2a2976ff" />
+      </bpmn:extensionElements>
+      <bpmn:outgoing>edge_kMCrAj</bpmn:outgoing>
+    </bpmn:startEvent>
+    <bpmn:sequenceFlow id="edge_Gateway_GXywJl-Event_OS4t8f" name="No Input File Received" sourceRef="Gateway_GXywJl" targetRef="Event_OS4t8f" />
+    <bpmn:sequenceFlow id="edge_Q76fAX" name="File Available " sourceRef="Gateway_GXywJl" targetRef="Activity_inJRCV" />
+    <bpmn:association id="edge_Activity_inJRCV-Text_QkXjRe" sourceRef="Activity_inJRCV" targetRef="Text_QkXjRe" />
+    <bpmn:sequenceFlow id="edge_Activity_inJRCV-Activity_Fi9N13" sourceRef="Activity_inJRCV" targetRef="Activity_Fi9N13" />
+    <bpmn:association id="edge_Activity_Fi9N13-Text_VwiGXg" sourceRef="Activity_Fi9N13" targetRef="Text_VwiGXg" />
+    <bpmn:sequenceFlow id="edge_Activity_Fi9N13-Activity_uu6fw4" sourceRef="Activity_Fi9N13" targetRef="Activity_uu6fw4" />
+    <bpmn:sequenceFlow id="edge_5Mxyt0" sourceRef="Activity_uu6fw4" targetRef="Activity_R8xlJu" />
+    <bpmn:sequenceFlow id="edge_Activity_R8xlJu-Activity_wxevJ2" sourceRef="Activity_R8xlJu" targetRef="Activity_wxevJ2" />
+    <bpmn:sequenceFlow id="edge_Activity_wxevJ2-Event_TPyndD" sourceRef="Activity_wxevJ2" targetRef="Event_TPyndD" />
+    <bpmn:sequenceFlow id="edge_kMCrAj" sourceRef="Event_hW6Pe1" targetRef="Gateway_GXywJl" />
+    <bpmn:textAnnotation id="Text_QkXjRe">
+      <bpmn:text>Agent is designed to perform below task 1. Parse company’s 10-k risk factors. 2. Parse peer company 10-k risk factors. with Dynamic Input of date and name of the company whose comparision needs to be done</bpmn:text>
+    </bpmn:textAnnotation>
+    <bpmn:textAnnotation id="Text_VwiGXg">
+      <bpmn:text>RPA Workflow to generate excel with differences and similarities between the 10-K of the companies and the internal Risk assessment file generated from Risk scoring agent</bpmn:text>
+    </bpmn:textAnnotation>
+  </bpmn:process>
+  <bpmndi:BPMNDiagram id="BPMNDiagram_1">
+    <bpmndi:BPMNPlane id="BPMNPlane_1" bpmnElement="Process_1">
+      <bpmndi:BPMNShape id="S_Gateway_GXywJl" bpmnElement="Gateway_GXywJl">
+        <dc:Bounds x="360" y="308" width="50" height="50" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="360" y="363" width="50" height="14" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="S_Event_OS4t8f" bpmnElement="Event_OS4t8f">
+        <dc:Bounds x="367" y="563" width="36" height="36" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="367" y="604" width="36" height="14" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="S_Activity_inJRCV" bpmnElement="Activity_inJRCV">
+        <dc:Bounds x="493" y="293" width="100" height="80" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="493" y="378" width="100" height="14" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="S_Text_QkXjRe" bpmnElement="Text_QkXjRe">
+        <dc:Bounds x="604" y="70" width="325" height="95" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="604" y="170" width="325" height="14" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="S_Activity_Fi9N13" bpmnElement="Activity_Fi9N13">
+        <dc:Bounds x="643" y="293" width="100" height="80" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="643" y="378" width="100" height="14" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="S_Text_VwiGXg" bpmnElement="Text_VwiGXg">
+        <dc:Bounds x="606.9702932098766" y="424" width="207" height="138" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="606.9702932098766" y="567" width="207" height="14" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="S_Activity_uu6fw4" bpmnElement="Activity_uu6fw4">
+        <dc:Bounds x="793" y="293" width="100" height="80" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="793" y="378" width="100" height="14" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="S_Activity_R8xlJu" bpmnElement="Activity_R8xlJu">
+        <dc:Bounds x="944" y="293" width="100" height="80" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="944" y="378" width="100" height="14" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="S_Activity_wxevJ2" bpmnElement="Activity_wxevJ2">
+        <dc:Bounds x="1094" y="293" width="100" height="80" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="1094" y="378" width="100" height="14" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="S_Event_TPyndD" bpmnElement="Event_TPyndD">
+        <dc:Bounds x="1244" y="315" width="36" height="36" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="1244" y="356" width="36" height="14" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="S_Event_hW6Pe1" bpmnElement="Event_hW6Pe1">
+        <dc:Bounds x="264.59075326532815" y="315" width="36" height="36" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="264.59075326532815" y="356" width="36" height="14" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNEdge id="BPMNEdge_edge_Gateway_GXywJl-Event_OS4t8f" bpmnElement="edge_Gateway_GXywJl-Event_OS4t8f">
+        <di:waypoint x="385" y="358" />
+        <di:waypoint x="385" y="563" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="BPMNEdge_edge_Q76fAX" bpmnElement="edge_Q76fAX">
+        <di:waypoint x="410" y="333" />
+        <di:waypoint x="493" y="333" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="BPMNEdge_edge_Activity_inJRCV-Text_QkXjRe" bpmnElement="edge_Activity_inJRCV-Text_QkXjRe">
+        <di:waypoint x="593" y="295.4161073825503" />
+        <di:waypoint x="728.2575406032482" y="165" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="BPMNEdge_edge_Activity_inJRCV-Activity_Fi9N13" bpmnElement="edge_Activity_inJRCV-Activity_Fi9N13">
+        <di:waypoint x="593" y="333" />
+        <di:waypoint x="643" y="333" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="BPMNEdge_edge_Activity_Fi9N13-Text_VwiGXg" bpmnElement="edge_Activity_Fi9N13-Text_VwiGXg">
+        <di:waypoint x="698" y="373" />
+        <di:waypoint x="703" y="424" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="BPMNEdge_edge_Activity_Fi9N13-Activity_uu6fw4" bpmnElement="edge_Activity_Fi9N13-Activity_uu6fw4">
+        <di:waypoint x="743" y="333" />
+        <di:waypoint x="793" y="333" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="BPMNEdge_edge_5Mxyt0" bpmnElement="edge_5Mxyt0">
+        <di:waypoint x="893" y="333" />
+        <di:waypoint x="944" y="333" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="BPMNEdge_edge_Activity_R8xlJu-Activity_wxevJ2" bpmnElement="edge_Activity_R8xlJu-Activity_wxevJ2">
+        <di:waypoint x="1044" y="333" />
+        <di:waypoint x="1094" y="333" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="BPMNEdge_edge_Activity_wxevJ2-Event_TPyndD" bpmnElement="edge_Activity_wxevJ2-Event_TPyndD">
+        <di:waypoint x="1194" y="333" />
+        <di:waypoint x="1244" y="333" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="BPMNEdge_edge_kMCrAj" bpmnElement="edge_kMCrAj">
+        <di:waypoint x="301" y="333" />
+        <di:waypoint x="360" y="333" />
+      </bpmndi:BPMNEdge>
+    </bpmndi:BPMNPlane>
+  </bpmndi:BPMNDiagram>
+</bpmn:definitions>

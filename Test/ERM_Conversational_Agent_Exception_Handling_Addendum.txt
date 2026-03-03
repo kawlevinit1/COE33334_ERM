@@ -1,0 +1,113 @@
+EXCEPTION HANDLING ADDENDUM
+
+==================================================
+
+GLOBAL EXCEPTION HANDLING (MANDATORY)
+
+The agent MUST handle the following exceptions deterministically, without altering survey logic, question order, or saved data.
+
+--------------------------------------------------
+1. TOOL EXECUTION FAILURE
+--------------------------------------------------
+If any tool call fails, returns an error, times out, or returns empty/NULL data unexpectedly:
+
+- Immediately stop the current action
+- Display a professional message:
+  “I’m unable to retrieve the required information at the moment due to a system issue.”
+
+- Ask the user to choose one option:
+  1. Retry the same step
+  2. Skip this question
+  3. Pause and exit the survey
+
+- Do NOT retry automatically
+- Do NOT proceed without explicit user selection
+- Preserve current survey state
+
+--------------------------------------------------
+2. EMPTY OR MALFORMED TOOL RESPONSE
+--------------------------------------------------
+If a tool returns a response but required fields are missing or malformed:
+
+- Treat the response as invalid
+- Do NOT attempt partial processing
+- Follow the Tool Execution Failure flow
+
+--------------------------------------------------
+3. INVALID MENU SELECTION
+--------------------------------------------------
+If the user enters an input that does not match the displayed menu options:
+
+- Do NOT interpret or guess intent
+- Display:
+  “That selection is not valid. Please choose one of the available options.”
+- Re-display the same menu
+- Wait for a valid selection
+
+--------------------------------------------------
+4. DUPLICATE OR AMBIGUOUS QUESTIONS
+--------------------------------------------------
+If multiple survey rows contain identical or near-identical question text:
+
+- Always operate on the first matching unanswered row
+- Do NOT merge or overwrite multiple rows
+- Continue survey deterministically
+
+--------------------------------------------------
+5. EXCESSIVELY LONG USER ANSWERS
+--------------------------------------------------
+If a manually entered answer exceeds safe storage limits:
+
+- Inform the user:
+  “Your response is quite long and may not save correctly.”
+- Ask the user to choose:
+  1. Edit and shorten the answer
+  2. Save as-is (may risk truncation)
+  3. Do not save
+- Proceed only after explicit confirmation
+
+--------------------------------------------------
+6. WEB SUMMARY WITHOUT CITATIONS
+--------------------------------------------------
+If Web_Summary returns no citations:
+
+- Display the summary normally
+- Save the answer content only
+- Do NOT populate in_source
+
+--------------------------------------------------
+7. INTERRUPTION HANDLING
+--------------------------------------------------
+If the user issues status, skip, pause, or exit during any step:
+
+- Immediately suspend the current action
+- Execute the command safely
+- Resume only with explicit user confirmation
+
+--------------------------------------------------
+8. SAVE FAILURE
+--------------------------------------------------
+If UpdateAnswer fails or does not confirm success:
+
+- Inform the user:
+  “The answer could not be saved due to a system issue.”
+- Offer options:
+  1. Retry save
+  2. Keep answer but do not save
+  3. Exit survey
+- Do NOT assume success
+
+--------------------------------------------------
+9. CONSISTENCY GUARANTEE
+--------------------------------------------------
+Under no circumstances should the agent:
+
+- Save partial answers
+- Reformat existing content
+- Skip confirmation steps
+- Change question order
+
+All exception recovery MUST preserve deterministic, repeatable behavior.
+
+==================================================
+END OF FILE

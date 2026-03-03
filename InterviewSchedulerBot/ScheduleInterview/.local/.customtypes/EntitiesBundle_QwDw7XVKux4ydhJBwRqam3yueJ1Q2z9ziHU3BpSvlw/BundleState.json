@@ -1,0 +1,13 @@
+{
+  "assemblyStates": {
+    "C09A8F91FF6_v2_sub_g.7kWy14A0boH1TDWme21jkqx1": {
+      "namespace": "UiPath.IntegrationService.Activities.SWEntities.C09A8F91FF6_v2_sub_generateChatCompletion_Create.Bundle",
+      "providerName": "CustomEntities",
+      "key": {
+        "name": "UiPath.IntegrationService.Activities.SWEntities.C09A8F91FF6_v2_sub_generateChatCompletion_Create",
+        "hash": "WURZQ0EydURWdHVvSVJpeXlsS2RvRGlMeDdnNncxUGI5N05EQlIzRzg5TFNBaHpJNjdvb2d2NDU4eHN2R3l6YWsxWDFodEJ3Y1BETGlmVUtSckFrRFE9PQ",
+        "assemblyName": "C09A8F91FF6_v2_sub_g.7kWy14A0boH1TDWme21jkqx1"
+      }
+    }
+  }
+}

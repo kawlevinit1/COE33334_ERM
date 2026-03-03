@@ -1,0 +1,1302 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="CheckMail_And_RescheduleInterview" this:CheckMail_And_RescheduleInterview.in_userMail="vinit.kawle@accelirate.com" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:isactr="http://schemas.uipath.com/workflow/integration-service-activities/isactr" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:s="clr-namespace:System;assembly=System.Private.CoreLib" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:snm="clr-namespace:System.Net.Mail;assembly=System.Net.Mail" xmlns:this="clr-namespace:" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:uiascb="clr-namespace:UiPath.IntegrationService.Activities.SWEntities.C09A8F91FF6_v2_sub_generateChatCompletion_Create.Bundle;assembly=C09A8F91FF6_v2_sub_g.Iz4aKRyaCC1gjMW83HDt9V2" xmlns:um="clr-namespace:UiPath.Mail;assembly=UiPath.Mail.Activities" xmlns:umab="clr-namespace:UiPath.Mail.Activities.Business;assembly=UiPath.Mail.Activities" xmlns:umabf="clr-namespace:UiPath.Mail.Activities.Business.ForEachMail;assembly=UiPath.Mail.Activities" xmlns:umac="clr-namespace:UiPath.MicrosoftOffice365.Activities.Calendar;assembly=UiPath.MicrosoftOffice365.Activities" xmlns:umace="clr-namespace:UiPath.MicrosoftOffice365.Activities.Calendar.Enums;assembly=UiPath.MicrosoftOffice365.Activities" xmlns:umacm="clr-namespace:UiPath.MicrosoftOffice365.Activities.Calendar.Models;assembly=UiPath.MicrosoftOffice365.Activities" xmlns:umam="clr-namespace:UiPath.MicrosoftOffice365.Activities.Mail;assembly=UiPath.MicrosoftOffice365.Activities" xmlns:umame="clr-namespace:UiPath.MicrosoftOffice365.Activities.Mail.Enums;assembly=UiPath.MicrosoftOffice365.Activities" xmlns:umamf="clr-namespace:UiPath.MicrosoftOffice365.Activities.Mail.Filters;assembly=UiPath.MicrosoftOffice365.Activities" xmlns:umamm="clr-namespace:UiPath.MicrosoftOffice365.Activities.Mail.Models;assembly=UiPath.MicrosoftOffice365.Activities" xmlns:umcm="clr-namespace:UiPath.MicrosoftOffice365.Calendar.Models;assembly=UiPath.MicrosoftOffice365" xmlns:umm="clr-namespace:UiPath.MicrosoftOffice365.Models;assembly=UiPath.MicrosoftOffice365" xmlns:usau="clr-namespace:UiPath.Shared.Activities.Utils;assembly=UiPath.MicrosoftOffice365.Activities" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <x:Members>
+    <x:Property Name="in_userMail" Type="InArgument(x:String)" />
+    <x:Property Name="in_Config" Type="InArgument(scg:Dictionary(x:String, x:Object))" />
+  </x:Members>
+  <VisualBasic.Settings>
+    <x:Null />
+  </VisualBasic.Settings>
+  <sap2010:WorkflowViewState.IdRef>CheckMail_And_RescheduleInterview_1</sap2010:WorkflowViewState.IdRef>
+  <TextExpression.NamespacesForImplementation>
+    <sco:Collection x:TypeArguments="x:String">
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>Microsoft.VisualBasic.Activities</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Net.Mail</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>System.Windows.Markup</x:String>
+      <x:String>GlobalVariablesNamespace</x:String>
+      <x:String>GlobalConstantsNamespace</x:String>
+      <x:String>System.Linq.Expressions</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+      <x:String>UiPath.IntegrationService.Activities.Runtime.Models.FilterBuilder</x:String>
+      <x:String>UiPath.IntegrationService.Activities.Runtime.Models</x:String>
+      <x:String>System.ComponentModel</x:String>
+      <x:String>UiPath.IntegrationService.Activities.Runtime.Helpers.TypeDetailsCustomization</x:String>
+      <x:String>UiPath.IntegrationService.Activities.Runtime.Activities</x:String>
+      <x:String>UiPath.Platform.Activities</x:String>
+      <x:String>UiPath.Mail</x:String>
+      <x:String>UiPath.Mail.Activities.Enums</x:String>
+      <x:String>UiPath.Shared.Activities.Utils</x:String>
+      <x:String>UiPath.Mail.Outlook.Activities</x:String>
+      <x:String>UiPath.Shared.Activities</x:String>
+      <x:String>UiPath.Mail.Activities</x:String>
+      <x:String>System.Reflection</x:String>
+      <x:String>UiPath.IntegrationService.Activities.SWEntities.C09A8F91FF6_v2_sub_generateChatCompletion_Create.Bundle</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Activities.Mail.Models</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Models</x:String>
+      <x:String>UiPath.Shared.Services.Graph.Mail.Models</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Activities.Mail.Enums</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Activities.Mail</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Activities.Mail.Filters</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Activities.Contracts</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Mail.Enums</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Activities.Filters</x:String>
+      <x:String>UiPath.Shared.Activities.ConnectionService.Contracts</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Activities</x:String>
+      <x:String>UiPath.Shared.Activities.Business</x:String>
+      <x:String>UiPath.Mail.Activities.Business.ForEachMail</x:String>
+      <x:String>UiPath.Mail.Activities.Business</x:String>
+      <x:String>UiPath.Mail.Activities.Business.HtmlEditor</x:String>
+      <x:String>Microsoft.Graph</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Activities.Calendar</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Activities.Calendar.Models</x:String>
+      <x:String>UiPath.Platform.ResourceHandling</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Activities.Calendar.Enums</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Calendar.Models</x:String>
+      <x:String>System.Activities.Runtime.Collections</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Activities.Calendar.Filters</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Calendar.Enums</x:String>
+      <x:String>UiPath.MicrosoftOffice365</x:String>
+    </sco:Collection>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <sco:Collection x:TypeArguments="AssemblyReference">
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>mscorlib</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System.Data.Common</AssemblyReference>
+      <AssemblyReference>System.Data.DataSetExtensions</AssemblyReference>
+      <AssemblyReference>System.Drawing</AssemblyReference>
+      <AssemblyReference>System.Drawing.Common</AssemblyReference>
+      <AssemblyReference>System.Drawing.Primitives</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.Net.Mail</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>System.Memory.Data</AssemblyReference>
+      <AssemblyReference>System.Console</AssemblyReference>
+      <AssemblyReference>System.Security.Permissions</AssemblyReference>
+      <AssemblyReference>System.Configuration.ConfigurationManager</AssemblyReference>
+      <AssemblyReference>System.ComponentModel</AssemblyReference>
+      <AssemblyReference>System.Memory</AssemblyReference>
+      <AssemblyReference>System.Private.Uri</AssemblyReference>
+      <AssemblyReference>System.Linq.Expressions</AssemblyReference>
+      <AssemblyReference>System.Private.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
+      <AssemblyReference>UiPath.IntegrationService.Activities.Runtime</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.EventBasedAsync</AssemblyReference>
+      <AssemblyReference>PresentationFramework</AssemblyReference>
+      <AssemblyReference>WindowsBase</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.Primitives</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+      <AssemblyReference>UiPath.Mail.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Mail</AssemblyReference>
+      <AssemblyReference>UiPath.MicrosoftOffice365.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Mail.Activities.Design</AssemblyReference>
+      <AssemblyReference>System.Reflection.DispatchProxy</AssemblyReference>
+      <AssemblyReference>System.Reflection.TypeExtensions</AssemblyReference>
+      <AssemblyReference>System.Reflection.Metadata</AssemblyReference>
+      <AssemblyReference>System.Linq.Async</AssemblyReference>
+      <AssemblyReference>System.Collections</AssemblyReference>
+      <AssemblyReference>System.Collections.NonGeneric</AssemblyReference>
+      <AssemblyReference>C09A8F91FF6_v2_sub_g.Iz4aKRyaCC1gjMW83HDt9V2</AssemblyReference>
+      <AssemblyReference>UiPath.MicrosoftOffice365</AssemblyReference>
+      <AssemblyReference>netstandard</AssemblyReference>
+      <AssemblyReference>Microsoft.Graph</AssemblyReference>
+      <AssemblyReference>Microsoft.Graph.Core</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities.Design</AssemblyReference>
+      <AssemblyReference>NPOI.Core</AssemblyReference>
+      <AssemblyReference>UiPath.Workflow</AssemblyReference>
+    </sco:Collection>
+  </TextExpression.ReferencesForImplementation>
+  <Sequence sap2010:Annotation.AnnotationText="This workflow classifies incoming emails to identify whether the attendee has accepted or requested to reschedule the interview.  &#xA;If a reschedule request is detected, it extracts the new date and time from the email and creates a new event accordingly." DisplayName="CheckMail_And_RescheduleInterview" sap:VirtualizedContainerService.HintSize="1567,5043" sap2010:WorkflowViewState.IdRef="Sequence_1">
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+        <x:Boolean x:Key="IsAnnotationDocked">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <ui:LogMessage DisplayName="Log the start of reschedule interview execution" sap:VirtualizedContainerService.HintSize="562,173" sap2010:WorkflowViewState.IdRef="LogMessage_1" Level="Trace" Message="[&quot;Check Mail and Reschedule Interview Execution Started&quot;]" />
+    <TryCatch DisplayName="Try, Process emails and reschedule interviews" sap:VirtualizedContainerService.HintSize="562,4641" sap2010:WorkflowViewState.IdRef="TryCatch_1">
+      <sap:WorkflowViewStateService.ViewState>
+        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+          <x:Boolean x:Key="IsPinned">False</x:Boolean>
+        </scg:Dictionary>
+      </sap:WorkflowViewStateService.ViewState>
+      <TryCatch.Try>
+        <Sequence DisplayName="Process emails and reschedule interviews" sap:VirtualizedContainerService.HintSize="560,4095" sap2010:WorkflowViewState.IdRef="Sequence_2">
+          <sap:WorkflowViewStateService.ViewState>
+            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+            </scg:Dictionary>
+          </sap:WorkflowViewStateService.ViewState>
+          <umam:ForEachEmailConnections ConnectionAccountName="{x:Null}" FolderIdBackup="{x:Reference __ReferenceID4}" FreeTextFilter="{x:Null}" Length="{x:Null}" Mailbox="{x:Null}" ManualEntryFolder="{x:Null}" QueryFilter="{x:Null}" AuthScopesInvalid="False" BodyAsHtml="False" BrowserFolder="Inbox" BrowserFolderId="Inbox" ConnectionId="b323a494-5757-4cf9-8f32-cca3f2e1db32" CurrentItemVariableName="CurrentEmail" DisplayName="For Each Email" FilterSelectionMode="ConditionBuilder" sap:VirtualizedContainerService.HintSize="526,3987" sap2010:WorkflowViewState.IdRef="ForEachEmailConnections_1" Importance="Any" IncludeSubfolders="False" MarkAsRead="False" MaxResults="100" OrderByDate="NewestFirst" SelectionMode="Browse" UnreadOnly="False" UseConnectionService="True" UseSharedMailbox="False" WithAttachmentsOnly="False">
+            <umam:ForEachEmailConnections.Body>
+              <ActivityAction x:TypeArguments="umm:Office365Message, x:Int32">
+                <ActivityAction.Argument1>
+                  <DelegateInArgument x:TypeArguments="umm:Office365Message" Name="CurrentEmail" />
+                </ActivityAction.Argument1>
+                <ActivityAction.Argument2>
+                  <DelegateInArgument x:TypeArguments="x:Int32" Name="CurrentEmailIndex" />
+                </ActivityAction.Argument2>
+                <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="524,3698" sap2010:WorkflowViewState.IdRef="Sequence_14">
+                  <Sequence.Variables>
+                    <Variable x:TypeArguments="x:String" Name="str_Reply" />
+                  </Sequence.Variables>
+                  <sap:WorkflowViewStateService.ViewState>
+                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                    </scg:Dictionary>
+                  </sap:WorkflowViewStateService.ViewState>
+                  <isactr:ConnectorActivity sap2010:Annotation.AnnotationText="Classify Mail Based on Attendees mail body" Configuration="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" ConnectionId="a8359a23-d531-40f6-a4b8-c3997d3ef10a" DisplayName="Classify candidate interview reply intent" sap:VirtualizedContainerService.HintSize="490,450" sap2010:WorkflowViewState.IdRef="ConnectorActivity_7" UiPathActivityTypeId="aba52a00-4c05-318d-8f99-5ad924b2f277">
+                    <isactr:ConnectorActivity.FieldObjects>
+                      <isactr:FieldObject Name="modelName" Type="FieldArgument">
+                        <isactr:FieldObject.Value>
+                          <InArgument x:TypeArguments="x:String">gpt-4o-2024-11-20</InArgument>
+                        </isactr:FieldObject.Value>
+                      </isactr:FieldObject>
+                      <isactr:FieldObject Name="prompt" Type="FieldArgument">
+                        <isactr:FieldObject.Value>
+                          <InArgument x:TypeArguments="x:String" xml:space="preserve">["You are a smart assistant that analyzes candidate replies to interview emails.
+
+Classify the intent of this email into one of these three categories:
+1. Accepted – if the candidate agrees to the interview time or confirms attendance.
+2. Reschedule – if the candidate requests a new time or date.
+Mail :"+CurrentEmail.Body]</InArgument>
+                        </isactr:FieldObject.Value>
+                      </isactr:FieldObject>
+                      <isactr:FieldObject Name="isPIIEnabled" Type="FieldArgument">
+                        <isactr:FieldObject.Value>
+                          <InArgument x:TypeArguments="x:Boolean">False</InArgument>
+                        </isactr:FieldObject.Value>
+                      </isactr:FieldObject>
+                      <isactr:FieldObject Name="isFilterPIIEnabled" Type="FieldArgument" />
+                      <isactr:FieldObject Name="languageCode" Type="FieldArgument" />
+                      <isactr:FieldObject Name="piiEntityCategories_array" Type="FieldArgument" />
+                      <isactr:FieldObject Name="confidenceThreshold" Type="FieldArgument" />
+                      <isactr:FieldObject Name="topK" Type="FieldArgument" />
+                      <isactr:FieldObject Name="contextGrounding" Type="FieldArgument">
+                        <isactr:FieldObject.Value>
+                          <InArgument x:TypeArguments="x:String">None</InArgument>
+                        </isactr:FieldObject.Value>
+                      </isactr:FieldObject>
+                      <isactr:FieldObject Name="_file" Type="FieldArgument" />
+                      <isactr:FieldObject Name="folderKey" Type="FieldArgument" />
+                      <isactr:FieldObject Name="topP" Type="FieldArgument" />
+                      <isactr:FieldObject Name="indexID" Type="FieldArgument" />
+                      <isactr:FieldObject Name="numberOfResults" Type="FieldArgument" />
+                      <isactr:FieldObject Name="top_p" Type="FieldArgument">
+                        <isactr:FieldObject.Value>
+                          <InArgument x:TypeArguments="x:Int64">1</InArgument>
+                        </isactr:FieldObject.Value>
+                      </isactr:FieldObject>
+                      <isactr:FieldObject Name="instruction" Type="FieldArgument">
+                        <isactr:FieldObject.Value>
+                          <InArgument x:TypeArguments="x:String">[string.Format("""You are an expert HR assistant analyzing candidate interview replies. {0}Respond concisely and only with the classification label.""", Environment.NewLine)]</InArgument>
+                        </isactr:FieldObject.Value>
+                      </isactr:FieldObject>
+                      <isactr:FieldObject Name="max_tokens" Type="FieldArgument">
+                        <isactr:FieldObject.Value>
+                          <InArgument x:TypeArguments="x:Int64" />
+                        </isactr:FieldObject.Value>
+                      </isactr:FieldObject>
+                      <isactr:FieldObject Name="temperature" Type="FieldArgument">
+                        <isactr:FieldObject.Value>
+                          <InArgument x:TypeArguments="x:Double">0</InArgument>
+                        </isactr:FieldObject.Value>
+                      </isactr:FieldObject>
+                      <isactr:FieldObject Name="frequency_penalty" Type="FieldArgument">
+                        <isactr:FieldObject.Value>
+                          <InArgument x:TypeArguments="x:Int64">0</InArgument>
+                        </isactr:FieldObject.Value>
+                      </isactr:FieldObject>
+                      <isactr:FieldObject Name="presence_penalty" Type="FieldArgument">
+                        <isactr:FieldObject.Value>
+                          <InArgument x:TypeArguments="x:Int64">0</InArgument>
+                        </isactr:FieldObject.Value>
+                      </isactr:FieldObject>
+                      <isactr:FieldObject Name="n" Type="FieldArgument">
+                        <isactr:FieldObject.Value>
+                          <InArgument x:TypeArguments="x:Int64">1</InArgument>
+                        </isactr:FieldObject.Value>
+                      </isactr:FieldObject>
+                      <isactr:FieldObject Name="_stop" Type="FieldArgument">
+                        <isactr:FieldObject.Value>
+                          <InArgument x:TypeArguments="x:String" />
+                        </isactr:FieldObject.Value>
+                      </isactr:FieldObject>
+                      <isactr:FieldObject Name="out_text" Type="FieldArgument">
+                        <isactr:FieldObject.Value>
+                          <OutArgument x:TypeArguments="x:String">[str_Reply]</OutArgument>
+                        </isactr:FieldObject.Value>
+                      </isactr:FieldObject>
+                      <isactr:FieldObject Name="out_maskedText" Type="FieldArgument">
+                        <isactr:FieldObject.Value>
+                          <OutArgument x:TypeArguments="x:String" />
+                        </isactr:FieldObject.Value>
+                      </isactr:FieldObject>
+                      <isactr:FieldObject Name="Jit_v2_sub_generateChatCompletion" Type="FieldArgument">
+                        <isactr:FieldObject.Value>
+                          <OutArgument x:TypeArguments="uiascb:v2_sub_generateChatCompletion_Create" />
+                        </isactr:FieldObject.Value>
+                      </isactr:FieldObject>
+                      <isactr:FieldObject Name="out_contextGroundingCitationsString" Type="FieldArgument">
+                        <isactr:FieldObject.Value>
+                          <OutArgument x:TypeArguments="x:String" />
+                        </isactr:FieldObject.Value>
+                      </isactr:FieldObject>
+                    </isactr:ConnectorActivity.FieldObjects>
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsAnnotationDocked">True</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                  </isactr:ConnectorActivity>
+                  <Switch x:TypeArguments="x:String" DisplayName="Switch, Reschedule interview based on email reply" Expression="[str_Reply.Trim]" sap:VirtualizedContainerService.HintSize="490,3188" sap2010:WorkflowViewState.IdRef="Switch`1_2">
+                    <Switch.Default>
+                      <Sequence DisplayName="Default" sap:VirtualizedContainerService.HintSize="488,25.333333333333332" sap2010:WorkflowViewState.IdRef="Sequence_20">
+                        <sap:WorkflowViewStateService.ViewState>
+                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                            <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                            <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                          </scg:Dictionary>
+                        </sap:WorkflowViewStateService.ViewState>
+                      </Sequence>
+                    </Switch.Default>
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                        <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                    <Sequence x:Key="Reschedule" DisplayName="Extract reschedule date and time and create calendar event" sap:VirtualizedContainerService.HintSize="488,2694" sap2010:WorkflowViewState.IdRef="Sequence_18">
+                      <Sequence.Variables>
+                        <Variable x:TypeArguments="x:String" Name="Reschedule_DateTime" />
+                        <Variable x:TypeArguments="x:String" Name="str_ExistingEventTimeSlot" />
+                      </Sequence.Variables>
+                      <sap:WorkflowViewStateService.ViewState>
+                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                        </scg:Dictionary>
+                      </sap:WorkflowViewStateService.ViewState>
+                      <ui:LogMessage DisplayName="Log a message about rescheduling interview" sap:VirtualizedContainerService.HintSize="454,173" sap2010:WorkflowViewState.IdRef="LogMessage_10" Level="Info" Message="[&quot;Rescheduling Interview&quot;]" />
+                      <ui:LogMessage DisplayName="Log message about converting received time" sap:VirtualizedContainerService.HintSize="454,173" sap2010:WorkflowViewState.IdRef="LogMessage_11" Level="Info" Message="[&quot;Converting received time from attendees to timezon&quot;]" />
+                      <isactr:ConnectorActivity sap2010:Annotation.AnnotationText="Extract Date and Time From Attendees Mail Body" Configuration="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" ConnectionId="a8359a23-d531-40f6-a4b8-c3997d3ef10a" DisplayName="Extract interview reschedule date and time." sap:VirtualizedContainerService.HintSize="454,450" sap2010:WorkflowViewState.IdRef="ConnectorActivity_8" UiPathActivityTypeId="aba52a00-4c05-318d-8f99-5ad924b2f277">
+                        <isactr:ConnectorActivity.FieldObjects>
+                          <isactr:FieldObject Name="modelName" Type="FieldArgument">
+                            <isactr:FieldObject.Value>
+                              <InArgument x:TypeArguments="x:String">gpt-4o-2024-11-20</InArgument>
+                            </isactr:FieldObject.Value>
+                          </isactr:FieldObject>
+                          <isactr:FieldObject Name="prompt" Type="FieldArgument">
+                            <isactr:FieldObject.Value>
+                              <InArgument x:TypeArguments="x:String" xml:space="preserve">["You are an assistant that extracts structured scheduling information From email text. 
+
+The email content Is provided below. 
+Your task Is To identify the interview reschedule Date And time, 
+And Return it strictly In this exact format: 
+yyyy-MM-ddTHH:mm:ss.0000000 
+
+Example output: 
+2025-11-07T16:30:00.0000000 
+
+Email text:" + CurrentEmail.Body + "
+
+Rules:
+- Extract the first valid rescheduled interview Date And time mentioned In the email.
+-Check the Date and Time carefully and extract exact Date and Time
+- If only the Date Is mentioned (no time), use 12:00:00 PM  As the Default time.
+- If the email mentions a time zone (e.g., IST, PST, UTC), ignore it And convert time As written.
+- Respond ONLY With the Date And time In the required format.
+- Do Not include any text, explanation, quotes, Or additional characters."]</InArgument>
+                            </isactr:FieldObject.Value>
+                          </isactr:FieldObject>
+                          <isactr:FieldObject Name="isPIIEnabled" Type="FieldArgument">
+                            <isactr:FieldObject.Value>
+                              <InArgument x:TypeArguments="x:Boolean">False</InArgument>
+                            </isactr:FieldObject.Value>
+                          </isactr:FieldObject>
+                          <isactr:FieldObject Name="isFilterPIIEnabled" Type="FieldArgument" />
+                          <isactr:FieldObject Name="languageCode" Type="FieldArgument" />
+                          <isactr:FieldObject Name="piiEntityCategories_array" Type="FieldArgument" />
+                          <isactr:FieldObject Name="confidenceThreshold" Type="FieldArgument" />
+                          <isactr:FieldObject Name="topK" Type="FieldArgument" />
+                          <isactr:FieldObject Name="contextGrounding" Type="FieldArgument">
+                            <isactr:FieldObject.Value>
+                              <InArgument x:TypeArguments="x:String">None</InArgument>
+                            </isactr:FieldObject.Value>
+                          </isactr:FieldObject>
+                          <isactr:FieldObject Name="_file" Type="FieldArgument" />
+                          <isactr:FieldObject Name="folderKey" Type="FieldArgument" />
+                          <isactr:FieldObject Name="topP" Type="FieldArgument" />
+                          <isactr:FieldObject Name="indexID" Type="FieldArgument" />
+                          <isactr:FieldObject Name="numberOfResults" Type="FieldArgument" />
+                          <isactr:FieldObject Name="top_p" Type="FieldArgument">
+                            <isactr:FieldObject.Value>
+                              <InArgument x:TypeArguments="x:Int64">1</InArgument>
+                            </isactr:FieldObject.Value>
+                          </isactr:FieldObject>
+                          <isactr:FieldObject Name="instruction" Type="FieldArgument">
+                            <isactr:FieldObject.Value>
+                              <InArgument x:TypeArguments="x:String" xml:space="preserve">You are an intelligent AI assistant designed to analyze interview-related email messages 
+and extract structured scheduling information. 
+
+Your main goal is to accurately identify interview reschedule requests 
+and extract the rescheduled date and time in a strict machine-readable format. 
+You must always respond with clean, valid output that can be directly parsed by a program. 
+
+Guidelines:
+- Focus only on extracting the new interview date and time if mentioned.
+- Ignore unrelated text such as greetings, signatures, or other dates not related to rescheduling.
+- If multiple dates or times appear, select the one that clearly represents the rescheduled interview slot.
+- You must always output the date and time in this exact format:
+  yyyy-MM-ddTHH:mm:ss.0000000
+- Do not include timezone offsets, text, explanations, or quotation marks.</InArgument>
+                            </isactr:FieldObject.Value>
+                          </isactr:FieldObject>
+                          <isactr:FieldObject Name="max_tokens" Type="FieldArgument">
+                            <isactr:FieldObject.Value>
+                              <InArgument x:TypeArguments="x:Int64" />
+                            </isactr:FieldObject.Value>
+                          </isactr:FieldObject>
+                          <isactr:FieldObject Name="temperature" Type="FieldArgument">
+                            <isactr:FieldObject.Value>
+                              <InArgument x:TypeArguments="x:Double">0</InArgument>
+                            </isactr:FieldObject.Value>
+                          </isactr:FieldObject>
+                          <isactr:FieldObject Name="frequency_penalty" Type="FieldArgument">
+                            <isactr:FieldObject.Value>
+                              <InArgument x:TypeArguments="x:Int64">0</InArgument>
+                            </isactr:FieldObject.Value>
+                          </isactr:FieldObject>
+                          <isactr:FieldObject Name="presence_penalty" Type="FieldArgument">
+                            <isactr:FieldObject.Value>
+                              <InArgument x:TypeArguments="x:Int64">0</InArgument>
+                            </isactr:FieldObject.Value>
+                          </isactr:FieldObject>
+                          <isactr:FieldObject Name="n" Type="FieldArgument">
+                            <isactr:FieldObject.Value>
+                              <InArgument x:TypeArguments="x:Int64">1</InArgument>
+                            </isactr:FieldObject.Value>
+                          </isactr:FieldObject>
+                          <isactr:FieldObject Name="_stop" Type="FieldArgument">
+                            <isactr:FieldObject.Value>
+                              <InArgument x:TypeArguments="x:String" />
+                            </isactr:FieldObject.Value>
+                          </isactr:FieldObject>
+                          <isactr:FieldObject Name="out_text" Type="FieldArgument">
+                            <isactr:FieldObject.Value>
+                              <OutArgument x:TypeArguments="x:String">[Reschedule_DateTime]</OutArgument>
+                            </isactr:FieldObject.Value>
+                          </isactr:FieldObject>
+                          <isactr:FieldObject Name="out_maskedText" Type="FieldArgument">
+                            <isactr:FieldObject.Value>
+                              <OutArgument x:TypeArguments="x:String" />
+                            </isactr:FieldObject.Value>
+                          </isactr:FieldObject>
+                          <isactr:FieldObject Name="Jit_v2_sub_generateChatCompletion" Type="FieldArgument">
+                            <isactr:FieldObject.Value>
+                              <OutArgument x:TypeArguments="uiascb:v2_sub_generateChatCompletion_Create" />
+                            </isactr:FieldObject.Value>
+                          </isactr:FieldObject>
+                          <isactr:FieldObject Name="out_contextGroundingCitationsString" Type="FieldArgument">
+                            <isactr:FieldObject.Value>
+                              <OutArgument x:TypeArguments="x:String" />
+                            </isactr:FieldObject.Value>
+                          </isactr:FieldObject>
+                        </isactr:ConnectorActivity.FieldObjects>
+                        <sap:WorkflowViewStateService.ViewState>
+                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                            <x:Boolean x:Key="IsAnnotationDocked">True</x:Boolean>
+                          </scg:Dictionary>
+                        </sap:WorkflowViewStateService.ViewState>
+                      </isactr:ConnectorActivity>
+                      <isactr:ConnectorActivity sap2010:Annotation.AnnotationText="To find existing event convert start DateTime and End DateTime Provided in config to DateTimeOffset" Configuration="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" ConnectionId="a8359a23-d531-40f6-a4b8-c3997d3ef10a" DisplayName="Convert date and time to ISO 8601 format." sap:VirtualizedContainerService.HintSize="454,461" sap2010:WorkflowViewState.IdRef="ConnectorActivity_9" UiPathActivityTypeId="aba52a00-4c05-318d-8f99-5ad924b2f277">
+                        <isactr:ConnectorActivity.FieldObjects>
+                          <isactr:FieldObject Name="modelName" Type="FieldArgument">
+                            <isactr:FieldObject.Value>
+                              <InArgument x:TypeArguments="x:String">gpt-4o-2024-11-20</InArgument>
+                            </isactr:FieldObject.Value>
+                          </isactr:FieldObject>
+                          <isactr:FieldObject Name="prompt" Type="FieldArgument">
+                            <isactr:FieldObject.Value>
+                              <InArgument x:TypeArguments="x:String" xml:space="preserve">["Extract the event’s original start date and time, and the original end date and time from the email body"+CurrentEmail.Body+", I don't want the rescheduling time. I want date time for which the event was scheduled."+
+"Convert the following Date And time Into ISO 8601 format (yyyy-MM-ddTHH:mm:ss.0000000). 
+Strictly follow this sequence: StartDateTime,EndDateTime. 
+Both should be separated By a Single comma With no spaces Or text around them.
+
+StartDate:"+"As extracted from email body"+"
+StartTime:"+"As extracted from email body"+"
+EndDate: "+"As extracted from email body"+"
+EndTime:" + "As extracted from email body"+"
+Expected Output:
+2025-11-10T12:00:00.0000000,2025-11-10T21:00:00.0000000
+"]</InArgument>
+                            </isactr:FieldObject.Value>
+                          </isactr:FieldObject>
+                          <isactr:FieldObject Name="isPIIEnabled" Type="FieldArgument">
+                            <isactr:FieldObject.Value>
+                              <InArgument x:TypeArguments="x:Boolean">False</InArgument>
+                            </isactr:FieldObject.Value>
+                          </isactr:FieldObject>
+                          <isactr:FieldObject Name="isFilterPIIEnabled" Type="FieldArgument" />
+                          <isactr:FieldObject Name="languageCode" Type="FieldArgument" />
+                          <isactr:FieldObject Name="piiEntityCategories_array" Type="FieldArgument" />
+                          <isactr:FieldObject Name="confidenceThreshold" Type="FieldArgument" />
+                          <isactr:FieldObject Name="topK" Type="FieldArgument" />
+                          <isactr:FieldObject Name="contextGrounding" Type="FieldArgument">
+                            <isactr:FieldObject.Value>
+                              <InArgument x:TypeArguments="x:String">None</InArgument>
+                            </isactr:FieldObject.Value>
+                          </isactr:FieldObject>
+                          <isactr:FieldObject Name="_file" Type="FieldArgument" />
+                          <isactr:FieldObject Name="folderKey" Type="FieldArgument" />
+                          <isactr:FieldObject Name="topP" Type="FieldArgument" />
+                          <isactr:FieldObject Name="indexID" Type="FieldArgument" />
+                          <isactr:FieldObject Name="numberOfResults" Type="FieldArgument" />
+                          <isactr:FieldObject Name="top_p" Type="FieldArgument">
+                            <isactr:FieldObject.Value>
+                              <InArgument x:TypeArguments="x:Int64">1</InArgument>
+                            </isactr:FieldObject.Value>
+                          </isactr:FieldObject>
+                          <isactr:FieldObject Name="instruction" Type="FieldArgument">
+                            <isactr:FieldObject.Value>
+                              <InArgument x:TypeArguments="x:String">You are a date-time formatter that converts user-provided dates and times into ISO 8601 format used by Microsoft Graph APIs. You must only return one line containing the formatted start and end timestamps separated by a comma, without any explanation or extra text.</InArgument>
+                            </isactr:FieldObject.Value>
+                          </isactr:FieldObject>
+                          <isactr:FieldObject Name="max_tokens" Type="FieldArgument">
+                            <isactr:FieldObject.Value>
+                              <InArgument x:TypeArguments="x:Int64" />
+                            </isactr:FieldObject.Value>
+                          </isactr:FieldObject>
+                          <isactr:FieldObject Name="temperature" Type="FieldArgument">
+                            <isactr:FieldObject.Value>
+                              <InArgument x:TypeArguments="x:Double">0</InArgument>
+                            </isactr:FieldObject.Value>
+                          </isactr:FieldObject>
+                          <isactr:FieldObject Name="frequency_penalty" Type="FieldArgument">
+                            <isactr:FieldObject.Value>
+                              <InArgument x:TypeArguments="x:Int64">0</InArgument>
+                            </isactr:FieldObject.Value>
+                          </isactr:FieldObject>
+                          <isactr:FieldObject Name="presence_penalty" Type="FieldArgument">
+                            <isactr:FieldObject.Value>
+                              <InArgument x:TypeArguments="x:Int64">0</InArgument>
+                            </isactr:FieldObject.Value>
+                          </isactr:FieldObject>
+                          <isactr:FieldObject Name="n" Type="FieldArgument">
+                            <isactr:FieldObject.Value>
+                              <InArgument x:TypeArguments="x:Int64">1</InArgument>
+                            </isactr:FieldObject.Value>
+                          </isactr:FieldObject>
+                          <isactr:FieldObject Name="_stop" Type="FieldArgument">
+                            <isactr:FieldObject.Value>
+                              <InArgument x:TypeArguments="x:String" />
+                            </isactr:FieldObject.Value>
+                          </isactr:FieldObject>
+                          <isactr:FieldObject Name="out_text" Type="FieldArgument">
+                            <isactr:FieldObject.Value>
+                              <OutArgument x:TypeArguments="x:String">[str_ExistingEventTimeSlot]</OutArgument>
+                            </isactr:FieldObject.Value>
+                          </isactr:FieldObject>
+                          <isactr:FieldObject Name="out_maskedText" Type="FieldArgument">
+                            <isactr:FieldObject.Value>
+                              <OutArgument x:TypeArguments="x:String" />
+                            </isactr:FieldObject.Value>
+                          </isactr:FieldObject>
+                          <isactr:FieldObject Name="Jit_v2_sub_generateChatCompletion" Type="FieldArgument">
+                            <isactr:FieldObject.Value>
+                              <OutArgument x:TypeArguments="uiascb:v2_sub_generateChatCompletion_Create" />
+                            </isactr:FieldObject.Value>
+                          </isactr:FieldObject>
+                          <isactr:FieldObject Name="out_contextGroundingCitationsString" Type="FieldArgument">
+                            <isactr:FieldObject.Value>
+                              <OutArgument x:TypeArguments="x:String" />
+                            </isactr:FieldObject.Value>
+                          </isactr:FieldObject>
+                        </isactr:ConnectorActivity.FieldObjects>
+                        <sap:WorkflowViewStateService.ViewState>
+                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                            <x:Boolean x:Key="IsAnnotationDocked">True</x:Boolean>
+                          </scg:Dictionary>
+                        </sap:WorkflowViewStateService.ViewState>
+                      </isactr:ConnectorActivity>
+                      <umac:ForEachEventConnections BrowserCalendarGroupId="{x:Reference __ReferenceID1}" BrowserGroupId="{x:Reference __ReferenceID2}" Calendar="{x:Null}" CalendarIdBackup="{x:Reference __ReferenceID0}" ConnectionAccountName="{x:Null}" Filter="{x:Null}" Length="{x:Null}" QueryFilter="{x:Null}" sap2010:Annotation.AnnotationText="for each event" AuthScopesInvalid="False" BrowserCalendarFriendlyName="Calendar" BrowserCalendarId="AAMkAGE1MGIyODhmLTkzMzctNGFjNi1hZTYzLWI5OTE5NjczZjcwNABGAAAAAACT0xXT5yMtQbrBSUEl2knWBwBSaoe7qqqiRrY36q7skfdFAAAAAAEGAABSaoe7qqqiRrY36q7skfdFAAAAAIKMAAA=" CalendarInputMode="Browse" ConnectionId="b323a494-5757-4cf9-8f32-cca3f2e1db32" CurrentItemVariableName="CurrentEvent" DisplayName="Reschedule interview event in calendar" EndDate="[DateTimeOffset.Parse(str_ExistingEventTimeSlot.Split(&quot;,&quot;)(1))]" FilterSelectionMode="ConditionBuilder" sap:VirtualizedContainerService.HintSize="454,1377" sap2010:WorkflowViewState.IdRef="ForEachEventConnections_2" MaxResults="50" PreferredReturnTimezone="UTC" StartDate="[DateTimeOffset.Parse(str_ExistingEventTimeSlot.Split(&quot;,&quot;)(0))]" UseConnectionService="True">
+                        <umac:ForEachEventConnections.Body>
+                          <ActivityAction x:TypeArguments="umcm:O365EventItem, x:Int32">
+                            <ActivityAction.Argument1>
+                              <DelegateInArgument x:TypeArguments="umcm:O365EventItem" Name="CurrentEvent" />
+                            </ActivityAction.Argument1>
+                            <ActivityAction.Argument2>
+                              <DelegateInArgument x:TypeArguments="x:Int32" Name="CurrentEventIndex" />
+                            </ActivityAction.Argument2>
+                            <Sequence DisplayName="Do steps" sap:VirtualizedContainerService.HintSize="452,1061" sap2010:WorkflowViewState.IdRef="Sequence_17">
+                              <sap:WorkflowViewStateService.ViewState>
+                                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                </scg:Dictionary>
+                              </sap:WorkflowViewStateService.ViewState>
+                              <If Condition="[CurrentEvent.Subject.ToString.Contains(&quot;Survey Review Meeting&quot;) OR CurrentEvent.Subject.ToString.Contains(&quot;Rescheduled: Survey Review Meeting&quot;)]" DisplayName="If - Update event details" sap:VirtualizedContainerService.HintSize="418,1001" sap2010:WorkflowViewState.IdRef="If_3">
+                                <sap:WorkflowViewStateService.ViewState>
+                                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                    <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                  </scg:Dictionary>
+                                </sap:WorkflowViewStateService.ViewState>
+                                <If.Then>
+                                  <Sequence DisplayName="Update the details of an event" sap:VirtualizedContainerService.HintSize="416,781" sap2010:WorkflowViewState.IdRef="Sequence_15">
+                                    <Sequence.Variables>
+                                      <Variable x:TypeArguments="umcm:O365EventItem" Name="meetingDetails" />
+                                    </Sequence.Variables>
+                                    <sap:WorkflowViewStateService.ViewState>
+                                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                      </scg:Dictionary>
+                                    </sap:WorkflowViewStateService.ViewState>
+                                    <umac:ModifyEventConnections AddArgumentAttachments="{x:Null}" AddAttachments="{x:Null}" AddCategories="{x:Null}" AddOptionalAttendees="{x:Null}" AddRequiredAttendees="{x:Null}" AddResourceAttendees="{x:Null}" ConnectionAccountName="{x:Null}" ContinueOnError="{x:Null}" Importance="{x:Null}" Location="{x:Null}" MeetingUrl="{x:Null}" OverwriteArgumentAttachments="{x:Null}" OverwriteAttachments="{x:Null}" OverwriteCategories="{x:Null}" OverwriteOptionalAttendees="{x:Null}" OverwriteRequiredAttendees="{x:Null}" OverwriteResourceAttendees="{x:Null}" Recurrence="{x:Null}" RemoveArgumentAttachments="{x:Null}" RemoveAttachments="{x:Null}" RemoveCategories="{x:Null}" RemoveOptionalAttendees="{x:Null}" RemoveRequiredAttendees="{x:Null}" RemoveResourceAttendees="{x:Null}" Sensitivity="{x:Null}" AddAttachmentInputMode="Existing" AllDayEvent="False" AuthScopesInvalid="False" ChangeAttachments="NoChange" ChangeCategories="Overwrite" ChangeOptionalAttendees="NoChange" ChangeRequiredAttendees="NoChange" ChangeResourceAttendees="NoChange" ConnectionId="b323a494-5757-4cf9-8f32-cca3f2e1db32" DisplayName="Update the details of an event" EndDateTime="[DateTimeOffset.Parse(Reschedule_DateTime).AddMinutes(30)]" Event="[CurrentEvent]" sap:VirtualizedContainerService.HintSize="382,439" sap2010:WorkflowViewState.IdRef="ModifyEventConnections_2" IsOnlineMeeting="True" OverwriteAttachmentInputMode="Existing" PreferredReturnTimezone="India Standard Time" RemoveAttachmentInputMode="Existing" Result="[meetingDetails]" StartDateTime="[DateTimeOffset.Parse(Reschedule_DateTime)]" Timezone="India Standard Time" Title="[in_Config(&quot;EventTitleRescheduled&quot;).ToString]" UseConnectionService="True">
+                                      <umac:ModifyEventConnections.Description>
+                                        <InArgument x:TypeArguments="x:String" />
+                                      </umac:ModifyEventConnections.Description>
+                                      <umac:ModifyEventConnections.ShowAs>
+                                        <InArgument x:TypeArguments="s:Nullable(umace:FreeBusyStatus)">
+                                          <Literal x:TypeArguments="s:Nullable(umace:FreeBusyStatus)" Value="Busy" />
+                                        </InArgument>
+                                      </umac:ModifyEventConnections.ShowAs>
+                                      <sap:WorkflowViewStateService.ViewState>
+                                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                          <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                        </scg:Dictionary>
+                                      </sap:WorkflowViewStateService.ViewState>
+                                    </umac:ModifyEventConnections>
+                                    <ui:LogMessage DisplayName="Log a message indicating successful interview reschedule" sap:VirtualizedContainerService.HintSize="382,57.333333333333336" sap2010:WorkflowViewState.IdRef="LogMessage_12" Level="Info" Message="[&quot;Interview reschedule successfully&quot;]">
+                                      <sap:WorkflowViewStateService.ViewState>
+                                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                          <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                          <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                        </scg:Dictionary>
+                                      </sap:WorkflowViewStateService.ViewState>
+                                    </ui:LogMessage>
+                                    <ui:InvokeWorkflowFile ArgumentsVariable="{x:Null}" ContinueOnError="{x:Null}" DisplayName="UpdateTrackingFile - Invoke Workflow File (UpdateTrackingFile.xaml)" sap:VirtualizedContainerService.HintSize="382,177" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_1" UnSafe="False" WorkflowFileName="UpdateTrackingFile.xaml">
+                                      <ui:InvokeWorkflowFile.Arguments>
+                                        <InArgument x:TypeArguments="scg:Dictionary(x:String, x:Object)" x:Key="in_Config">[in_Config]</InArgument>
+                                        <InArgument x:TypeArguments="x:String" x:Key="in_meetDateTime">[meetingDetails.StartDateTime.ToString]</InArgument>
+                                        <InArgument x:TypeArguments="x:String" x:Key="in_userMail">[in_userMail]</InArgument>
+                                      </ui:InvokeWorkflowFile.Arguments>
+                                    </ui:InvokeWorkflowFile>
+                                    <ui:Break DisplayName="Break the loop" sap:VirtualizedContainerService.HintSize="382,48" sap2010:WorkflowViewState.IdRef="Break_2" />
+                                  </Sequence>
+                                </If.Then>
+                                <If.Else>
+                                  <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="416,91" sap2010:WorkflowViewState.IdRef="Sequence_16">
+                                    <sap:WorkflowViewStateService.ViewState>
+                                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                      </scg:Dictionary>
+                                    </sap:WorkflowViewStateService.ViewState>
+                                  </Sequence>
+                                </If.Else>
+                              </If>
+                            </Sequence>
+                          </ActivityAction>
+                        </umac:ForEachEventConnections.Body>
+                        <umac:ForEachEventConnections.CalendarArgument>
+                          <umacm:CalendarArgument ConnectionDescriptor="{x:Null}" Existing="{x:Null}" BrowserCalendarId="AAMkAGE1MGIyODhmLTkzMzctNGFjNi1hZTYzLWI5OTE5NjczZjcwNABGAAAAAACT0xXT5yMtQbrBSUEl2knWBwBSaoe7qqqiRrY36q7skfdFAAAAAAEGAABSaoe7qqqiRrY36q7skfdFAAAAAIKMAAA=" BrowserFriendlyName="Calendar" ConnectionKey="d4fd1ad4-569e-4810-87fd-2976c6f55489" InputMode="Browse">
+                            <umacm:CalendarArgument.Backup>
+                              <usau:BackupSlot x:TypeArguments="umace:ECalendarMode" x:Name="__ReferenceID0" StoredValue="Browse">
+                                <usau:BackupSlot.BackupValues>
+                                  <scg:Dictionary x:TypeArguments="umace:ECalendarMode, scg:List(x:Object)" />
+                                </usau:BackupSlot.BackupValues>
+                              </usau:BackupSlot>
+                            </umacm:CalendarArgument.Backup>
+                            <umacm:CalendarArgument.BrowserCalendarGroupId>
+                              <InArgument x:TypeArguments="x:String" x:Name="__ReferenceID1" />
+                            </umacm:CalendarArgument.BrowserCalendarGroupId>
+                            <umacm:CalendarArgument.BrowserGroupId>
+                              <InArgument x:TypeArguments="x:String" x:Name="__ReferenceID2" />
+                            </umacm:CalendarArgument.BrowserGroupId>
+                          </umacm:CalendarArgument>
+                        </umac:ForEachEventConnections.CalendarArgument>
+                        <umac:ForEachEventConnections.FilterSelectionBackup>
+                          <usau:BackupSlot x:TypeArguments="umace:EventFilterMode" StoredValue="ConditionBuilder">
+                            <usau:BackupSlot.BackupValues>
+                              <scg:Dictionary x:TypeArguments="umace:EventFilterMode, scg:List(x:Object)" />
+                            </usau:BackupSlot.BackupValues>
+                          </usau:BackupSlot>
+                        </umac:ForEachEventConnections.FilterSelectionBackup>
+                        <sap:WorkflowViewStateService.ViewState>
+                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                            <x:Boolean x:Key="IsAnnotationDocked">True</x:Boolean>
+                          </scg:Dictionary>
+                        </sap:WorkflowViewStateService.ViewState>
+                      </umac:ForEachEventConnections>
+                    </Sequence>
+                    <Sequence x:Key="Accepted" DisplayName="Log information about interview meeting link acceptance" sap:VirtualizedContainerService.HintSize="488,224" sap2010:WorkflowViewState.IdRef="Sequence_19">
+                      <sap:WorkflowViewStateService.ViewState>
+                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                        </scg:Dictionary>
+                      </sap:WorkflowViewStateService.ViewState>
+                      <ui:LogMessage DisplayName="Log information about interview meeting link acceptance" sap:VirtualizedContainerService.HintSize="454,164" sap2010:WorkflowViewState.IdRef="LogMessage_13" Level="Info" Message="[&quot;Attendees Accept the Interview Meeting Link&quot;]" />
+                    </Sequence>
+                  </Switch>
+                </Sequence>
+              </ActivityAction>
+            </umam:ForEachEmailConnections.Body>
+            <umam:ForEachEmailConnections.Filter>
+              <umamf:MailFilterCollection LogicalOperator="And">
+                <umamf:MailFilterCollection.Filters>
+                  <umamf:MailFilterElement DateValue="{x:Null}" Criteria="From" DateOperator="NewerThan" InStringValue="[in_userMail]" StringOperator="Contains" TypeOperator="Equals" TypeValue="Email" />
+                  <umamf:MailFilterElement DateValue="{x:Null}" Criteria="Subject" DateOperator="NewerThan" InStringValue="[in_Config(&quot;EventTitle&quot;).ToString]" StringOperator="Contains" TypeOperator="Equals" TypeValue="Email" />
+                </umamf:MailFilterCollection.Filters>
+              </umamf:MailFilterCollection>
+            </umam:ForEachEmailConnections.Filter>
+            <umam:ForEachEmailConnections.FilterSelectionBackup>
+              <usau:BackupSlot x:TypeArguments="umame:FilterMode" StoredValue="ConditionBuilder">
+                <usau:BackupSlot.BackupValues>
+                  <scg:Dictionary x:TypeArguments="umame:FilterMode, scg:List(x:Object)" />
+                </usau:BackupSlot.BackupValues>
+              </usau:BackupSlot>
+            </umam:ForEachEmailConnections.FilterSelectionBackup>
+            <umam:ForEachEmailConnections.MailFolderArgument>
+              <umamm:MailFolderArgument ConnectionDescriptor="{x:Null}" ManualEntryFolder="{x:Null}" BrowserFolder="Inbox" BrowserFolderId="Inbox" ConnectionKey="b323a494-5757-4cf9-8f32-cca3f2e1db32" SelectionMode="Browse">
+                <umamm:MailFolderArgument.Backup>
+                  <usau:BackupSlot x:TypeArguments="umame:ItemSelectionMode" x:Name="__ReferenceID4" StoredValue="Browse">
+                    <usau:BackupSlot.BackupValues>
+                      <scg:Dictionary x:TypeArguments="umame:ItemSelectionMode, scg:List(x:Object)" />
+                    </usau:BackupSlot.BackupValues>
+                  </usau:BackupSlot>
+                </umamm:MailFolderArgument.Backup>
+              </umamm:MailFolderArgument>
+            </umam:ForEachEmailConnections.MailFolderArgument>
+            <umam:ForEachEmailConnections.MailboxArg>
+              <umamm:MailboxArgument Backup="{x:Reference __ReferenceID3}" SharedMailbox="{x:Null}" UseSharedMailbox="False" />
+            </umam:ForEachEmailConnections.MailboxArg>
+            <umam:ForEachEmailConnections.MailboxBackup>
+              <usau:BackupSlot x:TypeArguments="umame:MailboxSelectionMode" x:Name="__ReferenceID3" StoredValue="NoMailbox">
+                <usau:BackupSlot.BackupValues>
+                  <scg:Dictionary x:TypeArguments="umame:MailboxSelectionMode, scg:List(x:Object)" />
+                </usau:BackupSlot.BackupValues>
+              </usau:BackupSlot>
+            </umam:ForEachEmailConnections.MailboxBackup>
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                <x:Boolean x:Key="IsPinned">False</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+          </umam:ForEachEmailConnections>
+          <ui:CommentOut DisplayName="Comment Out" sap:VirtualizedContainerService.HintSize="526,48" sap2010:WorkflowViewState.IdRef="CommentOut_2">
+            <ui:CommentOut.Body>
+              <Sequence DisplayName="Ignored Activities" sap:VirtualizedContainerService.HintSize="450,168" sap2010:WorkflowViewState.IdRef="Sequence_22">
+                <sap:WorkflowViewStateService.ViewState>
+                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                  </scg:Dictionary>
+                </sap:WorkflowViewStateService.ViewState>
+                <umab:OutlookApplicationCard Account="Ayush.Patidar@accelirate.com" AccountMismatchBehavior="UseDefaultEmailAccount" sap2010:Annotation.AnnotationText="Use Outlook Deskstop mail scope to connect with outlook" DisplayName="Use Outlook Deskstop Mail Scope" sap:VirtualizedContainerService.HintSize="416,108" sap2010:WorkflowViewState.IdRef="OutlookApplicationCard_1">
+                  <umab:OutlookApplicationCard.Body>
+                    <ActivityAction x:TypeArguments="um:IMailQuickHandle">
+                      <ActivityAction.Argument>
+                        <DelegateInArgument x:TypeArguments="um:IMailQuickHandle" Name="Outlook" />
+                      </ActivityAction.Argument>
+                      <Sequence DisplayName="Do ,Steps" sap:VirtualizedContainerService.HintSize="518,634" sap2010:WorkflowViewState.IdRef="Sequence_4">
+                        <sap:WorkflowViewStateService.ViewState>
+                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                            <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                          </scg:Dictionary>
+                        </sap:WorkflowViewStateService.ViewState>
+                        <umab:ForEachEmailX sap2010:Annotation.AnnotationText="For each email in provided folder" DisplayName="Automatically reschedule interviews based on email replies" sap:VirtualizedContainerService.HintSize="484,574" sap2010:WorkflowViewState.IdRef="ForEachEmailX_2" IncludeSubfolders="False" Mails="[Outlook.Folder(in_Config(&quot;MailFolder&quot;))]" NumberOfEmailsLimit="1" RetrieveAttachments="False" UnreadOnly="True" WithAttachmentsOnly="False">
+                          <umab:ForEachEmailX.Body>
+                            <ActivityAction x:TypeArguments="snm:MailMessage, x:Int32">
+                              <ActivityAction.Argument1>
+                                <DelegateInArgument x:TypeArguments="snm:MailMessage" Name="CurrentMail" />
+                              </ActivityAction.Argument1>
+                              <ActivityAction.Argument2>
+                                <DelegateInArgument x:TypeArguments="x:Int32" Name="CurrentIndex" />
+                              </ActivityAction.Argument2>
+                              <Sequence DisplayName="Do ,Steps" sap:VirtualizedContainerService.HintSize="450,253" sap2010:WorkflowViewState.IdRef="Sequence_5">
+                                <Sequence.Variables>
+                                  <Variable x:TypeArguments="x:String" Name="CurrentMailBody" />
+                                </Sequence.Variables>
+                                <sap:WorkflowViewStateService.ViewState>
+                                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                  </scg:Dictionary>
+                                </sap:WorkflowViewStateService.ViewState>
+                                <Assign DisplayName="Assign email body to variable" sap:VirtualizedContainerService.HintSize="416,57" sap2010:WorkflowViewState.IdRef="Assign_1">
+                                  <Assign.To>
+                                    <OutArgument x:TypeArguments="x:String">[CurrentMailBody]</OutArgument>
+                                  </Assign.To>
+                                  <Assign.Value>
+                                    <InArgument x:TypeArguments="x:String">[CurrentMail.Body]</InArgument>
+                                  </Assign.Value>
+                                  <sap:WorkflowViewStateService.ViewState>
+                                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                      <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                      <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                    </scg:Dictionary>
+                                  </sap:WorkflowViewStateService.ViewState>
+                                </Assign>
+                                <isactr:ConnectorActivity sap2010:Annotation.AnnotationText="Classify Mail Based on Attendees mail body" Configuration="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" ConnectionId="62c86b5e-0019-4a16-af38-8a09a8f91ff6" DisplayName="Classify candidate interview reply intent" sap:VirtualizedContainerService.HintSize="416,88" sap2010:WorkflowViewState.IdRef="ConnectorActivity_4" UiPathActivityTypeId="aba52a00-4c05-318d-8f99-5ad924b2f277">
+                                  <isactr:ConnectorActivity.FieldObjects>
+                                    <isactr:FieldObject Name="modelName" Type="FieldArgument">
+                                      <isactr:FieldObject.Value>
+                                        <InArgument x:TypeArguments="x:String">gpt-4o-2024-11-20</InArgument>
+                                      </isactr:FieldObject.Value>
+                                    </isactr:FieldObject>
+                                    <isactr:FieldObject Name="prompt" Type="FieldArgument">
+                                      <isactr:FieldObject.Value>
+                                        <InArgument x:TypeArguments="x:String" xml:space="preserve">["You are a smart assistant that analyzes candidate replies to interview emails.
+
+Classify the intent of this email into one of these three categories:
+1. Accepted – if the candidate agrees to the interview time or confirms attendance.
+2. Reschedule – if the candidate requests a new time or date.
+Mail :"+CurrentMailBody]</InArgument>
+                                      </isactr:FieldObject.Value>
+                                    </isactr:FieldObject>
+                                    <isactr:FieldObject Name="isPIIEnabled" Type="FieldArgument">
+                                      <isactr:FieldObject.Value>
+                                        <InArgument x:TypeArguments="x:Boolean">False</InArgument>
+                                      </isactr:FieldObject.Value>
+                                    </isactr:FieldObject>
+                                    <isactr:FieldObject Name="isFilterPIIEnabled" Type="FieldArgument" />
+                                    <isactr:FieldObject Name="languageCode" Type="FieldArgument" />
+                                    <isactr:FieldObject Name="piiEntityCategories_array" Type="FieldArgument" />
+                                    <isactr:FieldObject Name="confidenceThreshold" Type="FieldArgument" />
+                                    <isactr:FieldObject Name="topK" Type="FieldArgument" />
+                                    <isactr:FieldObject Name="contextGrounding" Type="FieldArgument">
+                                      <isactr:FieldObject.Value>
+                                        <InArgument x:TypeArguments="x:String">None</InArgument>
+                                      </isactr:FieldObject.Value>
+                                    </isactr:FieldObject>
+                                    <isactr:FieldObject Name="_file" Type="FieldArgument" />
+                                    <isactr:FieldObject Name="folderKey" Type="FieldArgument" />
+                                    <isactr:FieldObject Name="topP" Type="FieldArgument" />
+                                    <isactr:FieldObject Name="indexID" Type="FieldArgument" />
+                                    <isactr:FieldObject Name="numberOfResults" Type="FieldArgument" />
+                                    <isactr:FieldObject Name="top_p" Type="FieldArgument">
+                                      <isactr:FieldObject.Value>
+                                        <InArgument x:TypeArguments="x:Int64">1</InArgument>
+                                      </isactr:FieldObject.Value>
+                                    </isactr:FieldObject>
+                                    <isactr:FieldObject Name="instruction" Type="FieldArgument">
+                                      <isactr:FieldObject.Value>
+                                        <InArgument x:TypeArguments="x:String">[string.Format("""You are an expert HR assistant analyzing candidate interview replies. {0}Respond concisely and only with the classification label.""", Environment.NewLine)]</InArgument>
+                                      </isactr:FieldObject.Value>
+                                    </isactr:FieldObject>
+                                    <isactr:FieldObject Name="max_tokens" Type="FieldArgument">
+                                      <isactr:FieldObject.Value>
+                                        <InArgument x:TypeArguments="x:Int64" />
+                                      </isactr:FieldObject.Value>
+                                    </isactr:FieldObject>
+                                    <isactr:FieldObject Name="temperature" Type="FieldArgument">
+                                      <isactr:FieldObject.Value>
+                                        <InArgument x:TypeArguments="x:Double">0</InArgument>
+                                      </isactr:FieldObject.Value>
+                                    </isactr:FieldObject>
+                                    <isactr:FieldObject Name="frequency_penalty" Type="FieldArgument">
+                                      <isactr:FieldObject.Value>
+                                        <InArgument x:TypeArguments="x:Int64">0</InArgument>
+                                      </isactr:FieldObject.Value>
+                                    </isactr:FieldObject>
+                                    <isactr:FieldObject Name="presence_penalty" Type="FieldArgument">
+                                      <isactr:FieldObject.Value>
+                                        <InArgument x:TypeArguments="x:Int64">0</InArgument>
+                                      </isactr:FieldObject.Value>
+                                    </isactr:FieldObject>
+                                    <isactr:FieldObject Name="n" Type="FieldArgument">
+                                      <isactr:FieldObject.Value>
+                                        <InArgument x:TypeArguments="x:Int64">1</InArgument>
+                                      </isactr:FieldObject.Value>
+                                    </isactr:FieldObject>
+                                    <isactr:FieldObject Name="_stop" Type="FieldArgument">
+                                      <isactr:FieldObject.Value>
+                                        <InArgument x:TypeArguments="x:String" />
+                                      </isactr:FieldObject.Value>
+                                    </isactr:FieldObject>
+                                    <isactr:FieldObject Name="out_text" Type="FieldArgument">
+                                      <isactr:FieldObject.Value>
+                                        <OutArgument x:TypeArguments="x:String">[str_Replay]</OutArgument>
+                                      </isactr:FieldObject.Value>
+                                    </isactr:FieldObject>
+                                    <isactr:FieldObject Name="out_maskedText" Type="FieldArgument">
+                                      <isactr:FieldObject.Value>
+                                        <OutArgument x:TypeArguments="x:String" />
+                                      </isactr:FieldObject.Value>
+                                    </isactr:FieldObject>
+                                    <isactr:FieldObject Name="Jit_v2_sub_generateChatCompletion" Type="FieldArgument">
+                                      <isactr:FieldObject.Value>
+                                        <OutArgument x:TypeArguments="uiascb:v2_sub_generateChatCompletion_Create" />
+                                      </isactr:FieldObject.Value>
+                                    </isactr:FieldObject>
+                                    <isactr:FieldObject Name="out_contextGroundingCitationsString" Type="FieldArgument">
+                                      <isactr:FieldObject.Value>
+                                        <OutArgument x:TypeArguments="x:String" />
+                                      </isactr:FieldObject.Value>
+                                    </isactr:FieldObject>
+                                  </isactr:ConnectorActivity.FieldObjects>
+                                  <sap:WorkflowViewStateService.ViewState>
+                                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                      <x:Boolean x:Key="IsAnnotationDocked">True</x:Boolean>
+                                    </scg:Dictionary>
+                                  </sap:WorkflowViewStateService.ViewState>
+                                </isactr:ConnectorActivity>
+                                <Switch x:TypeArguments="x:String" DisplayName="Switch, Reschedule interview based on email reply" Expression="[str_Replay.Trim]" sap:VirtualizedContainerService.HintSize="416,48" sap2010:WorkflowViewState.IdRef="Switch`1_1">
+                                  <Switch.Default>
+                                    <Sequence DisplayName="Default" sap:VirtualizedContainerService.HintSize="486.4,24.8" sap2010:WorkflowViewState.IdRef="Sequence_8">
+                                      <sap:WorkflowViewStateService.ViewState>
+                                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                          <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                          <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                        </scg:Dictionary>
+                                      </sap:WorkflowViewStateService.ViewState>
+                                    </Sequence>
+                                  </Switch.Default>
+                                  <sap:WorkflowViewStateService.ViewState>
+                                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                      <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                      <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                    </scg:Dictionary>
+                                  </sap:WorkflowViewStateService.ViewState>
+                                  <Sequence x:Key="Reschedule" DisplayName="Extract reschedule date and time and create calendar event" sap:VirtualizedContainerService.HintSize="488,2660.6666666666665" sap2010:WorkflowViewState.IdRef="Sequence_6">
+                                    <Sequence.Variables>
+                                      <Variable x:TypeArguments="x:String" Name="Reschedule_DateTime" />
+                                      <Variable x:TypeArguments="x:String" Name="str_ExistingEventTimeSlot" />
+                                    </Sequence.Variables>
+                                    <sap:WorkflowViewStateService.ViewState>
+                                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                      </scg:Dictionary>
+                                    </sap:WorkflowViewStateService.ViewState>
+                                    <ui:LogMessage DisplayName="Log a message about rescheduling interview" sap:VirtualizedContainerService.HintSize="454,175.33333333333334" sap2010:WorkflowViewState.IdRef="LogMessage_5" Level="Info" Message="[&quot;Rescheduling Interview&quot;]" />
+                                    <ui:LogMessage DisplayName="Log message about converting received time" sap:VirtualizedContainerService.HintSize="454,175.33333333333334" sap2010:WorkflowViewState.IdRef="LogMessage_8" Level="Info" Message="[&quot;Converting received time from attendees to timezon&quot;]" />
+                                    <isactr:ConnectorActivity sap2010:Annotation.AnnotationText="Extract Date and Time From Attendees Mail Body" Configuration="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" ConnectionId="a8359a23-d531-40f6-a4b8-c3997d3ef10a" DisplayName="Extract interview reschedule date and time." sap:VirtualizedContainerService.HintSize="454,454.6666666666667" sap2010:WorkflowViewState.IdRef="ConnectorActivity_5" UiPathActivityTypeId="aba52a00-4c05-318d-8f99-5ad924b2f277">
+                                      <isactr:ConnectorActivity.FieldObjects>
+                                        <isactr:FieldObject Name="modelName" Type="FieldArgument">
+                                          <isactr:FieldObject.Value>
+                                            <InArgument x:TypeArguments="x:String">gpt-4o-2024-11-20</InArgument>
+                                          </isactr:FieldObject.Value>
+                                        </isactr:FieldObject>
+                                        <isactr:FieldObject Name="prompt" Type="FieldArgument">
+                                          <isactr:FieldObject.Value>
+                                            <InArgument x:TypeArguments="x:String" xml:space="preserve">["You are an assistant that extracts structured scheduling information From email text. 
+
+The email content Is provided below. 
+Your task Is To identify the interview reschedule Date And time, 
+And Return it strictly In this exact format: 
+yyyy-MM-ddTHH:mm:ss.0000000 
+
+Example output: 
+2025-11-07T16:30:00.0000000 
+
+Email text:" + CurrentMailBody + "
+
+Rules:
+- Extract the first valid rescheduled interview Date And time mentioned In the email.
+-Check the Date and Time carefully and extract exact Date and Time
+- If only the Date Is mentioned (no time), use 12:00:00 PM  As the Default time.
+- If the email mentions a time zone (e.g., IST, PST, UTC), ignore it And convert time As written.
+- Respond ONLY With the Date And time In the required format.
+- Do Not include any text, explanation, quotes, Or additional characters."]</InArgument>
+                                          </isactr:FieldObject.Value>
+                                        </isactr:FieldObject>
+                                        <isactr:FieldObject Name="isPIIEnabled" Type="FieldArgument">
+                                          <isactr:FieldObject.Value>
+                                            <InArgument x:TypeArguments="x:Boolean">False</InArgument>
+                                          </isactr:FieldObject.Value>
+                                        </isactr:FieldObject>
+                                        <isactr:FieldObject Name="isFilterPIIEnabled" Type="FieldArgument" />
+                                        <isactr:FieldObject Name="languageCode" Type="FieldArgument" />
+                                        <isactr:FieldObject Name="piiEntityCategories_array" Type="FieldArgument" />
+                                        <isactr:FieldObject Name="confidenceThreshold" Type="FieldArgument" />
+                                        <isactr:FieldObject Name="topK" Type="FieldArgument" />
+                                        <isactr:FieldObject Name="contextGrounding" Type="FieldArgument">
+                                          <isactr:FieldObject.Value>
+                                            <InArgument x:TypeArguments="x:String">None</InArgument>
+                                          </isactr:FieldObject.Value>
+                                        </isactr:FieldObject>
+                                        <isactr:FieldObject Name="_file" Type="FieldArgument" />
+                                        <isactr:FieldObject Name="folderKey" Type="FieldArgument" />
+                                        <isactr:FieldObject Name="topP" Type="FieldArgument" />
+                                        <isactr:FieldObject Name="indexID" Type="FieldArgument" />
+                                        <isactr:FieldObject Name="numberOfResults" Type="FieldArgument" />
+                                        <isactr:FieldObject Name="top_p" Type="FieldArgument">
+                                          <isactr:FieldObject.Value>
+                                            <InArgument x:TypeArguments="x:Int64">1</InArgument>
+                                          </isactr:FieldObject.Value>
+                                        </isactr:FieldObject>
+                                        <isactr:FieldObject Name="instruction" Type="FieldArgument">
+                                          <isactr:FieldObject.Value>
+                                            <InArgument x:TypeArguments="x:String" xml:space="preserve">You are an intelligent AI assistant designed to analyze interview-related email messages 
+and extract structured scheduling information. 
+
+Your main goal is to accurately identify interview reschedule requests 
+and extract the rescheduled date and time in a strict machine-readable format. 
+You must always respond with clean, valid output that can be directly parsed by a program. 
+
+Guidelines:
+- Focus only on extracting the new interview date and time if mentioned.
+- Ignore unrelated text such as greetings, signatures, or other dates not related to rescheduling.
+- If multiple dates or times appear, select the one that clearly represents the rescheduled interview slot.
+- You must always output the date and time in this exact format:
+  yyyy-MM-ddTHH:mm:ss.0000000
+- Do not include timezone offsets, text, explanations, or quotation marks.</InArgument>
+                                          </isactr:FieldObject.Value>
+                                        </isactr:FieldObject>
+                                        <isactr:FieldObject Name="max_tokens" Type="FieldArgument">
+                                          <isactr:FieldObject.Value>
+                                            <InArgument x:TypeArguments="x:Int64" />
+                                          </isactr:FieldObject.Value>
+                                        </isactr:FieldObject>
+                                        <isactr:FieldObject Name="temperature" Type="FieldArgument">
+                                          <isactr:FieldObject.Value>
+                                            <InArgument x:TypeArguments="x:Double">0</InArgument>
+                                          </isactr:FieldObject.Value>
+                                        </isactr:FieldObject>
+                                        <isactr:FieldObject Name="frequency_penalty" Type="FieldArgument">
+                                          <isactr:FieldObject.Value>
+                                            <InArgument x:TypeArguments="x:Int64">0</InArgument>
+                                          </isactr:FieldObject.Value>
+                                        </isactr:FieldObject>
+                                        <isactr:FieldObject Name="presence_penalty" Type="FieldArgument">
+                                          <isactr:FieldObject.Value>
+                                            <InArgument x:TypeArguments="x:Int64">0</InArgument>
+                                          </isactr:FieldObject.Value>
+                                        </isactr:FieldObject>
+                                        <isactr:FieldObject Name="n" Type="FieldArgument">
+                                          <isactr:FieldObject.Value>
+                                            <InArgument x:TypeArguments="x:Int64">1</InArgument>
+                                          </isactr:FieldObject.Value>
+                                        </isactr:FieldObject>
+                                        <isactr:FieldObject Name="_stop" Type="FieldArgument">
+                                          <isactr:FieldObject.Value>
+                                            <InArgument x:TypeArguments="x:String" />
+                                          </isactr:FieldObject.Value>
+                                        </isactr:FieldObject>
+                                        <isactr:FieldObject Name="out_text" Type="FieldArgument">
+                                          <isactr:FieldObject.Value>
+                                            <OutArgument x:TypeArguments="x:String">[Reschedule_DateTime]</OutArgument>
+                                          </isactr:FieldObject.Value>
+                                        </isactr:FieldObject>
+                                        <isactr:FieldObject Name="out_maskedText" Type="FieldArgument">
+                                          <isactr:FieldObject.Value>
+                                            <OutArgument x:TypeArguments="x:String" />
+                                          </isactr:FieldObject.Value>
+                                        </isactr:FieldObject>
+                                        <isactr:FieldObject Name="Jit_v2_sub_generateChatCompletion" Type="FieldArgument">
+                                          <isactr:FieldObject.Value>
+                                            <OutArgument x:TypeArguments="uiascb:v2_sub_generateChatCompletion_Create" />
+                                          </isactr:FieldObject.Value>
+                                        </isactr:FieldObject>
+                                        <isactr:FieldObject Name="out_contextGroundingCitationsString" Type="FieldArgument">
+                                          <isactr:FieldObject.Value>
+                                            <OutArgument x:TypeArguments="x:String" />
+                                          </isactr:FieldObject.Value>
+                                        </isactr:FieldObject>
+                                      </isactr:ConnectorActivity.FieldObjects>
+                                      <sap:WorkflowViewStateService.ViewState>
+                                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                          <x:Boolean x:Key="IsAnnotationDocked">True</x:Boolean>
+                                        </scg:Dictionary>
+                                      </sap:WorkflowViewStateService.ViewState>
+                                    </isactr:ConnectorActivity>
+                                    <isactr:ConnectorActivity sap2010:Annotation.AnnotationText="To find existing event convert start DateTime and End DateTime Provided in config to DateTimeOffset" Configuration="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" ConnectionId="a8359a23-d531-40f6-a4b8-c3997d3ef10a" DisplayName="Convert date and time to ISO 8601 format." sap:VirtualizedContainerService.HintSize="454,468" sap2010:WorkflowViewState.IdRef="ConnectorActivity_6" UiPathActivityTypeId="aba52a00-4c05-318d-8f99-5ad924b2f277">
+                                      <isactr:ConnectorActivity.FieldObjects>
+                                        <isactr:FieldObject Name="modelName" Type="FieldArgument">
+                                          <isactr:FieldObject.Value>
+                                            <InArgument x:TypeArguments="x:String">gpt-4o-2024-11-20</InArgument>
+                                          </isactr:FieldObject.Value>
+                                        </isactr:FieldObject>
+                                        <isactr:FieldObject Name="prompt" Type="FieldArgument">
+                                          <isactr:FieldObject.Value>
+                                            <InArgument x:TypeArguments="x:String" xml:space="preserve">["Convert the following Date And time Into ISO 8601 format (yyyy-MM-ddTHH:mm:ss.0000000). 
+Strictly follow this sequence: StartDateTime,EndDateTime. 
+Both should be separated By a Single comma With no spaces Or text around them.
+
+StartDate:"+in_Config("StartDate")+"
+StartTime:"+in_Config("StartTime")+"
+EndDate: "+in_Config("EndDate")+"
+EndTime:" + in_Config("EndTime")+"
+Expected Output:
+2025-11-10T12:00:00.0000000,2025-11-10T21:00:00.0000000
+"]</InArgument>
+                                          </isactr:FieldObject.Value>
+                                        </isactr:FieldObject>
+                                        <isactr:FieldObject Name="isPIIEnabled" Type="FieldArgument">
+                                          <isactr:FieldObject.Value>
+                                            <InArgument x:TypeArguments="x:Boolean">False</InArgument>
+                                          </isactr:FieldObject.Value>
+                                        </isactr:FieldObject>
+                                        <isactr:FieldObject Name="isFilterPIIEnabled" Type="FieldArgument" />
+                                        <isactr:FieldObject Name="languageCode" Type="FieldArgument" />
+                                        <isactr:FieldObject Name="piiEntityCategories_array" Type="FieldArgument" />
+                                        <isactr:FieldObject Name="confidenceThreshold" Type="FieldArgument" />
+                                        <isactr:FieldObject Name="topK" Type="FieldArgument" />
+                                        <isactr:FieldObject Name="contextGrounding" Type="FieldArgument">
+                                          <isactr:FieldObject.Value>
+                                            <InArgument x:TypeArguments="x:String">None</InArgument>
+                                          </isactr:FieldObject.Value>
+                                        </isactr:FieldObject>
+                                        <isactr:FieldObject Name="_file" Type="FieldArgument" />
+                                        <isactr:FieldObject Name="folderKey" Type="FieldArgument" />
+                                        <isactr:FieldObject Name="topP" Type="FieldArgument" />
+                                        <isactr:FieldObject Name="indexID" Type="FieldArgument" />
+                                        <isactr:FieldObject Name="numberOfResults" Type="FieldArgument" />
+                                        <isactr:FieldObject Name="top_p" Type="FieldArgument">
+                                          <isactr:FieldObject.Value>
+                                            <InArgument x:TypeArguments="x:Int64">1</InArgument>
+                                          </isactr:FieldObject.Value>
+                                        </isactr:FieldObject>
+                                        <isactr:FieldObject Name="instruction" Type="FieldArgument">
+                                          <isactr:FieldObject.Value>
+                                            <InArgument x:TypeArguments="x:String">You are a date-time formatter that converts user-provided dates and times into ISO 8601 format used by Microsoft Graph APIs. You must only return one line containing the formatted start and end timestamps separated by a comma, without any explanation or extra text.</InArgument>
+                                          </isactr:FieldObject.Value>
+                                        </isactr:FieldObject>
+                                        <isactr:FieldObject Name="max_tokens" Type="FieldArgument">
+                                          <isactr:FieldObject.Value>
+                                            <InArgument x:TypeArguments="x:Int64" />
+                                          </isactr:FieldObject.Value>
+                                        </isactr:FieldObject>
+                                        <isactr:FieldObject Name="temperature" Type="FieldArgument">
+                                          <isactr:FieldObject.Value>
+                                            <InArgument x:TypeArguments="x:Double">0</InArgument>
+                                          </isactr:FieldObject.Value>
+                                        </isactr:FieldObject>
+                                        <isactr:FieldObject Name="frequency_penalty" Type="FieldArgument">
+                                          <isactr:FieldObject.Value>
+                                            <InArgument x:TypeArguments="x:Int64">0</InArgument>
+                                          </isactr:FieldObject.Value>
+                                        </isactr:FieldObject>
+                                        <isactr:FieldObject Name="presence_penalty" Type="FieldArgument">
+                                          <isactr:FieldObject.Value>
+                                            <InArgument x:TypeArguments="x:Int64">0</InArgument>
+                                          </isactr:FieldObject.Value>
+                                        </isactr:FieldObject>
+                                        <isactr:FieldObject Name="n" Type="FieldArgument">
+                                          <isactr:FieldObject.Value>
+                                            <InArgument x:TypeArguments="x:Int64">1</InArgument>
+                                          </isactr:FieldObject.Value>
+                                        </isactr:FieldObject>
+                                        <isactr:FieldObject Name="_stop" Type="FieldArgument">
+                                          <isactr:FieldObject.Value>
+                                            <InArgument x:TypeArguments="x:String" />
+                                          </isactr:FieldObject.Value>
+                                        </isactr:FieldObject>
+                                        <isactr:FieldObject Name="out_text" Type="FieldArgument">
+                                          <isactr:FieldObject.Value>
+                                            <OutArgument x:TypeArguments="x:String">[str_ExistingEventTimeSlot]</OutArgument>
+                                          </isactr:FieldObject.Value>
+                                        </isactr:FieldObject>
+                                        <isactr:FieldObject Name="out_maskedText" Type="FieldArgument">
+                                          <isactr:FieldObject.Value>
+                                            <OutArgument x:TypeArguments="x:String" />
+                                          </isactr:FieldObject.Value>
+                                        </isactr:FieldObject>
+                                        <isactr:FieldObject Name="Jit_v2_sub_generateChatCompletion" Type="FieldArgument">
+                                          <isactr:FieldObject.Value>
+                                            <OutArgument x:TypeArguments="uiascb:v2_sub_generateChatCompletion_Create" />
+                                          </isactr:FieldObject.Value>
+                                        </isactr:FieldObject>
+                                        <isactr:FieldObject Name="out_contextGroundingCitationsString" Type="FieldArgument">
+                                          <isactr:FieldObject.Value>
+                                            <OutArgument x:TypeArguments="x:String" />
+                                          </isactr:FieldObject.Value>
+                                        </isactr:FieldObject>
+                                      </isactr:ConnectorActivity.FieldObjects>
+                                      <sap:WorkflowViewStateService.ViewState>
+                                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                          <x:Boolean x:Key="IsAnnotationDocked">True</x:Boolean>
+                                        </scg:Dictionary>
+                                      </sap:WorkflowViewStateService.ViewState>
+                                    </isactr:ConnectorActivity>
+                                    <umac:ForEachEventConnections BrowserCalendarGroupId="{x:Reference __ReferenceID6}" BrowserGroupId="{x:Reference __ReferenceID7}" Calendar="{x:Null}" CalendarIdBackup="{x:Reference __ReferenceID5}" ConnectionAccountName="{x:Null}" Filter="{x:Null}" Length="{x:Null}" QueryFilter="{x:Null}" sap2010:Annotation.AnnotationText="for each event" AuthScopesInvalid="False" BrowserCalendarFriendlyName="Calendar" BrowserCalendarId="AAMkAGE1MGIyODhmLTkzMzctNGFjNi1hZTYzLWI5OTE5NjczZjcwNABGAAAAAACT0xXT5yMtQbrBSUEl2knWBwBSaoe7qqqiRrY36q7skfdFAAAAAAEGAABSaoe7qqqiRrY36q7skfdFAAAAAIKMAAA=" CalendarInputMode="Browse" ConnectionId="b323a494-5757-4cf9-8f32-cca3f2e1db32" CurrentItemVariableName="CurrentEvent" DisplayName="Reschedule interview event in calendar" EndDate="[DateTimeOffset.Parse(str_ExistingEventTimeSlot.Split(&quot;,&quot;)(1))]" FilterSelectionMode="ConditionBuilder" sap:VirtualizedContainerService.HintSize="454,1327.3333333333333" sap2010:WorkflowViewState.IdRef="ForEachEventConnections_1" MaxResults="50" PreferredReturnTimezone="UTC" StartDate="[DateTimeOffset.Parse(str_ExistingEventTimeSlot.Split(&quot;,&quot;)(0))]" UseConnectionService="True">
+                                      <umac:ForEachEventConnections.Body>
+                                        <ActivityAction x:TypeArguments="umcm:O365EventItem, x:Int32">
+                                          <ActivityAction.Argument1>
+                                            <DelegateInArgument x:TypeArguments="umcm:O365EventItem" Name="CurrentEvent" />
+                                          </ActivityAction.Argument1>
+                                          <ActivityAction.Argument2>
+                                            <DelegateInArgument x:TypeArguments="x:Int32" Name="CurrentEventIndex" />
+                                          </ActivityAction.Argument2>
+                                          <Sequence DisplayName="Do steps" sap:VirtualizedContainerService.HintSize="452,1008.6666666666666" sap2010:WorkflowViewState.IdRef="Sequence_11">
+                                            <sap:WorkflowViewStateService.ViewState>
+                                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                              </scg:Dictionary>
+                                            </sap:WorkflowViewStateService.ViewState>
+                                            <If Condition="[CurrentEvent.Subject.ToString.Contains(in_Config(&quot;ScheduleEventTitle&quot;)) OR CurrentEvent.Subject.ToString.Contains(in_Config(&quot;RescheduleEventTitle&quot;))]" DisplayName="Update event details" sap:VirtualizedContainerService.HintSize="418,948.6666666666666" sap2010:WorkflowViewState.IdRef="If_1">
+                                              <If.Then>
+                                                <Sequence DisplayName="Update the details of an event" sap:VirtualizedContainerService.HintSize="416,728.6666666666666" sap2010:WorkflowViewState.IdRef="Sequence_12">
+                                                  <sap:WorkflowViewStateService.ViewState>
+                                                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                    </scg:Dictionary>
+                                                  </sap:WorkflowViewStateService.ViewState>
+                                                  <umac:ModifyEventConnections AddArgumentAttachments="{x:Null}" AddAttachments="{x:Null}" AddCategories="{x:Null}" AddOptionalAttendees="{x:Null}" AddRequiredAttendees="{x:Null}" AddResourceAttendees="{x:Null}" ConnectionAccountName="{x:Null}" ContinueOnError="{x:Null}" Importance="{x:Null}" Location="{x:Null}" MeetingUrl="{x:Null}" OverwriteArgumentAttachments="{x:Null}" OverwriteAttachments="{x:Null}" OverwriteCategories="{x:Null}" OverwriteOptionalAttendees="{x:Null}" OverwriteRequiredAttendees="{x:Null}" OverwriteResourceAttendees="{x:Null}" Recurrence="{x:Null}" RemoveArgumentAttachments="{x:Null}" RemoveAttachments="{x:Null}" RemoveCategories="{x:Null}" RemoveOptionalAttendees="{x:Null}" RemoveRequiredAttendees="{x:Null}" RemoveResourceAttendees="{x:Null}" Sensitivity="{x:Null}" AddAttachmentInputMode="Existing" AllDayEvent="False" AuthScopesInvalid="False" ChangeAttachments="NoChange" ChangeCategories="NoChange" ChangeOptionalAttendees="NoChange" ChangeRequiredAttendees="NoChange" ChangeResourceAttendees="NoChange" ConnectionId="b323a494-5757-4cf9-8f32-cca3f2e1db32" Description="[in_RescheduleEventBody]" DisplayName="Update the details of an event" EndDateTime="[DateTimeOffset.Parse(Reschedule_DateTime).AddMinutes(30)]" Event="[CurrentEvent]" sap:VirtualizedContainerService.HintSize="382,445.3333333333333" sap2010:WorkflowViewState.IdRef="ModifyEventConnections_1" IsOnlineMeeting="True" OverwriteAttachmentInputMode="Existing" PreferredReturnTimezone="India Standard Time" RemoveAttachmentInputMode="Existing" Result="[bool_EventUpdated]" StartDateTime="[DateTimeOffset.Parse(Reschedule_DateTime)]" Timezone="India Standard Time" Title="[in_RescheduleEventTitle]" UseConnectionService="True">
+                                                    <umac:ModifyEventConnections.ShowAs>
+                                                      <InArgument x:TypeArguments="s:Nullable(umace:FreeBusyStatus)">
+                                                        <Literal x:TypeArguments="s:Nullable(umace:FreeBusyStatus)" Value="Busy" />
+                                                      </InArgument>
+                                                    </umac:ModifyEventConnections.ShowAs>
+                                                  </umac:ModifyEventConnections>
+                                                  <ui:LogMessage DisplayName="Log a message indicating successful interview reschedule" sap:VirtualizedContainerService.HintSize="382,175.33333333333334" sap2010:WorkflowViewState.IdRef="LogMessage_9" Level="Info" Message="[&quot;Interview reschedule successfully&quot;]" />
+                                                  <ui:Break DisplayName="Break the loop" sap:VirtualizedContainerService.HintSize="382,48" sap2010:WorkflowViewState.IdRef="Break_1" />
+                                                </Sequence>
+                                              </If.Then>
+                                              <If.Else>
+                                                <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="416,90" sap2010:WorkflowViewState.IdRef="Sequence_13">
+                                                  <sap:WorkflowViewStateService.ViewState>
+                                                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                    </scg:Dictionary>
+                                                  </sap:WorkflowViewStateService.ViewState>
+                                                </Sequence>
+                                              </If.Else>
+                                            </If>
+                                          </Sequence>
+                                        </ActivityAction>
+                                      </umac:ForEachEventConnections.Body>
+                                      <umac:ForEachEventConnections.CalendarArgument>
+                                        <umacm:CalendarArgument ConnectionDescriptor="{x:Null}" Existing="{x:Null}" BrowserCalendarId="AAMkAGE1MGIyODhmLTkzMzctNGFjNi1hZTYzLWI5OTE5NjczZjcwNABGAAAAAACT0xXT5yMtQbrBSUEl2knWBwBSaoe7qqqiRrY36q7skfdFAAAAAAEGAABSaoe7qqqiRrY36q7skfdFAAAAAIKMAAA=" BrowserFriendlyName="Calendar" ConnectionKey="d4fd1ad4-569e-4810-87fd-2976c6f55489" InputMode="Browse">
+                                          <umacm:CalendarArgument.Backup>
+                                            <usau:BackupSlot x:TypeArguments="umace:ECalendarMode" x:Name="__ReferenceID5" StoredValue="Browse">
+                                              <usau:BackupSlot.BackupValues>
+                                                <scg:Dictionary x:TypeArguments="umace:ECalendarMode, scg:List(x:Object)" />
+                                              </usau:BackupSlot.BackupValues>
+                                            </usau:BackupSlot>
+                                          </umacm:CalendarArgument.Backup>
+                                          <umacm:CalendarArgument.BrowserCalendarGroupId>
+                                            <InArgument x:TypeArguments="x:String" x:Name="__ReferenceID6" />
+                                          </umacm:CalendarArgument.BrowserCalendarGroupId>
+                                          <umacm:CalendarArgument.BrowserGroupId>
+                                            <InArgument x:TypeArguments="x:String" x:Name="__ReferenceID7" />
+                                          </umacm:CalendarArgument.BrowserGroupId>
+                                        </umacm:CalendarArgument>
+                                      </umac:ForEachEventConnections.CalendarArgument>
+                                      <umac:ForEachEventConnections.FilterSelectionBackup>
+                                        <usau:BackupSlot x:TypeArguments="umace:EventFilterMode" StoredValue="ConditionBuilder">
+                                          <usau:BackupSlot.BackupValues>
+                                            <scg:Dictionary x:TypeArguments="umace:EventFilterMode, scg:List(x:Object)" />
+                                          </usau:BackupSlot.BackupValues>
+                                        </usau:BackupSlot>
+                                      </umac:ForEachEventConnections.FilterSelectionBackup>
+                                      <sap:WorkflowViewStateService.ViewState>
+                                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                          <x:Boolean x:Key="IsAnnotationDocked">True</x:Boolean>
+                                        </scg:Dictionary>
+                                      </sap:WorkflowViewStateService.ViewState>
+                                    </umac:ForEachEventConnections>
+                                  </Sequence>
+                                  <Sequence x:Key="Accepted" DisplayName="Log information about interview meeting link acceptance" sap:VirtualizedContainerService.HintSize="488,225.33333333333334" sap2010:WorkflowViewState.IdRef="Sequence_7">
+                                    <sap:WorkflowViewStateService.ViewState>
+                                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                      </scg:Dictionary>
+                                    </sap:WorkflowViewStateService.ViewState>
+                                    <ui:LogMessage DisplayName="Log information about interview meeting link acceptance" sap:VirtualizedContainerService.HintSize="452.8,165.6" sap2010:WorkflowViewState.IdRef="LogMessage_3" Level="Info" Message="[&quot;Attendees Accept the Interview Meeting Link&quot;]" />
+                                  </Sequence>
+                                </Switch>
+                              </Sequence>
+                            </ActivityAction>
+                          </umab:ForEachEmailX.Body>
+                          <umab:ForEachEmailX.MailFilter>
+                            <umabf:MailFilterArgument LogicalOperator="And">
+                              <umabf:MailFilterArgument.Filters>
+                                <scg:List x:TypeArguments="umabf:SingleMailFilterArgument" Capacity="1">
+                                  <umabf:SingleMailFilterArgument DateEqualsFilter="{x:Null}" Criteria="From" DateFilter="SevenDays" Operator="Contains" Value="[in_Config(&quot;AttendeesEmailList&quot;)]" />
+                                </scg:List>
+                              </umabf:MailFilterArgument.Filters>
+                            </umabf:MailFilterArgument>
+                          </umab:ForEachEmailX.MailFilter>
+                          <sap:WorkflowViewStateService.ViewState>
+                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                              <x:Boolean x:Key="IsAnnotationDocked">True</x:Boolean>
+                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                              <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                            </scg:Dictionary>
+                          </sap:WorkflowViewStateService.ViewState>
+                        </umab:ForEachEmailX>
+                      </Sequence>
+                    </ActivityAction>
+                  </umab:OutlookApplicationCard.Body>
+                  <sap:WorkflowViewStateService.ViewState>
+                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                      <x:Boolean x:Key="IsAnnotationDocked">True</x:Boolean>
+                      <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                      <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                    </scg:Dictionary>
+                  </sap:WorkflowViewStateService.ViewState>
+                </umab:OutlookApplicationCard>
+              </Sequence>
+            </ui:CommentOut.Body>
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                <x:Boolean x:Key="IsPinned">False</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+          </ui:CommentOut>
+        </Sequence>
+      </TryCatch.Try>
+      <TryCatch.Catches>
+        <Catch x:TypeArguments="s:Exception" sap2010:WorkflowViewState.IdRef="Catch`1_1">
+          <ActivityAction x:TypeArguments="s:Exception">
+            <ActivityAction.Argument>
+              <DelegateInArgument x:TypeArguments="s:Exception" Name="exception" />
+            </ActivityAction.Argument>
+            <Sequence DisplayName="Log exception details and rethrow exception" sap:VirtualizedContainerService.HintSize="560,281" sap2010:WorkflowViewState.IdRef="Sequence_10">
+              <sap:WorkflowViewStateService.ViewState>
+                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                </scg:Dictionary>
+              </sap:WorkflowViewStateService.ViewState>
+              <ui:LogMessage DisplayName="Log exception details during reschedule interview" sap:VirtualizedContainerService.HintSize="526,173" sap2010:WorkflowViewState.IdRef="LogMessage_4" Level="Info" Message="[&quot;Exception From : &quot; +exception.Source + &quot;Exception Info : &quot; +exception.Message]" />
+              <Rethrow DisplayName="Rethrow the current exception." sap:VirtualizedContainerService.HintSize="526,48" sap2010:WorkflowViewState.IdRef="Rethrow_1" />
+            </Sequence>
+          </ActivityAction>
+        </Catch>
+      </TryCatch.Catches>
+      <TryCatch.Finally>
+        <Sequence DisplayName="Finally" sap:VirtualizedContainerService.HintSize="560,91" sap2010:WorkflowViewState.IdRef="Sequence_9">
+          <sap:WorkflowViewStateService.ViewState>
+            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+            </scg:Dictionary>
+          </sap:WorkflowViewStateService.ViewState>
+        </Sequence>
+      </TryCatch.Finally>
+    </TryCatch>
+    <ui:LogMessage DisplayName="Log the end of the reschedule interview execution." sap:VirtualizedContainerService.HintSize="562,164" sap2010:WorkflowViewState.IdRef="LogMessage_2" Level="Trace" Message="[&quot;Check Mail and Reschedule Interview Execution Ended&quot;]" />
+  </Sequence>
+</Activity>

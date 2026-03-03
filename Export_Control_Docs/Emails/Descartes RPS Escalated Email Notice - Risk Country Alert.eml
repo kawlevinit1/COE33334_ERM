@@ -1,0 +1,265 @@
+Received: from DB9PR02MB6985.eurprd02.prod.outlook.com (2603:10a6:10:1fe::18)
+ by DU0PR02MB7945.eurprd02.prod.outlook.com with HTTPS; Thu, 20 Nov 2025
+ 06:02:01 +0000
+Received: from CWLP123CA0085.GBRP123.PROD.OUTLOOK.COM (2603:10a6:401:5b::25)
+ by DB9PR02MB6985.eurprd02.prod.outlook.com (2603:10a6:10:1fe::18) with
+ Microsoft SMTP Server (version=TLS1_2,
+ cipher=TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384) id 15.20.9343.10; Thu, 20 Nov
+ 2025 06:01:58 +0000
+Received: from AM4PEPF00027A6C.eurprd04.prod.outlook.com
+ (2603:10a6:401:5b:cafe::6e) by CWLP123CA0085.outlook.office365.com
+ (2603:10a6:401:5b::25) with Microsoft SMTP Server (version=TLS1_3,
+ cipher=TLS_AES_256_GCM_SHA384) id 15.20.9343.11 via Frontend Transport; Thu,
+ 20 Nov 2025 06:01:57 +0000
+Authentication-Results: spf=pass (sender IP is 34.195.213.167)
+ smtp.mailfrom=visualcompliance.com; dkim=pass (signature was verified)
+ header.d=visualcompliance.com;dmarc=pass action=none
+ header.from=visualcompliance.com;compauth=pass reason=100
+Received-SPF: Pass (protection.outlook.com: domain of visualcompliance.com
+ designates 34.195.213.167 as permitted sender)
+ receiver=protection.outlook.com; client-ip=34.195.213.167;
+ helo=mail.visualcompliance.com; pr=C
+Received: from mail.visualcompliance.com (34.195.213.167) by
+ AM4PEPF00027A6C.mail.protection.outlook.com (10.167.16.90) with Microsoft
+ SMTP Server (version=TLS1_3, cipher=TLS_AES_256_GCM_SHA384) id 15.20.9343.9
+ via Frontend Transport; Thu, 20 Nov 2025 06:01:57 +0000
+From: report@visualcompliance.com
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/simple; d=visualcompliance.com;
+	s=s2; t=1763618516; bh=KFiuoG+bXNRYJhS5RNDjAPjz8w+dSRcwr0pMipHI3/U=;
+	h=From:Date:Subject:To;
+	b=PU5dKM0Dkcu6Jks1zH5hkVrz3NuWD4oaRFPQ5zcdoQWmIINjqfSWiYD9JCWhZ2O21
+	 Qgsi6mForafxt/1fc6AaJx0kSMZIfZq76eb8AWVivU8uFypBbL6Ye6j/MGU5liQPi2
+	 r0HKlsEa6dTj6Nzv9enoqD5rSzebWG536KUlRkPXFVM5kDEQutGS9yHX8IDSjRs0/s
+	 wo5Gw/LIFnzxYTEsYqm07UFCfdAy7oxXiQCwvL0RwToTu29bLYZimzlH1n1SoygtUT
+	 cr9kDqj/swT++9+JBuiPwb2VG+e3GSOjG0N5O+jbRPpKTqP8PMOwYFtjPEHnhT1JzJ
+	 72P7tRT7P/eVQ==
+Date: Thu, 20 Nov 2025 06:01:56 +0000
+Subject: RPS Escalated Email Notice - Risk Country Alert
+Message-ID: <W0PMBOATRRU4.G0W4FM7AOXRQ@webprod05>
+To: exportcontrol@uipath.com
+Content-Type: text/html; charset="utf-8"
+Return-Path: report@visualcompliance.com
+X-MS-Exchange-Organization-ExpirationStartTime: 20 Nov 2025 06:01:57.9734
+ (UTC)
+X-MS-Exchange-Organization-ExpirationStartTimeReason: OriginalSubmit
+X-MS-Exchange-Organization-ExpirationInterval: 1:00:00:00.0000000
+X-MS-Exchange-Organization-ExpirationIntervalReason: OriginalSubmit
+X-MS-Exchange-Organization-Network-Message-Id: 19b78b1a-1d70-4415-4399-08de27fa508a
+X-EOPAttributedMessage: 0
+X-EOPTenantAttributedMessage: d8353d2a-b153-4d17-8827-902c51f72357:0
+X-MS-Exchange-Organization-MessageDirectionality: Incoming
+X-MS-PublicTrafficType: Email
+X-MS-TrafficTypeDiagnostic: AM4PEPF00027A6C:EE_|DB9PR02MB6985:EE_|DU0PR02MB7945:EE_
+X-MS-Exchange-Organization-AuthSource: AM4PEPF00027A6C.eurprd04.prod.outlook.com
+X-MS-Exchange-Organization-AuthAs: Anonymous
+X-MS-Office365-Filtering-Correlation-Id: 19b78b1a-1d70-4415-4399-08de27fa508a
+X-MS-Exchange-AtpMessageProperties: SA|SL
+X-MS-Exchange-Organization-SCL: 1
+X-Microsoft-Antispam: BCL:2;ARA:13230040|12012899012|13102899012|5062899012|2092899012|3072899012|3092899012|8096899003|13003099007;
+X-Forefront-Antispam-Report: CIP:34.195.213.167;CTRY:US;LANG:en;SCL:1;SRV:;IPV:NLI;SFV:NSPM;H:mail.visualcompliance.com;PTR:mail.visualcompliance.com;CAT:NONE;SFS:(13230040)(12012899012)(13102899012)(5062899012)(2092899012)(3072899012)(3092899012)(8096899003)(13003099007);DIR:INB;
+X-MS-Exchange-CrossTenant-OriginalArrivalTime: 20 Nov 2025 06:01:57.7706
+ (UTC)
+X-MS-Exchange-CrossTenant-Network-Message-Id: 19b78b1a-1d70-4415-4399-08de27fa508a
+X-MS-Exchange-CrossTenant-Id: d8353d2a-b153-4d17-8827-902c51f72357
+X-MS-Exchange-CrossTenant-AuthSource: AM4PEPF00027A6C.eurprd04.prod.outlook.com
+X-MS-Exchange-CrossTenant-AuthAs: Anonymous
+X-MS-Exchange-CrossTenant-FromEntityHeader: Internet
+X-MS-Exchange-Transport-CrossTenantHeadersStamped: DB9PR02MB6985
+X-MS-Exchange-Transport-EndToEndLatency: 00:00:04.0883131
+X-MS-Exchange-Processed-By-BccFoldering: 15.20.9343.009
+X-Microsoft-Antispam-Mailbox-Delivery:
+	ucf:0;jmr:0;auth:0;dest:I;ENG:(910005)(944506478)(944626604)(920097)(930097)(140003)(1420198);
+X-Microsoft-Antispam-Message-Info:
+	=?utf-8?B?emNCVXhNMW1MQk82WEppckpNNEVFTmpWMWV4UGlVMUZ4ZW1EWTQyQXYvbGFY?=
+ =?utf-8?B?enl6VE8rcFE5WkFuY0FveGVlMko5Q1BBYXY5SllBdkZiZ3JwQ0FjVHVNT3J3?=
+ =?utf-8?B?U210R0JiaVpKNlRiMTRmbTIzc3BWbHljTXV2VHN1YXhSNktRQmoxOGZWckpa?=
+ =?utf-8?B?a3RUbFQvRGNPcHE1aUh2clpib003Q2dxSkorR2g1bzE3SEx0eU9vR0NwMnZV?=
+ =?utf-8?B?UkVORCtrL0lUZXA0aGtvWkNkNEd5OUFqYkVjeDNIWlFGY2pHZTFUWVRQSG5O?=
+ =?utf-8?B?UUFzdWFueTl2blRxNXJFM1pWeEE2S0lWZVVjaEJWdW44elZCL2xBRGF4MTho?=
+ =?utf-8?B?K3gzNDN4UTRJWHphZWNUOVJqOVVIZXBuOUdEYU1wNnRUTDdCbnl1OUdxeVdS?=
+ =?utf-8?B?Rm5nNVQ4d2EyRFA0UHVYY1BleXR0Nko1akNFRHRqa2ZqOHV2elBVLzluY1RJ?=
+ =?utf-8?B?aVN0SWR2RjJsYU9OQW5pOVpvUStZWkN4dGNJNGJzbzdqdWRyT3BBcVo2RlR4?=
+ =?utf-8?B?b0NYUXNYdHZlVzZsOVVBMVNiZWdPcXp3NXlneFVwQS9LaTRMSUhCQW4zaTIx?=
+ =?utf-8?B?aXVRZGdVR2E0L01GeVlraFlxenVDeEp5a1hIR3BpK3p4TWhPNXVMOVQ3blJt?=
+ =?utf-8?B?My84OFNycE1uelBHbEJBYk50VGI5WGtZNHg0MlJGd0hCa3hIY0J5TkovWmh6?=
+ =?utf-8?B?TTlXLy9XNEdDMVZ5cEIxMjRLT3oxa0RQYWFLdG9oNjVVTmlpaGVmN2N2d3Fm?=
+ =?utf-8?B?TWxqb3lUVEVvZFlKRmlqMmtjemtOelk3ZkJrSTQyQ1N1QXRyMDZmdFhBYTRq?=
+ =?utf-8?B?MGQ0MkJkS3FuejEybnZzSGZSQ0RNUEl2MDZ2a21GMzRVTFd6b1h6dS9VaXVR?=
+ =?utf-8?B?RlBTUm9wOExIUHlQdGJCSXU4d0hadUlJTFlIUlpQc0JyY2xtZ1BRQnpCc3Zw?=
+ =?utf-8?B?UEVEcy9GQXNLY2lkTzJIU0c3MDFMQmRoNGlqUWwwWk5xU0RHMXFrUW9rR3BB?=
+ =?utf-8?B?Tmk0V0EybXlvcTA4QmpiUVdUZnVvUG9iaVBIYndGclZxMWpiK0l1YWlUSDBz?=
+ =?utf-8?B?K1ZIZmZuUmVyWXlvUTV6djh1QTI5WDBYM0FpVG5FbTBIdjZhWWYrTU4vL3o4?=
+ =?utf-8?B?YXpKbEpzRjU0ZUZYTHFEUXNrZEZqalBPN1creEIzSU9lU05xSGdsZnJrZGhJ?=
+ =?utf-8?B?OWZxSjEzVStFdjhPM2Q4dmxhQXNYNXdxZk95RWtUaDI2ZDlZNlF5ZjRkK2Zo?=
+ =?utf-8?B?czBhT2F3djAwWFRaYWRXWlpZWklCZHE2RWNLVmJXK1IySkJ2REY4RTJQV1RE?=
+ =?utf-8?B?bldJNnZMK3hmenFBWHh4Q3dVN0s1NEtDOFB2NjBpeEZBUk1lS1NvVWNVdFJV?=
+ =?utf-8?B?UFJIYTNLL1BuWHkrMXYvKzlyTi91VGpWWFhtTnNCb0QwdXNNS0twRFB3UHRv?=
+ =?utf-8?B?RkREMzFhUUJDb3BSdHN2aC9vNEZiSG1ONU9HZ3E4VFJhOFBDTXlsVzhTOUxZ?=
+ =?utf-8?B?V2Z3T3pRSW80Rlh4RlA3Z05RclV3STlZeEMzVWRCUTF6aWpXc1k5YWpMdG90?=
+ =?utf-8?B?RUlsdVZlS2Rsd242L1BlNmlVQklBTUhTWmFoQVZsbUwzYWZpdDRaa0VKTnVr?=
+ =?utf-8?B?blZ0U1RZbXpyRlo3QjByWlZrS2VMM3Q2Zk5nRkJNRkx4UDhabC81WUpEUW9W?=
+ =?utf-8?B?b0hBaTI4SU8yY3c5RXR6OXFFWEd0b3p5bCtOcWEwMlRTN2theHVtTVNQbnpn?=
+ =?utf-8?B?UzEzTkpXZEdld3BMaGhSd2xEb2ZuWWpCL2Q5UWhmUG1qN1JGOGt4QjlhaHVp?=
+ =?utf-8?B?bXlFZGVDdFFTbTFPNEF0akZyTGtGZkI0VEsrSjc4K1NNNHVWWjdCMGdzdDFa?=
+ =?utf-8?B?dkZhcVpETlNUSElWWlhjSHRuSTRzdmNCcS9WLzdJcXdSUFhpMHR1K2JZelg5?=
+ =?utf-8?B?Ynp4T05TS1ZoM0RaY0hkY0NBZnlkUHpwN3dvOGd3SHo0bHJaNlJyY2VyM3hB?=
+ =?utf-8?B?UUN0N2xpbjlDNjBmM3RUZGJVeVVDVkIrRktqNGZPdW41UFNkVzlBV0tuWkt0?=
+ =?utf-8?B?YmlQSTNWZFVGUzhWck9nU0pDa0ZLc2pDRlZ1S0tBMGtxMVYxTU9qOGJMTStH?=
+ =?utf-8?B?WlB4ZzZVWWNOdG8vR3VPWjdKQXluTWFjU2wxd3RpR3ArbFhFZG0wVURNcG0y?=
+ =?utf-8?B?MTh2dHYycFNhK08rSGpjaFhmbUZjNThkclE5THVMQlJ6Zm5KUFdpT0l1Y0Ri?=
+ =?utf-8?B?c0wyOGNEZkZ3TGtyaHFWMmJKN3NUVDhqLzFaSTZybHVjVmxuZ0tyNEhROThp?=
+ =?utf-8?B?K1RydzRtaDNSZjlEaVlKMkxrR29uTHUxNGx4RUZUMVdlWXh0VG56L0pkNi9u?=
+ =?utf-8?B?K3U0eSt6aWtDdGl3OU13RjJLbDZrcDNXaGVUQkk0YllBODBXeHNYblgxQUJz?=
+ =?utf-8?B?YXBTa3AvVERMZGtGTkxUaGQ0RlNybmp3Uks4blA2Yyt3VTVod2JUR0dIRFhT?=
+ =?utf-8?B?YmE2MDFjYUN2K2k3MXZuYmcyZlRsa0svbGRWZnJpS2diaWdDYXBMdENOWmls?=
+ =?utf-8?B?ay9QcFI0bEwycHB0c2MvMndOdktoVVpNUTZUK1UvOGpzZVZtUXRDbFVLd043?=
+ =?utf-8?B?Wjg5QnlCazRHR3h0QzByZW4wSDV2aTJXNXF4R0NGdTNaTWpnbXdIZmdoaER1?=
+ =?utf-8?B?U1JXMkxOZVNtVEFVTzZJTTFiQkVXdm1IT3owa1Fwb3BVcVdlN3MvN3JIdUpB?=
+ =?utf-8?B?L0xmWEk1UG1MbGV4ZmtWbEtHYWdDNEtybVZDaTl1dFJhdTJMUUVDaEIzODVa?=
+ =?utf-8?B?ZkxncnlDaGROWHNSRE9kbUlzdjEwMnpERm5wMjdXU0hNOGIyVmQ2Nk5sRnEx?=
+ =?utf-8?B?ZlBOZk5hVHd2Z1N4L2tsTjhscHRKUVpHQ0N0U3J6ZW5lbHFSdGs3eHA0YVo3?=
+ =?utf-8?B?N3Jic2I5eUdINmdGMnYrSUs1U0JzblpCWlM0cVNHdis2YWJ3QUtXWFNHeEV5?=
+ =?utf-8?B?SS9iKzQ0ZVZkTVl3amg0Sis2MEJZL0o0V01SQnJGWTdkS21rR2ZLSlNja1do?=
+ =?utf-8?B?TGxhYXkrbWhNMlZFN0JRTCtBTnN6WUZ1aFEwRXRETVhiY1Y2QkdyQjY1TE55?=
+ =?utf-8?B?UlpVby8zRjVTRDc2MzRzZ1NaRHc3UjBsL2xCVkhobEo5MDlGaUhrZFFHeFhD?=
+ =?utf-8?B?YklEN0pYY3p4K3hsNUlIU2Z1cTV5TGhzRFBQZ1ZsdDNURktVYmZWZCtzaUY3?=
+ =?utf-8?B?ZGYyZmhNaGxPaW9pbXpIMDdUN3VRN1hYeTYvMGJqU2N2OGlPZ1JEVCtFT25X?=
+ =?utf-8?B?SWdiS2dha1RyY24vM0g3cWhmOEVwMG1Ic3Rod2JQL2E4ZjBadnpWa29jS2pT?=
+ =?utf-8?B?Tlc2bUdGTjNvY2Q0QnIzelpQcVdtbzNRYWVNTkdkY2ttdythTUpCWm5VL0pt?=
+ =?utf-8?B?aWp5UTJCOFV2TzZCcHExNmxDbEN5Ni9EQ2pRbTVVNXNTMUNrVjRkUEpMRWsr?=
+ =?utf-8?B?M0gzSEJHYXdNYTZDUURzbWhQeUpDbkdDME5LTVVMUkdob2YxSHcySERFY2li?=
+ =?utf-8?B?b3czRHh1YnhpRXBlNmVSUFdoNkh0ckkyV211VVRuT2cvSUZ0aEFvV0x6by9O?=
+ =?utf-8?B?ZnZmTEVVVXNrVW5ZMFZoYk5pMTBFUFUyUmhnOXArVkNtQS9ybnhzZHJBREUv?=
+ =?utf-8?B?b2d1eTd3VDR2WklpSjVtbVR1SlRDdWppZlBYK2JGR0ZjQjZDWVlQeGUvQUNI?=
+ =?utf-8?B?VUZCUU1JbGlJamwxU0FIeHhRM2czOGxFMmdGUTc3MHBqNmFRMHBLU2hEaWFi?=
+ =?utf-8?B?QTRFQnIvREtBRHdiTVBGTXlrTnZyemE5dmdCQ0M4U1F4ekZPTG9XUFR0NTdy?=
+ =?utf-8?B?TFc4NW5ObzlBNWZGWnRmaVFPbVVIamg0bW4xa0RtdE9oc0QvdWFRNnNTRWR0?=
+ =?utf-8?B?NGliRDhVYTdFS3NGNUhzNDRFbE9DVW1zYUpSaGdSR1hueWF1OHRBZWpaUnpn?=
+ =?utf-8?Q?clBo4KE7eV7d36F/v60?=
+MIME-Version: 1.0
+
+<!DOCTYPE html public "-//w3c//dtd html 4.0 transitional//en"><html><head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8"><title>Visual Compliance Mail Report</title>
+		</head>
+		<body bgcolor="#FFFFFF">
+			<table border="0" cellpadding="3" cellspacing="3" name="NoRecords" width="800">
+				<tr>
+					<td colspan="2">
+						<table border="0" cellpadding="0" cellspacing="0" width="100%">
+							<tr>
+								<td align="left" valign="bottom"><font style="font-size:12px; font-family:Verdana, Arial, Helvetica, sans-serif; color:#9F001E;"><b>RPS ESCALATED NOTICE - Risk Country ALERT</b></font></td>
+								<td align="right"></td>
+							</tr>
+							<tr>
+								<td colspan="2">&nbsp;<br>&nbsp;</td>
+							</tr>
+							<tr>
+								<td colspan="2" style="border-bottom:1pt solid black;height:2px;">
+									<div style="width:100%;height:2px;border-bottom:1px solid #9F001E"></div>
+								</td>
+							</tr>
+							<tr>
+								<td colspan="2">&nbsp;<br>&nbsp;</td>
+							</tr>
+						</table>
+					</td>
+				</tr>
+				
+				<tr>
+					<td align="left" valign="top" width="155"> 
+						<p><font style="font-size:12px; font-family:Verdana, Arial, Helvetica, sans-serif; color:#000066;"><b>Performed by:</b></font></p>
+					</td>
+					<td align="left"> 
+						<p><font style="font-size:12px; font-family:Verdana, Arial, Helvetica, sans-serif;">A Visual Compliance Restricted Party Screening search [EIMUIPATH] at UIPATH,[UIPATH] (7QBY3)</font></p>
+					</td>
+				</tr>
+				<tr>
+					<td align="left" valign="top" width="155"> 
+						<p><font style="font-size:12px; font-family:Verdana, Arial, Helvetica, sans-serif; color:#000066;"><b>Attention:</b></font></p>
+					</td>
+					<td align="left"> 
+						<p><font style="font-size:12px; font-family:Verdana, Arial, Helvetica, sans-serif;">EIM SCREENING </font></p>
+					</td>
+				</tr>
+				<tr>
+					<td valign="top"> 
+						<p><font style="font-size:12px; font-family:Verdana, Arial, Helvetica, sans-serif; color:#000066;"><b>Search criteria:</b></font></p>
+					</td>
+					<td align="left"> 
+						<table border="0" cellpadding="2" cellspacing="2" name="Records" width="500"> 
+							<tr>
+								<td width="20%"><p><font style="font-size:12px; font-family:Verdana, Arial, Helvetica, sans-serif; color:#000066;"><i>Name:</i></font></td>
+								<td><p><font style="font-size:12px; font-family:Verdana, Arial, Helvetica, sans-serif;"><b></b></font></p></td>
+							</tr>
+							<tr>
+								<td><p><font style="font-size:12px; font-family:Verdana, Arial, Helvetica, sans-serif; color:#000066;"><i>Company:</i></font></td>
+								<td><p><font style="font-size:12px; font-family:Verdana, Arial, Helvetica, sans-serif;">Fattal Workspace (Limited Partnership) [Fattal Workspace Limited Partnership]</font></p></td>
+							</tr>
+							<tr>
+								<td><p><font style="font-size:12px; font-family:Verdana, Arial, Helvetica, sans-serif; color:#000066;"><i>Address:</i></font></td>
+								<td><p><font style="font-size:12px; font-family:Verdana, Arial, Helvetica, sans-serif;"></font></p></td>
+							</tr>
+							<tr>
+								<td><p><font style="font-size:12px; font-family:Verdana, Arial, Helvetica, sans-serif; color:#000066;"><i>City:</i></font></td>
+								<td><p><font style="font-size:12px; font-family:Verdana, Arial, Helvetica, sans-serif;"></font></p></td>
+							</tr>
+							<tr>
+								<td><p><font style="font-size:12px; font-family:Verdana, Arial, Helvetica, sans-serif; color:#000066;"><i>State:</i></font></td>
+								<td><p><font style="font-size:12px; font-family:Verdana, Arial, Helvetica, sans-serif;"></font></p></td>
+							</tr>
+							<tr>
+								<td><p><font style="font-size:12px; font-family:Verdana, Arial, Helvetica, sans-serif; color:#000066;"><i>Country:</i></font></td>
+								<td><p><font style="font-size:12px; font-family:Verdana, Arial, Helvetica, sans-serif;">Israel [IL]</font></p></td>
+							</tr></div>
+						</table>
+					</td>
+				</tr>
+				<tr>
+					<td align="left" valign="top"> <p><font style="font-size:12px; font-family:Verdana, Arial, Helvetica, sans-serif; color:#000066;"><b>Search type:</b></font></p></td>
+					<td align="left"> 
+						<p><font style="font-size:12px; font-family:Verdana, Arial, Helvetica, sans-serif;"><b>Exact</b> matches<br>  Stemming on, Thesaurus off, Field Specific on, Business words removal<br> [Export, Sanction, GSA, Police, PEP, International data groups]</font></p></td>
+				</tr>
+				<tr>
+					<td align="left"> <p><font style="font-size:12px; font-family:Verdana, Arial, Helvetica, sans-serif; color:#000066;"><b>Date of search:</b></font></p></td>
+					<td align="left"> <p><font style="font-size:12px; font-family:Verdana, Arial, Helvetica, sans-serif;"><b>Thu, Nov 20,2025</b></font></p></td>
+				</tr>
+				<tr>
+					<td align="left"> <p><font style="font-size:12px; font-family:Verdana, Arial, Helvetica, sans-serif; color:#000066;"><b>Time of search:</b></font></p></td>
+					<td> <p><font style="font-size:12px; font-family:Verdana, Arial, Helvetica, sans-serif;"><b>6:01 AM Coordinated Universal Time</b></font></p></td>
+				</tr>
+				<tr>
+					<td align="left"> <p><font style="font-size:12px; font-family:Verdana, Arial, Helvetica, sans-serif; color:#000066;"><b>Alert Type:</b></font></p></td>
+					<td> <p><font style="font-size:12px; font-family:Verdana, Arial, Helvetica, sans-serif;"><b>Risk Country</b></font></p></td>
+				</tr>
+				<tr>
+					<td align="left"> <p><font style="font-size:12px; font-family:Verdana, Arial, Helvetica, sans-serif; color:#000066;"><b>Comments:</b></font></p></td>
+					<td> <p><font style="font-size:12px; font-family:Verdana, Arial, Helvetica, sans-serif;"><b>https://uipath.coupahost.com/supplier_information/easy_form_responses/34055</b></font></p></td>
+				</tr>
+				<tr>
+					<td align="left" valign="top"> <p><font style="font-size:12px; font-family:Verdana, Arial, Helvetica, sans-serif; color:#000066;"><b>Country Notes:</b></font></p></td>
+					<td align="left"> <p><font style="font-size:12px; font-family:Verdana, Arial, Helvetica, sans-serif;"><i>The following conditions apply to the country supplied for this entity:</i><br><table width="100%" border="0" cellpadding="2" cellspacing="5"><tr><td valign="top" width="5">·</td><td style="font-size: 8pt;font-family: Verdana, Arial, Helvetica, sans-serif;">Restricted as an export destination under EAR Part 736 General Prohibition Three (Foreign-produced direct product re-exports) for ECCN 0A919 and 9x515 or &quot;600 series&quot; items in the Commerce Control List.</td></tr></table></font></p></td>
+				</tr>
+				<tr>
+					<td colspan="2">
+						<table width="800" bgcolor="#D8D8E8" cellpadding="0" cellspacing="0">
+							<tr>
+								<td>
+									<font style="font-size:12px; font-family:Verdana, Arial, Helvetica, sans-serif;"><b>RISK_COUNTRY</b></font>
+									</table>
+								</td>
+							</tr>
+						</table>
+					</td>
+				</tr>
+
+				<tr>
+					<td colspan="2">
+						<br><br><font style="font-size:12px; font-family:Verdana, Arial, Helvetica, sans-serif;">Thank you for using the Visual Compliance Restricted Party Screening Escalated Email Service.</font><br><br>
+						<table border="0" cellpadding="0" cellspacing="0" width="100%">
+						<tr><td><font style="font-size:10px; font-family:Verdana, Arial, Helvetica, sans-serif;">CONFIDENTIALITY NOTE: This electronic transmission, including all attachments, is directed in confidence solely to the person(s) to whom it is addressed, or an authorized recipient, and may not otherwise be distributed, copied or disclosed. The contents of the transmission may also be subject to intellectual property rights and all such rights are expressly claimed and are not waived. If you have received this transmission in error, please notify the sender immediately by return electronic transmission and then immediately delete this transmission, including all attachments, without copying, distributing or disclosing same.</font></td></tr>
+						</table>
+					</td>
+				</tr>
+			</table>
+		</body>
+	</html>

@@ -1,0 +1,62 @@
+{
+  "name": "RescheduleInterview",
+  "projectId": "4de124d9-7b0d-4f70-8ff2-8109130123f4",
+  "description": "This workflow automates the process of rescheduling an interview based on the candidate’s response email. \r\nIt monitors incoming emails for reschedule requests, extracts the new preferred date and time from the message, \r\nchecks the interviewer’s and candidate’s availability using Outlook, and updates the existing calendar event accordingly. \r\nA confirmation email or updated meeting invite is then sent to the candidate with the revised interview details.",
+  "main": "Main.xaml",
+  "dependencies": {
+    "UiPath.Excel.Activities": "[3.3.1]",
+    "UiPath.IntegrationService.Activities": "[1.20.0]",
+    "UiPath.Mail.Activities": "[2.5.0-preview]",
+    "UiPath.MicrosoftOffice365.Activities": "[3.4.12]",
+    "UiPath.System.Activities": "[25.4.4]"
+  },
+  "webServices": [],
+  "entitiesStores": [],
+  "schemaVersion": "4.0",
+  "studioVersion": "25.0.167.0",
+  "projectVersion": "1.0.3",
+  "runtimeOptions": {
+    "autoDispose": false,
+    "netFrameworkLazyLoading": false,
+    "isPausable": true,
+    "isAttended": false,
+    "requiresUserInteraction": true,
+    "supportsPersistence": false,
+    "workflowSerialization": "NewtonsoftJson",
+    "excludedLoggedData": [
+      "Private:*",
+      "*password*"
+    ],
+    "executionType": "Workflow",
+    "readyForPiP": false,
+    "startsInPiP": false,
+    "mustRestoreAllDependencies": true,
+    "pipType": "ChildSession"
+  },
+  "designOptions": {
+    "projectProfile": "Developement",
+    "outputType": "Process",
+    "libraryOptions": {
+      "includeOriginalXaml": false,
+      "privateWorkflows": []
+    },
+    "processOptions": {
+      "ignoredFiles": []
+    },
+    "fileInfoCollection": [],
+    "saveToCloud": false
+  },
+  "expressionLanguage": "VisualBasic",
+  "entryPoints": [
+    {
+      "filePath": "Main.xaml",
+      "uniqueId": "2625cefc-973b-4697-aad6-a0a340cff905",
+      "input": [],
+      "output": []
+    }
+  ],
+  "isTemplate": false,
+  "templateProjectData": {},
+  "publishData": {},
+  "targetFramework": "Windows"
+}
