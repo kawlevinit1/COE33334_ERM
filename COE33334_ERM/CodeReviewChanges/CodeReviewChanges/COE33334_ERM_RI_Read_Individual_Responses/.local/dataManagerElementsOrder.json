@@ -1,0 +1,42 @@
+{
+  "Workflows": [
+    {
+      "Path": null,
+      "SortBy": 0,
+      "VariablesSectionElementsOrder": [],
+      "ArgumentsSectionElementsOrder": null,
+      "ConstantsSectionElementsOrder": [],
+      "AddedNamespaces": null
+    },
+    {
+      "Path": "Main.xaml",
+      "SortBy": 0,
+      "VariablesSectionElementsOrder": [
+        "str_SEMailToList&Sequence_1",
+        "Config&Sequence_1",
+        "GetFileAgendaFile&Sequence_28",
+        "int_RetryNumber&Sequence_1",
+        "dtTempData&Sequence_2"
+      ],
+      "ArgumentsSectionElementsOrder": [
+        "out_ConsolidatedComments",
+        "out_PreviousYearSurvey",
+        "out_DanielDines",
+        "out_AshimGupta",
+        "out_BradBrubaker",
+        "out_MichaelAtalla",
+        "out_RaghuMalpani",
+        "out_GrahamSheldon",
+        "out_HiteshRamani",
+        "out_BrandonDeer",
+        "out_AgiGaraba",
+        "out_ScottRoberts",
+        "out_MihaiFaur",
+        "out_MarkGibbs",
+        "out_BenFietchner"
+      ],
+      "ConstantsSectionElementsOrder": [],
+      "AddedNamespaces": null
+    }
+  ]
+}

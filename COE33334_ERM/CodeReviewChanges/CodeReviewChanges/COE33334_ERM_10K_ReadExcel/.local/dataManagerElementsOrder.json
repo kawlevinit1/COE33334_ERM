@@ -1,0 +1,29 @@
+{
+  "Workflows": [
+    {
+      "Path": null,
+      "SortBy": 0,
+      "VariablesSectionElementsOrder": [],
+      "ArgumentsSectionElementsOrder": null,
+      "ConstantsSectionElementsOrder": [],
+      "AddedNamespaces": null
+    },
+    {
+      "Path": "Main.xaml",
+      "SortBy": 0,
+      "VariablesSectionElementsOrder": [
+        "strSEMailtoList&Sequence_6",
+        "intRetryCount&Sequence_6",
+        "RiskScoringFiles&Sequence_2",
+        "Config&Sequence_6",
+        "dt_ExcelData&Sequence_6",
+        "dt_FilteredExcelData&Sequence_6"
+      ],
+      "ArgumentsSectionElementsOrder": [
+        "out_strExcelData"
+      ],
+      "ConstantsSectionElementsOrder": [],
+      "AddedNamespaces": null
+    }
+  ]
+}

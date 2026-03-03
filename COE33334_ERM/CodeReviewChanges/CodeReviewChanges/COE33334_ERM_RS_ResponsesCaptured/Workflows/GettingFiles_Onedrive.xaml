@@ -1,0 +1,503 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="GettingFiles_Onedrive" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:s="clr-namespace:System;assembly=System.Private.CoreLib" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:this="clr-namespace:" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:umaf="clr-namespace:UiPath.MicrosoftOffice365.Activities.Files;assembly=UiPath.MicrosoftOffice365.Activities" xmlns:umafe="clr-namespace:UiPath.MicrosoftOffice365.Activities.Files.Enums;assembly=UiPath.MicrosoftOffice365.Activities" xmlns:umafm="clr-namespace:UiPath.MicrosoftOffice365.Activities.Files.Models;assembly=UiPath.MicrosoftOffice365.Activities" xmlns:umfm="clr-namespace:UiPath.MicrosoftOffice365.Files.Models;assembly=UiPath.MicrosoftOffice365" xmlns:usau="clr-namespace:UiPath.Shared.Activities.Utils;assembly=UiPath.MicrosoftOffice365.Activities" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <x:Members>
+    <x:Property Name="in_NewFolderPath" Type="InArgument(x:String)" />
+    <x:Property Name="in_Config" Type="InArgument(scg:Dictionary(x:String, x:String))" />
+  </x:Members>
+  <this:GettingFiles_Onedrive.in_NewFolderPath>
+    <InArgument x:TypeArguments="x:String" />
+  </this:GettingFiles_Onedrive.in_NewFolderPath>
+  <VisualBasic.Settings>
+    <x:Null />
+  </VisualBasic.Settings>
+  <sap2010:WorkflowViewState.IdRef>GettingFiles_Onedrive_1</sap2010:WorkflowViewState.IdRef>
+  <TextExpression.NamespacesForImplementation>
+    <sco:Collection x:TypeArguments="x:String">
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>Microsoft.VisualBasic.Activities</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Net.Mail</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>System.Windows.Markup</x:String>
+      <x:String>GlobalVariablesNamespace</x:String>
+      <x:String>GlobalConstantsNamespace</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Files.Models</x:String>
+      <x:String>UiPath.Platform.ResourceHandling</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Activities.Files.Models</x:String>
+      <x:String>UiPath.Shared.Activities.Utils</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Activities.Files.Enums</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Activities.Files</x:String>
+      <x:String>UiPath.Shared.Activities</x:String>
+      <x:String>UiPath.Shared.Activities.ConnectionService.Contracts</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Activities.Contracts</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Activities.Files.Contracts</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Activities</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Enums</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+      <x:String>System.Reflection</x:String>
+      <x:String>System.Activities.Runtime.Collections</x:String>
+      <x:String>System.Linq.Expressions</x:String>
+      <x:String>UiPath.MicrosoftOffice365</x:String>
+      <x:String>System.Numerics</x:String>
+      <x:String>UiPath.Orchestrator.Client.Models</x:String>
+      <x:String>UiPath.Core.Activities.Orchestrator</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Activities.Excel.Enums</x:String>
+      <x:String>System.ComponentModel</x:String>
+      <x:String>System.Xml.Serialization</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Excel.Models</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Activities.Excel</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Activities.Files.Filters</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Files.Enums</x:String>
+      <x:String>UiPath.Shared.Activities.Business</x:String>
+    </sco:Collection>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <sco:Collection x:TypeArguments="AssemblyReference">
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>mscorlib</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System.Data.Common</AssemblyReference>
+      <AssemblyReference>System.Data.DataSetExtensions</AssemblyReference>
+      <AssemblyReference>System.Drawing</AssemblyReference>
+      <AssemblyReference>System.Drawing.Common</AssemblyReference>
+      <AssemblyReference>System.Drawing.Primitives</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.Net.Mail</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>UiPath.MicrosoftOffice365</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+      <AssemblyReference>UiPath.MicrosoftOffice365.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.DataService.Activities.Core</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities</AssemblyReference>
+      <AssemblyReference>System.Private.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
+      <AssemblyReference>System.Reflection.DispatchProxy</AssemblyReference>
+      <AssemblyReference>System.Reflection.TypeExtensions</AssemblyReference>
+      <AssemblyReference>System.Reflection.Metadata</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities.Design</AssemblyReference>
+      <AssemblyReference>System.Memory.Data</AssemblyReference>
+      <AssemblyReference>System.Console</AssemblyReference>
+      <AssemblyReference>System.Security.Permissions</AssemblyReference>
+      <AssemblyReference>System.Configuration.ConfigurationManager</AssemblyReference>
+      <AssemblyReference>System.ComponentModel</AssemblyReference>
+      <AssemblyReference>System.Memory</AssemblyReference>
+      <AssemblyReference>System.Private.Uri</AssemblyReference>
+      <AssemblyReference>System.Linq.Expressions</AssemblyReference>
+      <AssemblyReference>System.Linq.Async</AssemblyReference>
+      <AssemblyReference>NPOI.Core</AssemblyReference>
+      <AssemblyReference>System.Collections</AssemblyReference>
+      <AssemblyReference>System.Collections.NonGeneric</AssemblyReference>
+      <AssemblyReference>System.CodeDom</AssemblyReference>
+      <AssemblyReference>Microsoft.VisualBasic.Forms</AssemblyReference>
+      <AssemblyReference>Microsoft.VisualBasic.Core</AssemblyReference>
+      <AssemblyReference>System.Runtime.Numerics</AssemblyReference>
+      <AssemblyReference>UiPath.OrchestratorClient</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.EventBasedAsync</AssemblyReference>
+      <AssemblyReference>PresentationFramework</AssemblyReference>
+      <AssemblyReference>WindowsBase</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.Primitives</AssemblyReference>
+      <AssemblyReference>System.Private.Xml</AssemblyReference>
+      <AssemblyReference>Studio.Generated.TypedDataTable1</AssemblyReference>
+      <AssemblyReference>System.Data.SqlClient</AssemblyReference>
+      <AssemblyReference>Studio.Generated.TypedDataTable2</AssemblyReference>
+      <AssemblyReference>Studio.Generated.TypedDataTable3</AssemblyReference>
+      <AssemblyReference>Studio.Generated.TypedDataTable2</AssemblyReference>
+      <AssemblyReference>Studio.Generated.TypedDataTable3</AssemblyReference>
+      <AssemblyReference>System.IO.FileSystem.Watcher</AssemblyReference>
+      <AssemblyReference>System.IO.Packaging</AssemblyReference>
+      <AssemblyReference>System.IO.FileSystem.AccessControl</AssemblyReference>
+      <AssemblyReference>System.IO.FileSystem.DriveInfo</AssemblyReference>
+    </sco:Collection>
+  </TextExpression.ReferencesForImplementation>
+  <Sequence DisplayName="GettingFiles_Onedrive" sap:VirtualizedContainerService.HintSize="1836,2693" sap2010:WorkflowViewState.IdRef="Sequence_1">
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <TryCatch DisplayName="Try Catch-Get files and create folders for risk scoring responses" sap:VirtualizedContainerService.HintSize="590,2670" sap2010:WorkflowViewState.IdRef="TryCatch_2">
+      <TryCatch.Try>
+        <Sequence DisplayName="Get files and create folders for risk scoring responses" sap:VirtualizedContainerService.HintSize="552,2397" sap2010:WorkflowViewState.IdRef="Sequence_2">
+          <sap:WorkflowViewStateService.ViewState>
+            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+            </scg:Dictionary>
+          </sap:WorkflowViewStateService.ViewState>
+          <ui:LogMessage DisplayName="Log message indicating start getting files" sap:VirtualizedContainerService.HintSize="518,173" sap2010:WorkflowViewState.IdRef="LogMessage_3" Level="Info" Message="[&quot;Started Getting the Files from One Drive&quot;]" />
+          <If Condition="[Directory.Exists(in_NewFolderpath)]" DisplayName="if- Check if directory exists" sap:VirtualizedContainerService.HintSize="518,57" sap2010:WorkflowViewState.IdRef="If_5">
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                <x:Boolean x:Key="IsPinned">False</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+            <If.Then>
+              <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="416,336" sap2010:WorkflowViewState.IdRef="Sequence_13">
+                <sap:WorkflowViewStateService.ViewState>
+                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                  </scg:Dictionary>
+                </sap:WorkflowViewStateService.ViewState>
+                <ui:DeleteFolderX DisplayName="Delete folder at specified path" sap:VirtualizedContainerService.HintSize="382,112" sap2010:WorkflowViewState.IdRef="DeleteFolderX_1" Path="[in_NewFolderpath]" Recursive="True" />
+                <ui:LogMessage DisplayName="Log message after deleting a local folder" sap:VirtualizedContainerService.HintSize="382,164" sap2010:WorkflowViewState.IdRef="LogMessage_11" Level="Info" Message="[&quot;Deleted the Local Folder: &quot;+in_NewFolderPath]" />
+              </Sequence>
+            </If.Then>
+            <If.Else>
+              <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="416,224" sap2010:WorkflowViewState.IdRef="Sequence_14">
+                <sap:WorkflowViewStateService.ViewState>
+                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                  </scg:Dictionary>
+                </sap:WorkflowViewStateService.ViewState>
+                <ui:LogMessage DisplayName="Logs message if local folder not found" sap:VirtualizedContainerService.HintSize="382,164" sap2010:WorkflowViewState.IdRef="LogMessage_12" Level="Info" Message="[&quot;Local Folder: &quot;+in_NewFolderPath+&quot; does not exists&quot;]" />
+              </Sequence>
+            </If.Else>
+          </If>
+          <ui:CreateDirectory ContinueOnError="{x:Null}" Output="{x:Null}" DisplayName="Create a folder" sap:VirtualizedContainerService.HintSize="518,112" sap2010:WorkflowViewState.IdRef="CreateDirectory_1" Path="[in_NewFolderpath]" />
+          <ui:LogMessage DisplayName="Logs a message indicating local folder creation" sap:VirtualizedContainerService.HintSize="518,173" sap2010:WorkflowViewState.IdRef="LogMessage_13" Level="Info" Message="[&quot;Created a Local Folder&quot;]" />
+          <umaf:ForEachFileFolderConnections BrowserDriveName="{x:Null}" BrowserItemFriendlyName="{x:Null}" BrowserItemId="{x:Null}" BrowserSiteUrl="{x:Null}" BrowserSpecificUrl="{x:Null}" ConnectionAccountName="{x:Null}" Filter="{x:Null}" FreeTextFilter="{x:Null}" ItemIdBackup="{x:Reference __ReferenceID1}" Length="{x:Null}" ManualEntryDriveName="{x:Null}" ManualEntryItemFullPath="{x:Null}" ManualEntryItemId="{x:Null}" ManualEntryItemUrl="{x:Null}" ManualEntrySiteUrl="{x:Null}" QueryFilter="{x:Null}" SimpleSearch="{x:Null}" AuthScopesInvalid="False" BrowserParentDriveId="b!U1NykG_UHkKELp1ASq_MawilVdwR1btJqM2JxcoD2INw149iQyFnSJLv4VEuNcHP" BrowserParentDriveName="Documents" BrowserParentItemFriendlyName="RiskScoring" BrowserParentItemId="013CB3LHE2PQCMNVTNSVCKH3RHZT7Z4WTK" BrowserParentPath="https://uipath.sharepoint.com/sites/EnterpriseRiskManagement/Shared%20Documents/Accelirate%20ERM%20Automation/Agentic%20Team%20Folder/RiskScoring" ConnectionId="4626c47f-84c8-4993-88aa-9e9da5196bc1" CurrentItemVariableName="CurrentItem" DisplayName="For Each File or Folder- Download ERM Actual file from OneDrive" sap:VirtualizedContainerService.HintSize="518,977" sap2010:WorkflowViewState.IdRef="ForEachFileFolderConnections_1" IncludeSubfolders="False" ItemSelectionMode="RelativePath" ManualEntryItemRelativePath="[in_Config(&quot;OneDriveFolderName&quot;).Replace(&quot;{CurrentYear}&quot;,Now.Year.ToString)]" MaxResults="200" SearchMode="UseSimple" SortOptions="Ascending" TrimDuplicates="False" UseConnectionService="True" WhatToReturn="FilesAndFolders">
+            <umaf:ForEachFileFolderConnections.Body>
+              <ActivityAction x:TypeArguments="umfm:O365DriveRemoteItem, x:Int32">
+                <ActivityAction.Argument1>
+                  <DelegateInArgument x:TypeArguments="umfm:O365DriveRemoteItem" Name="CurrentItem" />
+                </ActivityAction.Argument1>
+                <ActivityAction.Argument2>
+                  <DelegateInArgument x:TypeArguments="x:Int32" Name="CurrentItemIndex" />
+                </ActivityAction.Argument2>
+                <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="484,718" sap2010:WorkflowViewState.IdRef="Sequence_4">
+                  <sap:WorkflowViewStateService.ViewState>
+                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                    </scg:Dictionary>
+                  </sap:WorkflowViewStateService.ViewState>
+                  <If Condition="[CurrentItem.FullName.Contains(in_Config(&quot;ERMActualFileName&quot;).Replace(&quot;{currentYear}&quot;,Now.Year.ToString.Substring(2,2)))]" DisplayName="If- Get file or folder from OneDrive" sap:VirtualizedContainerService.HintSize="450,658" sap2010:WorkflowViewState.IdRef="If_1">
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                        <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                    <If.Then>
+                      <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="416,408" sap2010:WorkflowViewState.IdRef="Sequence_5">
+                        <sap:WorkflowViewStateService.ViewState>
+                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                            <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                          </scg:Dictionary>
+                        </sap:WorkflowViewStateService.ViewState>
+                        <umaf:DownloadFileConnections BrowserDriveName="{x:Null}" BrowserItemFriendlyName="{x:Null}" BrowserItemId="{x:Null}" BrowserParentItemId="{x:Null}" BrowserSiteUrl="{x:Null}" ConnectionAccountName="{x:Null}" ContinueOnError="{x:Null}" ItemIdBackup="{x:Reference __ReferenceID0}" ManualEntryDriveName="{x:Null}" ManualEntryItemFullPath="{x:Null}" ManualEntryItemId="{x:Null}" ManualEntryItemRelativePath="{x:Null}" ManualEntryItemUrl="{x:Null}" ManualEntrySiteUrl="{x:Null}" NewResult="{x:Null}" Result="{x:Null}" AuthScopesInvalid="False" ConflictResolution="[UiPath.MicrosoftOffice365.Enums.ConflictBehavior.Replace]" ConnectionId="4626c47f-84c8-4993-88aa-9e9da5196bc1" ConvertToPdf="False" DestinationPath="[in_NewFolderPath]" DisplayName="Download file from OneDrive" sap:VirtualizedContainerService.HintSize="382,184" sap2010:WorkflowViewState.IdRef="DownloadFileConnections_1" Item="[CurrentItem]" ItemSelectionMode="UseExisting" UseConnectionService="True">
+                          <umaf:DownloadFileConnections.DriveItemArgument>
+                            <umafm:DriveItemArgument BrowserDriveId="{x:Null}" BrowserDriveName="{x:Null}" BrowserItemFriendlyName="{x:Null}" BrowserItemId="{x:Null}" BrowserParentDriveId="{x:Null}" BrowserParentDriveName="{x:Null}" BrowserParentItemFriendlyName="{x:Null}" BrowserParentItemId="{x:Null}" BrowserParentPath="{x:Null}" BrowserSiteUrl="{x:Null}" BrowserSpecificUrl="{x:Null}" ConnectionDescriptor="{x:Null}" ManualEntryDriveName="{x:Null}" ManualEntryItemFullPath="{x:Null}" ManualEntryItemId="{x:Null}" ManualEntryItemRelativePath="{x:Null}" ManualEntryItemUrl="{x:Null}" ManualEntrySiteUrl="{x:Null}" ReferenceId="{x:Null}" ConnectionKey="3ca33a39-718f-42fc-9028-a2168dae20df" FullPathHint="One Drive/ERM/ERM FY25 Survey Template.xlsx" Item="[CurrentItem]" ItemSelectionMode="UseExisting" ParentFullPathHint="">
+                              <umafm:DriveItemArgument.ItemIdBackup>
+                                <usau:BackupSlot x:TypeArguments="umafe:EDriveItemMode" x:Name="__ReferenceID0" StoredValue="UseExisting">
+                                  <usau:BackupSlot.BackupValues>
+                                    <scg:List x:TypeArguments="x:Object" x:Key="Browse" Capacity="6">
+                                      <InArgument x:TypeArguments="x:String">01DFR4VB3OBBKH5FXWYVCJNYKRKEUTLXQO</InArgument>
+                                      <InArgument x:TypeArguments="x:String">ERM FY25 Survey Template.xlsx</InArgument>
+                                      <InArgument x:TypeArguments="x:String">b!Z9nUEpMc1EGAO5gbvxSKuf_vrp8SoqtAh22-jnT1gNanjesc844eSZ9oZlmSeTdM</InArgument>
+                                      <InArgument x:TypeArguments="x:String">OneDrive</InArgument>
+                                      <InArgument x:TypeArguments="x:String">https://uipath-my.sharepoint.com/personal/akanksha_lohar_uipath_com/_layouts/15/Doc.aspx?sourcedoc=%7B7E54086E-F696-44C5-96E1-51512935DE0E%7D&amp;file=ERM%20FY25%20Survey%20Template.xlsx&amp;action=default&amp;mobileredirect=true</InArgument>
+                                      <InArgument x:TypeArguments="x:String">https://uipath-my.sharepoint.com/personal/akanksha_lohar_uipath_com/_layouts/15/Doc.aspx?sourcedoc=%7B7E54086E-F696-44C5-96E1-51512935DE0E%7D&amp;file=ERM%20FY25%20Survey%20Template.xlsx&amp;action=default&amp;mobileredirect=true</InArgument>
+                                    </scg:List>
+                                    <scg:List x:TypeArguments="x:Object" x:Key="UseExisting" Capacity="1">
+                                      <InArgument x:TypeArguments="umfm:O365DriveRemoteItem">[Path.Combine(FolderPath,"RiskScoring").Replace("{username}",strUsername)]</InArgument>
+                                    </scg:List>
+                                    <scg:List x:TypeArguments="x:Object" x:Key="ItemUrl" Capacity="1">
+                                      <x:Null />
+                                    </scg:List>
+                                  </usau:BackupSlot.BackupValues>
+                                </usau:BackupSlot>
+                              </umafm:DriveItemArgument.ItemIdBackup>
+                            </umafm:DriveItemArgument>
+                          </umaf:DownloadFileConnections.DriveItemArgument>
+                          <sap:WorkflowViewStateService.ViewState>
+                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                              <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                            </scg:Dictionary>
+                          </sap:WorkflowViewStateService.ViewState>
+                        </umaf:DownloadFileConnections>
+                        <ui:LogMessage DisplayName="Log the downloaded ERM Actual file name" sap:VirtualizedContainerService.HintSize="382,164" sap2010:WorkflowViewState.IdRef="LogMessage_7" Level="Info" Message="[in_Config(&quot;ERMActualFileName&quot;).Replace(&quot;{currentYear}&quot;,Now.Year.ToString.Substring(2,2))+&quot; File is Downloaded&quot;]" />
+                      </Sequence>
+                    </If.Then>
+                    <If.Else>
+                      <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="416,89" sap2010:WorkflowViewState.IdRef="Sequence_6">
+                        <sap:WorkflowViewStateService.ViewState>
+                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                            <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                          </scg:Dictionary>
+                        </sap:WorkflowViewStateService.ViewState>
+                      </Sequence>
+                    </If.Else>
+                  </If>
+                </Sequence>
+              </ActivityAction>
+            </umaf:ForEachFileFolderConnections.Body>
+            <umaf:ForEachFileFolderConnections.DriveItemArgument>
+              <umafm:DriveItemArgument BrowserDriveId="{x:Null}" BrowserDriveName="{x:Null}" BrowserItemFriendlyName="{x:Null}" BrowserItemId="{x:Null}" BrowserSiteUrl="{x:Null}" BrowserSpecificUrl="{x:Null}" ConnectionDescriptor="{x:Null}" Item="{x:Null}" ManualEntryDriveName="{x:Null}" ManualEntryItemFullPath="{x:Null}" ManualEntryItemId="{x:Null}" ManualEntryItemUrl="{x:Null}" ManualEntrySiteUrl="{x:Null}" ReferenceId="{x:Null}" BrowserParentDriveId="b!U1NykG_UHkKELp1ASq_MawilVdwR1btJqM2JxcoD2INw149iQyFnSJLv4VEuNcHP" BrowserParentDriveName="Documents" BrowserParentItemFriendlyName="RiskScoring" BrowserParentItemId="013CB3LHE2PQCMNVTNSVCKH3RHZT7Z4WTK" BrowserParentPath="https://uipath.sharepoint.com/sites/EnterpriseRiskManagement/Shared%20Documents/Accelirate%20ERM%20Automation/Agentic%20Team%20Folder/RiskScoring" ConnectionKey="4626c47f-84c8-4993-88aa-9e9da5196bc1" FullPathHint="Shared/Accelirate ERM Automation/Agentic Team Folder/RiskScoring" ItemSelectionMode="RelativePath" ManualEntryItemRelativePath="[in_Config(&quot;OneDriveFolderName&quot;).Replace(&quot;{CurrentYear}&quot;,Now.Year.ToString)]" ParentFullPathHint="Shared/Accelirate ERM Automation/Agentic Team Folder/RiskScoring">
+                <umafm:DriveItemArgument.ItemIdBackup>
+                  <usau:BackupSlot x:TypeArguments="umafe:EDriveItemMode" x:Name="__ReferenceID1" StoredValue="RelativePath">
+                    <usau:BackupSlot.BackupValues>
+                      <scg:List x:TypeArguments="x:Object" x:Key="Browse" Capacity="6">
+                        <InArgument x:TypeArguments="x:String">013CB3LHE2PQCMNVTNSVCKH3RHZT7Z4WTK</InArgument>
+                        <InArgument x:TypeArguments="x:String">RiskScoring</InArgument>
+                        <InArgument x:TypeArguments="x:String">b!U1NykG_UHkKELp1ASq_MawilVdwR1btJqM2JxcoD2INw149iQyFnSJLv4VEuNcHP</InArgument>
+                        <InArgument x:TypeArguments="x:String">Documents</InArgument>
+                        <InArgument x:TypeArguments="x:String">https://uipath.sharepoint.com/sites/EnterpriseRiskManagement/Shared%20Documents/Accelirate%20ERM%20Automation/Agentic%20Team%20Folder/RiskScoring</InArgument>
+                        <InArgument x:TypeArguments="x:String">https://uipath.sharepoint.com/sites/EnterpriseRiskManagement/Shared%20Documents/Accelirate%20ERM%20Automation/Agentic%20Team%20Folder/RiskScoring</InArgument>
+                      </scg:List>
+                    </usau:BackupSlot.BackupValues>
+                  </usau:BackupSlot>
+                </umafm:DriveItemArgument.ItemIdBackup>
+              </umafm:DriveItemArgument>
+            </umaf:ForEachFileFolderConnections.DriveItemArgument>
+            <umaf:ForEachFileFolderConnections.FilterSelectionBackup>
+              <usau:BackupSlot x:TypeArguments="umafe:SearchSelectionMode" StoredValue="UseSimple">
+                <usau:BackupSlot.BackupValues>
+                  <scg:Dictionary x:TypeArguments="umafe:SearchSelectionMode, scg:List(x:Object)" />
+                </usau:BackupSlot.BackupValues>
+              </usau:BackupSlot>
+            </umaf:ForEachFileFolderConnections.FilterSelectionBackup>
+          </umaf:ForEachFileFolderConnections>
+          <If sap2010:Annotation.AnnotationText="Checking If the ERM Survey File Exists Locally i.e If it is present in the sharepoint and downloaded it to specified folder , If so logs it as File exists else throws an Exception stating its reason." Condition="[File.Exists(Path.Combine(in_NewFolderPath,in_Config(&quot;ERMActualFileName&quot;).Replace(&quot;{currentYear}&quot;,Now.Year.ToString.Substring(2,2))))]" DisplayName="If- Check and log ERM template file existence" sap:VirtualizedContainerService.HintSize="518,624" sap2010:WorkflowViewState.IdRef="If_4">
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                <x:Boolean x:Key="IsAnnotationDocked">True</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+            <If.Then>
+              <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="416,224" sap2010:WorkflowViewState.IdRef="Sequence_10">
+                <sap:WorkflowViewStateService.ViewState>
+                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                  </scg:Dictionary>
+                </sap:WorkflowViewStateService.ViewState>
+                <ui:LogMessage DisplayName="Log message indicating ERM template file existence" sap:VirtualizedContainerService.HintSize="382,164" sap2010:WorkflowViewState.IdRef="LogMessage_9" Level="Info" Message="[in_Config(&quot;ERMActualFileName&quot;).Replace(&quot;{currentYear}&quot;,Now.Year.ToString.Substring(2,2))+&quot;File Exists&quot;]" />
+              </Sequence>
+            </If.Then>
+            <If.Else>
+              <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="416,173" sap2010:WorkflowViewState.IdRef="Sequence_11">
+                <sap:WorkflowViewStateService.ViewState>
+                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                  </scg:Dictionary>
+                </sap:WorkflowViewStateService.ViewState>
+                <Throw DisplayName="Throw exception due to file access issue" Exception="[New BusinessRuleException(&quot;Unable to access &quot;+in_Config(&quot;ERMActualFileName&quot;).Replace(&quot;{currentYear}&quot;,Now.Year.ToString.Substring(2,2))+&quot; File located in Risk Scoring Sharepoint Folder&quot;)]" sap:VirtualizedContainerService.HintSize="382,113" sap2010:WorkflowViewState.IdRef="Throw_1" />
+              </Sequence>
+            </If.Else>
+          </If>
+          <umaf:ForEachFileFolderConnections BrowserParentItemId="{x:Null}" ConnectionAccountName="{x:Null}" Filter="{x:Null}" FreeTextFilter="{x:Null}" ItemIdBackup="{x:Reference __ReferenceID3}" Length="{x:Null}" ManualEntryDriveName="{x:Null}" ManualEntryItemFullPath="{x:Null}" ManualEntryItemId="{x:Null}" ManualEntryItemRelativePath="{x:Null}" ManualEntryItemUrl="{x:Null}" ManualEntrySiteUrl="{x:Null}" QueryFilter="{x:Null}" SimpleSearch="{x:Null}" AuthScopesInvalid="False" BrowserDriveId="b!U1NykG_UHkKELp1ASq_MawilVdwR1btJqM2JxcoD2INw149iQyFnSJLv4VEuNcHP" BrowserDriveName="Documents" BrowserItemFriendlyName="RiskScoring" BrowserItemId="013CB3LHE2PQCMNVTNSVCKH3RHZT7Z4WTK" BrowserSiteUrl="https://uipath.sharepoint.com/sites/EnterpriseRiskManagement/Shared%20Documents/Accelirate%20ERM%20Automation/Agentic%20Team%20Folder/RiskScoring" BrowserSpecificUrl="https://uipath.sharepoint.com/sites/EnterpriseRiskManagement/Shared%20Documents/Accelirate%20ERM%20Automation/Agentic%20Team%20Folder/RiskScoring" ConnectionId="4626c47f-84c8-4993-88aa-9e9da5196bc1" CurrentItemVariableName="CurrentItem" DisplayName="For Each File or Folder- Download ERM Actual file from OneDrive" sap:VirtualizedContainerService.HintSize="518,57" sap2010:WorkflowViewState.IdRef="ForEachFileFolderConnections_2" IncludeSubfolders="False" ItemSelectionMode="Browse" MaxResults="200" SearchMode="UseSimple" SortOptions="Ascending" TrimDuplicates="False" UseConnectionService="True" WhatToReturn="FilesAndFolders">
+            <umaf:ForEachFileFolderConnections.Body>
+              <ActivityAction x:TypeArguments="umfm:O365DriveRemoteItem, x:Int32">
+                <ActivityAction.Argument1>
+                  <DelegateInArgument x:TypeArguments="umfm:O365DriveRemoteItem" Name="CurrentItem" />
+                </ActivityAction.Argument1>
+                <ActivityAction.Argument2>
+                  <DelegateInArgument x:TypeArguments="x:Int32" Name="CurrentItemIndex" />
+                </ActivityAction.Argument2>
+                <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="536,766" sap2010:WorkflowViewState.IdRef="Sequence_7">
+                  <sap:WorkflowViewStateService.ViewState>
+                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                    </scg:Dictionary>
+                  </sap:WorkflowViewStateService.ViewState>
+                  <If Condition="[CurrentItem.FullName.Equals(in_Config(&quot;OneDriveFolderName&quot;).Replace(&quot;{CurrentYear}&quot;,Now.Year.ToString))]" DisplayName="if- Check if the current item matches the folder name" sap:VirtualizedContainerService.HintSize="502,706" sap2010:WorkflowViewState.IdRef="If_3">
+                    <If.Then>
+                      <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="468,456" sap2010:WorkflowViewState.IdRef="Sequence_8">
+                        <sap:WorkflowViewStateService.ViewState>
+                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                            <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                          </scg:Dictionary>
+                        </sap:WorkflowViewStateService.ViewState>
+                        <TryCatch DisplayName="Try Catch- Create a folder in OneDrive" sap:VirtualizedContainerService.HintSize="434,396" sap2010:WorkflowViewState.IdRef="TryCatch_3">
+                          <sap:WorkflowViewStateService.ViewState>
+                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                              <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                            </scg:Dictionary>
+                          </sap:WorkflowViewStateService.ViewState>
+                          <TryCatch.Try>
+                            <umaf:CreateFolderConnections BrowserDriveName="{x:Null}" BrowserItemFriendlyName="{x:Null}" BrowserItemId="{x:Null}" BrowserParentItemId="{x:Null}" BrowserSiteUrl="{x:Null}" ConnectionAccountName="{x:Null}" ContinueOnError="{x:Null}" ItemIdBackup="{x:Reference __ReferenceID2}" ManualEntryDriveName="{x:Null}" ManualEntryItemFullPath="{x:Null}" ManualEntryItemId="{x:Null}" ManualEntryItemRelativePath="{x:Null}" ManualEntryItemUrl="{x:Null}" ManualEntrySiteUrl="{x:Null}" Result="{x:Null}" AuthScopesInvalid="False" ConflictResolution="Fail" ConnectionId="4626c47f-84c8-4993-88aa-9e9da5196bc1" DisplayName="Create a folder in OneDrive" sap:VirtualizedContainerService.HintSize="400,254" sap2010:WorkflowViewState.IdRef="CreateFolderConnections_2" Item="[CurrentItem]" ItemSelectionMode="UseExisting" NewFolderName="[in_Config(&quot;IndividualResponseFolderName&quot;)]" UseConnectionService="True">
+                              <umaf:CreateFolderConnections.DriveItemArgument>
+                                <umafm:DriveItemArgument BrowserDriveId="{x:Null}" BrowserDriveName="{x:Null}" BrowserItemFriendlyName="{x:Null}" BrowserItemId="{x:Null}" BrowserParentDriveId="{x:Null}" BrowserParentDriveName="{x:Null}" BrowserParentItemFriendlyName="{x:Null}" BrowserParentItemId="{x:Null}" BrowserParentPath="{x:Null}" BrowserSiteUrl="{x:Null}" BrowserSpecificUrl="{x:Null}" ConnectionDescriptor="{x:Null}" ManualEntryDriveName="{x:Null}" ManualEntryItemFullPath="{x:Null}" ManualEntryItemId="{x:Null}" ManualEntryItemRelativePath="{x:Null}" ManualEntryItemUrl="{x:Null}" ManualEntrySiteUrl="{x:Null}" ReferenceId="{x:Null}" ConnectionKey="4626c47f-84c8-4993-88aa-9e9da5196bc1" FullPathHint="Shared/Accelirate ERM Automation/Agentic Team Folder/RiskScoring/FY2026" Item="[CurrentItem]" ItemSelectionMode="UseExisting" ParentFullPathHint="">
+                                  <umafm:DriveItemArgument.ItemIdBackup>
+                                    <usau:BackupSlot x:TypeArguments="umafe:EDriveItemMode" x:Name="__ReferenceID2" StoredValue="UseExisting">
+                                      <usau:BackupSlot.BackupValues>
+                                        <scg:List x:TypeArguments="x:Object" x:Key="Browse" Capacity="6">
+                                          <InArgument x:TypeArguments="x:String">013CB3LHGB6UVK5FO7DVGY5LPIM45GW6LP</InArgument>
+                                          <InArgument x:TypeArguments="x:String">FY2026</InArgument>
+                                          <InArgument x:TypeArguments="x:String">b!U1NykG_UHkKELp1ASq_MawilVdwR1btJqM2JxcoD2INw149iQyFnSJLv4VEuNcHP</InArgument>
+                                          <InArgument x:TypeArguments="x:String">Documents</InArgument>
+                                          <InArgument x:TypeArguments="x:String">https://uipath.sharepoint.com/sites/EnterpriseRiskManagement/Shared%20Documents/Accelirate%20ERM%20Automation/Agentic%20Team%20Folder/RiskScoring/FY2026</InArgument>
+                                          <InArgument x:TypeArguments="x:String">https://uipath.sharepoint.com/sites/EnterpriseRiskManagement/Shared%20Documents/Accelirate%20ERM%20Automation/Agentic%20Team%20Folder/RiskScoring/FY2026</InArgument>
+                                        </scg:List>
+                                        <scg:List x:TypeArguments="x:Object" x:Key="UseExisting" Capacity="1">
+                                          <InArgument x:TypeArguments="umfm:O365DriveRemoteItem">[in_Config("OneDriveFolderName").Replace("{CurrentYear}",Now.Year.ToString)]</InArgument>
+                                        </scg:List>
+                                      </usau:BackupSlot.BackupValues>
+                                    </usau:BackupSlot>
+                                  </umafm:DriveItemArgument.ItemIdBackup>
+                                </umafm:DriveItemArgument>
+                              </umaf:CreateFolderConnections.DriveItemArgument>
+                            </umaf:CreateFolderConnections>
+                          </TryCatch.Try>
+                          <TryCatch.Catches>
+                            <Catch x:TypeArguments="s:Exception" sap:VirtualizedContainerService.HintSize="400,211" sap2010:WorkflowViewState.IdRef="Catch`1_3">
+                              <sap:WorkflowViewStateService.ViewState>
+                                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                  <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                </scg:Dictionary>
+                              </sap:WorkflowViewStateService.ViewState>
+                              <ActivityAction x:TypeArguments="s:Exception">
+                                <ActivityAction.Argument>
+                                  <DelegateInArgument x:TypeArguments="s:Exception" Name="exception" />
+                                </ActivityAction.Argument>
+                                <ui:LogMessage DisplayName="Log message indicating folder already exists" sap:VirtualizedContainerService.HintSize="394,141" sap2010:WorkflowViewState.IdRef="LogMessage_8" Level="Info" Message="[&quot;Folder Already Exists&quot;]" />
+                              </ActivityAction>
+                            </Catch>
+                          </TryCatch.Catches>
+                        </TryCatch>
+                      </Sequence>
+                    </If.Then>
+                    <If.Else>
+                      <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="468,89" sap2010:WorkflowViewState.IdRef="Sequence_9">
+                        <sap:WorkflowViewStateService.ViewState>
+                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                            <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                          </scg:Dictionary>
+                        </sap:WorkflowViewStateService.ViewState>
+                      </Sequence>
+                    </If.Else>
+                  </If>
+                </Sequence>
+              </ActivityAction>
+            </umaf:ForEachFileFolderConnections.Body>
+            <umaf:ForEachFileFolderConnections.DriveItemArgument>
+              <umafm:DriveItemArgument BrowserParentDriveId="{x:Null}" BrowserParentDriveName="{x:Null}" BrowserParentItemFriendlyName="{x:Null}" BrowserParentItemId="{x:Null}" BrowserParentPath="{x:Null}" ConnectionDescriptor="{x:Null}" Item="{x:Null}" ManualEntryDriveName="{x:Null}" ManualEntryItemFullPath="{x:Null}" ManualEntryItemId="{x:Null}" ManualEntryItemRelativePath="{x:Null}" ManualEntryItemUrl="{x:Null}" ManualEntrySiteUrl="{x:Null}" ReferenceId="{x:Null}" BrowserDriveId="b!U1NykG_UHkKELp1ASq_MawilVdwR1btJqM2JxcoD2INw149iQyFnSJLv4VEuNcHP" BrowserDriveName="Documents" BrowserItemFriendlyName="RiskScoring" BrowserItemId="013CB3LHE2PQCMNVTNSVCKH3RHZT7Z4WTK" BrowserSiteUrl="https://uipath.sharepoint.com/sites/EnterpriseRiskManagement/Shared%20Documents/Accelirate%20ERM%20Automation/Agentic%20Team%20Folder/RiskScoring" BrowserSpecificUrl="https://uipath.sharepoint.com/sites/EnterpriseRiskManagement/Shared%20Documents/Accelirate%20ERM%20Automation/Agentic%20Team%20Folder/RiskScoring" ConnectionKey="4626c47f-84c8-4993-88aa-9e9da5196bc1" FullPathHint="Shared/Accelirate ERM Automation/Agentic Team Folder/RiskScoring" ItemSelectionMode="Browse" ParentFullPathHint="Shared/Accelirate ERM Automation/Agentic Team Folder/RiskScoring">
+                <umafm:DriveItemArgument.ItemIdBackup>
+                  <usau:BackupSlot x:TypeArguments="umafe:EDriveItemMode" x:Name="__ReferenceID3" StoredValue="Browse">
+                    <usau:BackupSlot.BackupValues>
+                      <scg:List x:TypeArguments="x:Object" x:Key="Browse" Capacity="6">
+                        <InArgument x:TypeArguments="x:String">013CB3LHE2PQCMNVTNSVCKH3RHZT7Z4WTK</InArgument>
+                        <InArgument x:TypeArguments="x:String">RiskScoring</InArgument>
+                        <InArgument x:TypeArguments="x:String">b!U1NykG_UHkKELp1ASq_MawilVdwR1btJqM2JxcoD2INw149iQyFnSJLv4VEuNcHP</InArgument>
+                        <InArgument x:TypeArguments="x:String">Documents</InArgument>
+                        <InArgument x:TypeArguments="x:String">https://uipath.sharepoint.com/sites/EnterpriseRiskManagement/Shared%20Documents/Accelirate%20ERM%20Automation/Agentic%20Team%20Folder/RiskScoring</InArgument>
+                        <InArgument x:TypeArguments="x:String">https://uipath.sharepoint.com/sites/EnterpriseRiskManagement/Shared%20Documents/Accelirate%20ERM%20Automation/Agentic%20Team%20Folder/RiskScoring</InArgument>
+                      </scg:List>
+                      <scg:List x:TypeArguments="x:Object" x:Key="RelativePath" Capacity="6">
+                        <InArgument x:TypeArguments="x:String">013CB3LHE2PQCMNVTNSVCKH3RHZT7Z4WTK</InArgument>
+                        <InArgument x:TypeArguments="x:String">RiskScoring</InArgument>
+                        <InArgument x:TypeArguments="x:String">https://uipath.sharepoint.com/sites/EnterpriseRiskManagement/Shared%20Documents/Accelirate%20ERM%20Automation/Agentic%20Team%20Folder/RiskScoring</InArgument>
+                        <InArgument x:TypeArguments="x:String">[in_Config("OneDriveFolderName").Replace("{CurrentYear}",Now.Year.ToString)]</InArgument>
+                        <InArgument x:TypeArguments="x:String">b!U1NykG_UHkKELp1ASq_MawilVdwR1btJqM2JxcoD2INw149iQyFnSJLv4VEuNcHP</InArgument>
+                        <InArgument x:TypeArguments="x:String">Documents</InArgument>
+                      </scg:List>
+                    </usau:BackupSlot.BackupValues>
+                  </usau:BackupSlot>
+                </umafm:DriveItemArgument.ItemIdBackup>
+              </umafm:DriveItemArgument>
+            </umaf:ForEachFileFolderConnections.DriveItemArgument>
+            <umaf:ForEachFileFolderConnections.FilterSelectionBackup>
+              <usau:BackupSlot x:TypeArguments="umafe:SearchSelectionMode" StoredValue="UseSimple">
+                <usau:BackupSlot.BackupValues>
+                  <scg:Dictionary x:TypeArguments="umafe:SearchSelectionMode, scg:List(x:Object)" />
+                </usau:BackupSlot.BackupValues>
+              </usau:BackupSlot>
+            </umaf:ForEachFileFolderConnections.FilterSelectionBackup>
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                <x:Boolean x:Key="IsPinned">False</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+          </umaf:ForEachFileFolderConnections>
+          <ui:LogMessage DisplayName="Log a message about getting folder location" sap:VirtualizedContainerService.HintSize="518,164" sap2010:WorkflowViewState.IdRef="LogMessage_1" Level="Info" Message="[&quot;Processed All the files from One drive&quot;]">
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                <x:Boolean x:Key="IsPinned">False</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+          </ui:LogMessage>
+        </Sequence>
+      </TryCatch.Try>
+      <TryCatch.Catches>
+        <Catch x:TypeArguments="s:Exception" sap:VirtualizedContainerService.HintSize="556,22" sap2010:WorkflowViewState.IdRef="Catch`1_2">
+          <sap:WorkflowViewStateService.ViewState>
+            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+              <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+              <x:Boolean x:Key="IsPinned">False</x:Boolean>
+            </scg:Dictionary>
+          </sap:WorkflowViewStateService.ViewState>
+          <ActivityAction x:TypeArguments="s:Exception">
+            <ActivityAction.Argument>
+              <DelegateInArgument x:TypeArguments="s:Exception" Name="exception" />
+            </ActivityAction.Argument>
+            <Sequence sap:VirtualizedContainerService.HintSize="606,281" sap2010:WorkflowViewState.IdRef="Sequence_3">
+              <sap:WorkflowViewStateService.ViewState>
+                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                </scg:Dictionary>
+              </sap:WorkflowViewStateService.ViewState>
+              <ui:LogMessage DisplayName="Log exception message" sap:VirtualizedContainerService.HintSize="382,173" sap2010:WorkflowViewState.IdRef="LogMessage_4" Level="Info" Message="[&quot;Exception Occurred is &quot;+exception.Message+&quot; and its type is &quot;+exception.Source]" />
+              <Rethrow DisplayName="Rethrow the current exception." sap:VirtualizedContainerService.HintSize="382,48" sap2010:WorkflowViewState.IdRef="Rethrow_1" />
+            </Sequence>
+          </ActivityAction>
+        </Catch>
+        <Catch x:TypeArguments="ui:BusinessRuleException" sap:VirtualizedContainerService.HintSize="556,22" sap2010:WorkflowViewState.IdRef="Catch`1_4">
+          <sap:WorkflowViewStateService.ViewState>
+            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+              <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+              <x:Boolean x:Key="IsPinned">False</x:Boolean>
+            </scg:Dictionary>
+          </sap:WorkflowViewStateService.ViewState>
+          <ActivityAction x:TypeArguments="ui:BusinessRuleException">
+            <ActivityAction.Argument>
+              <DelegateInArgument x:TypeArguments="ui:BusinessRuleException" Name="exception" />
+            </ActivityAction.Argument>
+            <Sequence sap:VirtualizedContainerService.HintSize="550,281" sap2010:WorkflowViewState.IdRef="Sequence_12">
+              <sap:WorkflowViewStateService.ViewState>
+                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                </scg:Dictionary>
+              </sap:WorkflowViewStateService.ViewState>
+              <ui:LogMessage DisplayName="Log the message of the occurred BRE exception" sap:VirtualizedContainerService.HintSize="382,173" sap2010:WorkflowViewState.IdRef="LogMessage_10" Level="Info" Message="[&quot;Exception Occurred is &quot;+exception.Message+&quot; and its type is &quot;+exception.Source]" />
+              <Rethrow DisplayName="Rethrow the current BRE exception." sap:VirtualizedContainerService.HintSize="382,48" sap2010:WorkflowViewState.IdRef="Rethrow_2" />
+            </Sequence>
+          </ActivityAction>
+        </Catch>
+      </TryCatch.Catches>
+    </TryCatch>
+  </Sequence>
+</Activity>

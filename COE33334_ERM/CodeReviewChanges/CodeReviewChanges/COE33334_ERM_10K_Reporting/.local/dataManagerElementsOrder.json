@@ -1,0 +1,38 @@
+{
+  "Workflows": [
+    {
+      "Path": null,
+      "SortBy": 0,
+      "VariablesSectionElementsOrder": [],
+      "ArgumentsSectionElementsOrder": null,
+      "ConstantsSectionElementsOrder": [],
+      "AddedNamespaces": null
+    },
+    {
+      "Path": "Main.xaml",
+      "SortBy": 0,
+      "VariablesSectionElementsOrder": [
+        "strSEMailtoList&Sequence_26",
+        "intRetryCount&Sequence_26",
+        "CreationEntityRecords&Sequence_26",
+        "Config&Sequence_26",
+        "EmailList&Sequence_26",
+        "Escalation_Date&Sequence_26",
+        "Survey_Sent_Date&Sequence_26",
+        "First_Follow_Up&Sequence_26",
+        "Second_Follow_Up&Sequence_26",
+        "ResponseEntityRecords&Sequence_26",
+        "FollowUpEntityRecords&Sequence_26",
+        "CheckResponseEntityRecords&Sequence_26",
+        "EntityRecords&Sequence_26"
+      ],
+      "ArgumentsSectionElementsOrder": [
+        "in_TaskName",
+        "out_TaskOutcome",
+        "out_ResponseCapturedState"
+      ],
+      "ConstantsSectionElementsOrder": [],
+      "AddedNamespaces": null
+    }
+  ]
+}

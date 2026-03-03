@@ -1,0 +1,123 @@
+{
+  "Workflows": [
+    {
+      "Path": "Main.xaml",
+      "SortBy": 0,
+      "VariablesSectionElementsOrder": [
+        "dt_RiskTitles&Sequence_1",
+        "RiskCount&Sequence_1",
+        "FilePath&Sequence_1",
+        "strUsername&Sequence_1",
+        "Config&Sequence_1",
+        "intRetryCount&Sequence_1",
+        "isSuccess&Sequence_1"
+      ],
+      "ArgumentsSectionElementsOrder": [],
+      "ConstantsSectionElementsOrder": [],
+      "AddedNamespaces": null
+    },
+    {
+      "Path": null,
+      "SortBy": 0,
+      "VariablesSectionElementsOrder": [],
+      "ArgumentsSectionElementsOrder": null,
+      "ConstantsSectionElementsOrder": [],
+      "AddedNamespaces": null
+    },
+    {
+      "Path": "Workflows/CreationMainRiskRegisterFile.xaml",
+      "SortBy": 0,
+      "VariablesSectionElementsOrder": [
+        "index&Sequence_1",
+        "RecordsIds&Sequence_2",
+        "dt_NewRiskTitles&Sequence_2",
+        "dt_MatrixData&Sequence_2",
+        "dt_RiskFinalData&Sequence_2",
+        "dt_FilteredRiskFinalData&Sequence_2",
+        "rowAIndex&Sequence_2",
+        "RowIndex&Sequence_2"
+      ],
+      "ArgumentsSectionElementsOrder": [
+        "in_Config",
+        "in_FilePath",
+        "in_dt_RiskTitles"
+      ],
+      "ConstantsSectionElementsOrder": [],
+      "AddedNamespaces": null
+    },
+    {
+      "Path": "Workflows/ReadingExcelData_FromOneDrive.xaml",
+      "SortBy": 0,
+      "VariablesSectionElementsOrder": [
+        "ResponseFolder&Sequence_1",
+        "dt_RiskTitleFilter&Sequence_2"
+      ],
+      "ArgumentsSectionElementsOrder": [
+        "in_Config",
+        "in_FilePath",
+        "out_RiskCount",
+        "out_dt_RiskTitles"
+      ],
+      "ConstantsSectionElementsOrder": [],
+      "AddedNamespaces": null
+    },
+    {
+      "Path": "Workflows/ConsolidatingAllUsersData.xaml",
+      "SortBy": 0,
+      "VariablesSectionElementsOrder": [
+        "dt_dtOutput&Sequence_1",
+        "dt_FtDtoutput&Sequence_1",
+        "dt_finalDT&Sequence_1",
+        "jsonDT&Sequence_1",
+        "colLetter&Sequence_1",
+        "firstEmptyColumnIndex&Sequence_1",
+        "firstEmptyColumnName&Sequence_1",
+        "firstEmptyColumn&Sequence_1",
+        "dt_tempDtoutput&Sequence_1",
+        "finaljsonDT&Sequence_1",
+        "userName&Sequence_1",
+        "cleanjson&Sequence_1",
+        "NamecolIndex&Sequence_1"
+      ],
+      "ArgumentsSectionElementsOrder": [
+        "in_Config",
+        "in_FilePath"
+      ],
+      "ConstantsSectionElementsOrder": [],
+      "AddedNamespaces": null
+    },
+    {
+      "Path": "Workflows/CalculatingAverageofAllRecords.xaml",
+      "SortBy": 0,
+      "VariablesSectionElementsOrder": [
+        "i&Sequence_2"
+      ],
+      "ArgumentsSectionElementsOrder": [
+        "in_Config",
+        "in_FilePath",
+        "in_RiskCount"
+      ],
+      "ConstantsSectionElementsOrder": [],
+      "AddedNamespaces": null
+    },
+    {
+      "Path": "ProcessrisksurveydataandwritetoExcelForSMEReview.xaml",
+      "SortBy": 0,
+      "VariablesSectionElementsOrder": [
+        "RecordsIds&Sequence_2",
+        "dt_NewRiskTitles&Sequence_2",
+        "dt_MatrixData&Sequence_2",
+        "dt_RiskFinalData&Sequence_2",
+        "dt_FilteredRiskFinalData&Sequence_2",
+        "rowAIndex&Sequence_2",
+        "RowIndex&Sequence_2"
+      ],
+      "ArgumentsSectionElementsOrder": [
+        "in_FilePath",
+        "in_dt_RiskTitles"
+      ],
+      "ConstantsSectionElementsOrder": [],
+      "AddedNamespaces": null
+    }
+  ]
+}

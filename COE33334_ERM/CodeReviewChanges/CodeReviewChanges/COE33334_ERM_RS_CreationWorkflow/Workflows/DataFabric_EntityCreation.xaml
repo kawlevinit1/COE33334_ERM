@@ -1,0 +1,278 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="DataFabric_EntityCreation" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:r="clr-namespace:RiskScoringCreation;assembly=DataService.RiskScoringCreation" xmlns:s="clr-namespace:System;assembly=System.Private.CoreLib" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:sd="clr-namespace:System.Data;assembly=System.Data.Common" xmlns:this="clr-namespace:" xmlns:uda="clr-namespace:UiPath.DataService.Activities;assembly=UiPath.DataService.Activities.Core" xmlns:udam="clr-namespace:UiPath.DataService.Activities.Models;assembly=UiPath.DataService.Activities.Core" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <x:Members>
+    <x:Property Name="in_dt_RiskScoringData" Type="InArgument(sd:DataTable)" />
+    <x:Property Name="in_dt_UserData" Type="InArgument(sd:DataTable)" />
+    <x:Property Name="in_Config" Type="InArgument(scg:Dictionary(x:String, x:String))" />
+    <x:Property Name="in_Folderpath" Type="InArgument(x:String)" />
+  </x:Members>
+  <this:DataFabric_EntityCreation.in_dt_RiskScoringData>
+    <InArgument x:TypeArguments="sd:DataTable" />
+  </this:DataFabric_EntityCreation.in_dt_RiskScoringData>
+  <this:DataFabric_EntityCreation.in_dt_UserData>
+    <InArgument x:TypeArguments="sd:DataTable" />
+  </this:DataFabric_EntityCreation.in_dt_UserData>
+  <this:DataFabric_EntityCreation.in_Folderpath>
+    <InArgument x:TypeArguments="x:String" />
+  </this:DataFabric_EntityCreation.in_Folderpath>
+  <VisualBasic.Settings>
+    <x:Null />
+  </VisualBasic.Settings>
+  <sap2010:WorkflowViewState.IdRef>DataFabric_EntityCreation_1</sap2010:WorkflowViewState.IdRef>
+  <TextExpression.NamespacesForImplementation>
+    <sco:Collection x:TypeArguments="x:String">
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>Microsoft.VisualBasic.Activities</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Net.Mail</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>System.Windows.Markup</x:String>
+      <x:String>GlobalVariablesNamespace</x:String>
+      <x:String>GlobalConstantsNamespace</x:String>
+      <x:String>RiskScoringCreation</x:String>
+      <x:String>UiPath.DataService.Definition</x:String>
+      <x:String>UiPath.DataService.Activities</x:String>
+      <x:String>System.Reflection</x:String>
+      <x:String>UiPath.Shared.Activities</x:String>
+      <x:String>System.ComponentModel</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+      <x:String>System.Xml.Serialization</x:String>
+      <x:String>UiPath.DataTableUtilities</x:String>
+      <x:String>UiPath.DataService.Activities.Models</x:String>
+      <x:String>System.Linq.Expressions</x:String>
+      <x:String>System.Activities.Runtime.Collections</x:String>
+    </sco:Collection>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <sco:Collection x:TypeArguments="AssemblyReference">
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>mscorlib</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System.Data.Common</AssemblyReference>
+      <AssemblyReference>System.Data.DataSetExtensions</AssemblyReference>
+      <AssemblyReference>System.Drawing</AssemblyReference>
+      <AssemblyReference>System.Drawing.Common</AssemblyReference>
+      <AssemblyReference>System.Drawing.Primitives</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.Net.Mail</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>netstandard</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>DataService.RiskScoringCreation</AssemblyReference>
+      <AssemblyReference>UiPath.DataService.Definition</AssemblyReference>
+      <AssemblyReference>UiPath.DataService.Activities.Core</AssemblyReference>
+      <AssemblyReference>System.Reflection.DispatchProxy</AssemblyReference>
+      <AssemblyReference>System.Reflection.TypeExtensions</AssemblyReference>
+      <AssemblyReference>System.Reflection.Metadata</AssemblyReference>
+      <AssemblyReference>UiPath.MicrosoftOffice365.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Mail.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Persistence.Activities</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.EventBasedAsync</AssemblyReference>
+      <AssemblyReference>PresentationFramework</AssemblyReference>
+      <AssemblyReference>WindowsBase</AssemblyReference>
+      <AssemblyReference>System.ComponentModel</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.Primitives</AssemblyReference>
+      <AssemblyReference>System.Private.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
+      <AssemblyReference>System.Private.Xml</AssemblyReference>
+      <AssemblyReference>System.Memory.Data</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities.Design</AssemblyReference>
+      <AssemblyReference>System.Console</AssemblyReference>
+      <AssemblyReference>System.Security.Permissions</AssemblyReference>
+      <AssemblyReference>System.Configuration.ConfigurationManager</AssemblyReference>
+      <AssemblyReference>System.Memory</AssemblyReference>
+      <AssemblyReference>System.Private.Uri</AssemblyReference>
+      <AssemblyReference>NPOI.Core</AssemblyReference>
+      <AssemblyReference>System.Linq.Async</AssemblyReference>
+      <AssemblyReference>System.Collections</AssemblyReference>
+      <AssemblyReference>System.Collections.NonGeneric</AssemblyReference>
+      <AssemblyReference>System.Linq.Async.Queryable</AssemblyReference>
+      <AssemblyReference>System.Linq.Expressions</AssemblyReference>
+      <AssemblyReference>System.Linq.Parallel</AssemblyReference>
+      <AssemblyReference>System.Collections.Immutable</AssemblyReference>
+      <AssemblyReference>System.Linq.Queryable</AssemblyReference>
+      <AssemblyReference>System.Data.SqlClient</AssemblyReference>
+      <AssemblyReference>Studio.Generated.TypedDataTable2</AssemblyReference>
+      <AssemblyReference>Studio.Generated.TypedDataTable1</AssemblyReference>
+    </sco:Collection>
+  </TextExpression.ReferencesForImplementation>
+  <Sequence DisplayName="DataFabric_EntityCreation" sap:VirtualizedContainerService.HintSize="1836,1812" sap2010:WorkflowViewState.IdRef="Sequence_1">
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <TryCatch DisplayName="Try Catch- Create Risk Scoring entities in Data Service" sap:VirtualizedContainerService.HintSize="591,1789" sap2010:WorkflowViewState.IdRef="TryCatch_1">
+      <TryCatch.Try>
+        <Sequence DisplayName="Create Risk Scoring entities in Data Service" sap:VirtualizedContainerService.HintSize="553,1538" sap2010:WorkflowViewState.IdRef="Sequence_6">
+          <sap:WorkflowViewStateService.ViewState>
+            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+            </scg:Dictionary>
+          </sap:WorkflowViewStateService.ViewState>
+          <ui:LogMessage DisplayName="Log the start of data fabric entity initiation." sap:VirtualizedContainerService.HintSize="519,173" sap2010:WorkflowViewState.IdRef="LogMessage_4" Level="Info" Message="[&quot;Started Initiating Data Fabric Entity&quot;]" />
+          <ui:ForEach x:TypeArguments="sd:DataRow" CurrentIndex="{x:Null}" sap2010:Annotation.AnnotationText="Itherating over each C-suite Member for storing the Risk Scoring data with each C-suite Member email Id so that further to get the user specific records for analysis." DisplayName="For Each- Create ERM Risk Scoring records in Data Service" sap:VirtualizedContainerService.HintSize="519,1305" sap2010:WorkflowViewState.IdRef="ForEach`1_1" Values="[in_dt_UserData.Rows]">
+            <ui:ForEach.Body>
+              <ActivityAction x:TypeArguments="sd:DataRow">
+                <ActivityAction.Argument>
+                  <DelegateInArgument x:TypeArguments="sd:DataRow" Name="currentDataRow" />
+                </ActivityAction.Argument>
+                <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="485,1126" sap2010:WorkflowViewState.IdRef="Sequence_5">
+                  <sap:WorkflowViewStateService.ViewState>
+                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                    </scg:Dictionary>
+                  </sap:WorkflowViewStateService.ViewState>
+                  <ui:ForEachRow ColumnNames="{x:Null}" CurrentIndex="{x:Null}" sap2010:Annotation.AnnotationText="Iterating over the RiskScoring Data to create an ERMRiskScoring entity for each datarow " DataTable="[in_dt_RiskScoringData]" DisplayName="For Each Row in Datatable- Create ERM Risk Scoring records in Data Service" sap:VirtualizedContainerService.HintSize="451,902" sap2010:WorkflowViewState.IdRef="ForEachRow_1">
+                    <ui:ForEachRow.Body>
+                      <ActivityAction x:TypeArguments="sd:DataRow">
+                        <ActivityAction.Argument>
+                          <DelegateInArgument x:TypeArguments="sd:DataRow" Name="CurrentRow" />
+                        </ActivityAction.Argument>
+                        <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="417,664" sap2010:WorkflowViewState.IdRef="Sequence_4">
+                          <sap:WorkflowViewStateService.ViewState>
+                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                            </scg:Dictionary>
+                          </sap:WorkflowViewStateService.ViewState>
+                          <uda:CreateEntityRecord x:TypeArguments="r:ERMRiskScoring" InputEntity="{x:Null}" IsInRecordView="{x:Null}" OutputEntity="{x:Null}" VisibleDynamicPropertiesInfo="{x:Null}" ContinueOnError="False" DisplayName="Create Entity Record- Create a new risk scoring record." EntityId="e49237ee-b8bf-f011-8196-00224882fdd3" ExpansionDepth="2" sap:VirtualizedContainerService.HintSize="382,604" sap2010:WorkflowViewState.IdRef="CreateEntityRecord`1_1" InputEntityInFieldView="[new RiskScoringCreation.ERMRiskScoring() With {  .RiskDescription = CurrentRow(&quot;Risk Description&quot;).ToString,  .RiskImpact = CurrentRow(&quot;Risk Impact&quot;).ToString,  .RiskLikelihood = CurrentRow(&quot;Risk Likelihood&quot;).ToString,  .RiskOwner = CurrentRow(&quot;Risk Owners&quot;).ToString,  .RiskPlan = CurrentRow(&quot;Risk Pillar&quot;).ToString,  .RiskTitle = CurrentRow(&quot;Risk Title&quot;).ToString,  .srno = CurrentRow(&quot;#&quot;).ToString,  .UserEmail = currentDataRow(in_Config(&quot;C-SuiteNamesColName&quot;)).ToString,  .VelocityofRisk = CurrentRow(&quot;Velocity of Risk&quot;).ToString }]" TimeoutInMs="30000">
+                            <uda:CreateEntityRecord.State>
+                              <udam:RecordState>
+                                <udam:RecordState.SelectedFields>
+                                  <scg:List x:TypeArguments="udam:DynamicEntityField" Capacity="9">
+                                    <udam:DynamicEntityField Id="f19237ee-b8bf-f011-8196-00224882fdd3" Name="RiskDescription">
+                                      <udam:DynamicEntityField.ArgumentValue>
+                                        <InArgument x:TypeArguments="x:String">[CurrentRow("Risk Description").ToString]</InArgument>
+                                      </udam:DynamicEntityField.ArgumentValue>
+                                    </udam:DynamicEntityField>
+                                    <udam:DynamicEntityField Id="f39237ee-b8bf-f011-8196-00224882fdd3" Name="RiskImpact">
+                                      <udam:DynamicEntityField.ArgumentValue>
+                                        <InArgument x:TypeArguments="x:String">[CurrentRow("Risk Impact").ToString]</InArgument>
+                                      </udam:DynamicEntityField.ArgumentValue>
+                                    </udam:DynamicEntityField>
+                                    <udam:DynamicEntityField Id="f49237ee-b8bf-f011-8196-00224882fdd3" Name="RiskLikelihood">
+                                      <udam:DynamicEntityField.ArgumentValue>
+                                        <InArgument x:TypeArguments="x:String">[CurrentRow("Risk Likelihood").ToString]</InArgument>
+                                      </udam:DynamicEntityField.ArgumentValue>
+                                    </udam:DynamicEntityField>
+                                    <udam:DynamicEntityField Id="f29237ee-b8bf-f011-8196-00224882fdd3" Name="RiskOwner">
+                                      <udam:DynamicEntityField.ArgumentValue>
+                                        <InArgument x:TypeArguments="x:String">[CurrentRow("Risk Owners").ToString]</InArgument>
+                                      </udam:DynamicEntityField.ArgumentValue>
+                                    </udam:DynamicEntityField>
+                                    <udam:DynamicEntityField Id="ef9237ee-b8bf-f011-8196-00224882fdd3" Name="RiskPlan">
+                                      <udam:DynamicEntityField.ArgumentValue>
+                                        <InArgument x:TypeArguments="x:String">[CurrentRow("Risk Pillar").ToString]</InArgument>
+                                      </udam:DynamicEntityField.ArgumentValue>
+                                    </udam:DynamicEntityField>
+                                    <udam:DynamicEntityField Id="f09237ee-b8bf-f011-8196-00224882fdd3" Name="RiskTitle">
+                                      <udam:DynamicEntityField.ArgumentValue>
+                                        <InArgument x:TypeArguments="x:String">[CurrentRow("Risk Title").ToString]</InArgument>
+                                      </udam:DynamicEntityField.ArgumentValue>
+                                    </udam:DynamicEntityField>
+                                    <udam:DynamicEntityField Id="ee9237ee-b8bf-f011-8196-00224882fdd3" Name="srno">
+                                      <udam:DynamicEntityField.ArgumentValue>
+                                        <InArgument x:TypeArguments="x:String">[CurrentRow("#").ToString]</InArgument>
+                                      </udam:DynamicEntityField.ArgumentValue>
+                                    </udam:DynamicEntityField>
+                                    <udam:DynamicEntityField Id="5a5e9138-74c4-f011-8196-00224882fdd3" Name="UserEmail">
+                                      <udam:DynamicEntityField.ArgumentValue>
+                                        <InArgument x:TypeArguments="x:String">[currentDataRow(in_Config("C-SuiteNamesColName")).ToString]</InArgument>
+                                      </udam:DynamicEntityField.ArgumentValue>
+                                    </udam:DynamicEntityField>
+                                    <udam:DynamicEntityField Id="f59237ee-b8bf-f011-8196-00224882fdd3" Name="VelocityofRisk">
+                                      <udam:DynamicEntityField.ArgumentValue>
+                                        <InArgument x:TypeArguments="x:String">[CurrentRow("Velocity of Risk").ToString]</InArgument>
+                                      </udam:DynamicEntityField.ArgumentValue>
+                                    </udam:DynamicEntityField>
+                                  </scg:List>
+                                </udam:RecordState.SelectedFields>
+                              </udam:RecordState>
+                            </uda:CreateEntityRecord.State>
+                            <sap:WorkflowViewStateService.ViewState>
+                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                              </scg:Dictionary>
+                            </sap:WorkflowViewStateService.ViewState>
+                          </uda:CreateEntityRecord>
+                        </Sequence>
+                      </ActivityAction>
+                    </ui:ForEachRow.Body>
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                        <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                        <x:Boolean x:Key="IsAnnotationDocked">True</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                  </ui:ForEachRow>
+                  <ui:LogMessage DisplayName="Logs the successful creation of a risk scoring entity" sap:VirtualizedContainerService.HintSize="451,164" sap2010:WorkflowViewState.IdRef="LogMessage_3" Level="Info" Message="[&quot;Risk Scoring Entity for &quot;+currentDataRow(in_Config(&quot;C-SuiteNamesColName&quot;)).ToString+&quot; is Created Successfully&quot;]" />
+                </Sequence>
+              </ActivityAction>
+            </ui:ForEach.Body>
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsAnnotationDocked">True</x:Boolean>
+                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                <x:Boolean x:Key="IsPinned">False</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+          </ui:ForEach>
+        </Sequence>
+      </TryCatch.Try>
+      <TryCatch.Catches>
+        <Catch x:TypeArguments="s:Exception" sap:VirtualizedContainerService.HintSize="557,22" sap2010:WorkflowViewState.IdRef="Catch`1_1">
+          <sap:WorkflowViewStateService.ViewState>
+            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+              <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+              <x:Boolean x:Key="IsPinned">False</x:Boolean>
+            </scg:Dictionary>
+          </sap:WorkflowViewStateService.ViewState>
+          <ActivityAction x:TypeArguments="s:Exception">
+            <ActivityAction.Argument>
+              <DelegateInArgument x:TypeArguments="s:Exception" Name="exception" />
+            </ActivityAction.Argument>
+            <Sequence sap:VirtualizedContainerService.HintSize="551,281" sap2010:WorkflowViewState.IdRef="Sequence_7">
+              <sap:WorkflowViewStateService.ViewState>
+                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                </scg:Dictionary>
+              </sap:WorkflowViewStateService.ViewState>
+              <ui:LogMessage DisplayName="Log the message of the occurred exception" sap:VirtualizedContainerService.HintSize="382,173" sap2010:WorkflowViewState.IdRef="LogMessage_5" Level="Info" Message="[&quot;Exception Occurred is &quot;+exception.Message+&quot; and its type is &quot;+exception.Source]" />
+              <Rethrow DisplayName="Rethrow the current exception." sap:VirtualizedContainerService.HintSize="382,48" sap2010:WorkflowViewState.IdRef="Rethrow_1" />
+            </Sequence>
+          </ActivityAction>
+        </Catch>
+      </TryCatch.Catches>
+    </TryCatch>
+  </Sequence>
+</Activity>

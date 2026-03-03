@@ -1,0 +1,993 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="Main" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:isactr="http://schemas.uipath.com/workflow/integration-service-activities/isactr" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:s="clr-namespace:System;assembly=System.Private.CoreLib" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:sd="clr-namespace:System.Data;assembly=Studio.Generated.TypedDataTable1" xmlns:sd1="clr-namespace:System.Data;assembly=System.Data.Common" xmlns:this="clr-namespace:" xmlns:uasj="clr-namespace:UiPath.Activities.System.Jobs;assembly=UiPath.System.Activities" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:uiascb="clr-namespace:UiPath.IntegrationService.Activities.SWEntities.C9CAE7FC38F_v1_sub_webSummary_Create.Bundle;assembly=C9CAE7FC38F_v1_sub_w.3jC274lwd3Q17RCZs3UptlV3" xmlns:umae="clr-namespace:UiPath.MicrosoftOffice365.Activities.Excel;assembly=UiPath.MicrosoftOffice365.Activities" xmlns:umaf="clr-namespace:UiPath.MicrosoftOffice365.Activities.Files;assembly=UiPath.MicrosoftOffice365.Activities" xmlns:umafe="clr-namespace:UiPath.MicrosoftOffice365.Activities.Files.Enums;assembly=UiPath.MicrosoftOffice365.Activities" xmlns:umafm="clr-namespace:UiPath.MicrosoftOffice365.Activities.Files.Models;assembly=UiPath.MicrosoftOffice365.Activities" xmlns:umam="clr-namespace:UiPath.MicrosoftOffice365.Activities.Mail;assembly=UiPath.MicrosoftOffice365.Activities" xmlns:umame="clr-namespace:UiPath.MicrosoftOffice365.Activities.Mail.Enums;assembly=UiPath.MicrosoftOffice365.Activities" xmlns:umamm="clr-namespace:UiPath.MicrosoftOffice365.Activities.Mail.Models;assembly=UiPath.MicrosoftOffice365.Activities" xmlns:umem="clr-namespace:UiPath.MicrosoftOffice365.Excel.Models;assembly=UiPath.MicrosoftOffice365" xmlns:umfm="clr-namespace:UiPath.MicrosoftOffice365.Files.Models;assembly=UiPath.MicrosoftOffice365" xmlns:umsm="clr-namespace:UiPath.MicrosoftOffice365.Sharepoint.Models;assembly=UiPath.MicrosoftOffice365" xmlns:umsmc="clr-namespace:UiPath.MicrosoftOffice365.Sharepoint.Models.Columns;assembly=UiPath.MicrosoftOffice365" xmlns:usau="clr-namespace:UiPath.Shared.Activities.Utils;assembly=UiPath.MicrosoftOffice365.Activities" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <x:Members>
+    <x:Property Name="in_ExcelData" Type="InArgument(x:String)" />
+  </x:Members>
+  <this:Main.in_ExcelData>
+    <InArgument x:TypeArguments="x:String" />
+  </this:Main.in_ExcelData>
+  <VisualBasic.Settings>
+    <x:Null />
+  </VisualBasic.Settings>
+  <sap2010:WorkflowViewState.IdRef>ActivityBuilder_1</sap2010:WorkflowViewState.IdRef>
+  <TextExpression.NamespacesForImplementation>
+    <sco:Collection x:TypeArguments="x:String">
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>Microsoft.VisualBasic.Activities</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Net.Mail</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>System.Windows.Markup</x:String>
+      <x:String>GlobalVariablesNamespace</x:String>
+      <x:String>GlobalConstantsNamespace</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+      <x:String>System.Linq.Expressions</x:String>
+      <x:String>System.Reflection</x:String>
+      <x:String>System.Activities.Runtime.Collections</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Files.Models</x:String>
+      <x:String>UiPath.Platform.ResourceHandling</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Activities.Files.Models</x:String>
+      <x:String>UiPath.Shared.Activities.Utils</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Activities.Files.Enums</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Activities.Files</x:String>
+      <x:String>UiPath.Shared.Activities</x:String>
+      <x:String>UiPath.Shared.Activities.ConnectionService.Contracts</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Activities.Contracts</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Activities.Files.Contracts</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Activities</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Enums</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Activities.Files.Filters</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Activities.Sharepoint.Filters</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Activities.Sharepoint.Contracts</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Sharepoint.Models</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Sharepoint.Models.Filters</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Sharepoint.Contracts.Enums</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Activities.Filters</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Files.Enums</x:String>
+      <x:String>UiPath.MicrosoftOffice365</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Activities.Excel</x:String>
+      <x:String>System.Numerics</x:String>
+      <x:String>UiPath.Excel</x:String>
+      <x:String>System.ComponentModel</x:String>
+      <x:String>System.Xml.Serialization</x:String>
+      <x:String>UiPath.Excel.Activities.Business</x:String>
+      <x:String>Microsoft.Graph</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Activities.Excel.Enums</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Excel.Models</x:String>
+      <x:String>UiPath.IntegrationService.Activities.Runtime.Models.FilterBuilder</x:String>
+      <x:String>UiPath.IntegrationService.Activities.Runtime.Models</x:String>
+      <x:String>UiPath.IntegrationService.Activities.Runtime.Helpers.TypeDetailsCustomization</x:String>
+      <x:String>UiPath.IntegrationService.Activities.Runtime.Activities</x:String>
+      <x:String>UiPath.Platform.Activities</x:String>
+      <x:String>System.Text.RegularExpressions</x:String>
+      <x:String>UiPath.Activities.System.Jobs</x:String>
+      <x:String>UiPath.Shared.Activities.Business</x:String>
+      <x:String>UiPath.Core.Activities.Orchestrator</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Activities.Mail.Models</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Activities.Mail.Enums</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Activities.Mail</x:String>
+    </sco:Collection>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <sco:Collection x:TypeArguments="AssemblyReference">
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>mscorlib</AssemblyReference>
+      <AssemblyReference>PresentationCore</AssemblyReference>
+      <AssemblyReference>PresentationFramework</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System.Data.Common</AssemblyReference>
+      <AssemblyReference>System.Data.DataSetExtensions</AssemblyReference>
+      <AssemblyReference>System.Drawing</AssemblyReference>
+      <AssemblyReference>System.Drawing.Common</AssemblyReference>
+      <AssemblyReference>System.Drawing.Primitives</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.Net.Mail</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>WindowsBase</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>System.Private.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
+      <AssemblyReference>System.Memory.Data</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities.Design</AssemblyReference>
+      <AssemblyReference>System.Console</AssemblyReference>
+      <AssemblyReference>System.Security.Permissions</AssemblyReference>
+      <AssemblyReference>System.Configuration.ConfigurationManager</AssemblyReference>
+      <AssemblyReference>System.ComponentModel</AssemblyReference>
+      <AssemblyReference>System.Memory</AssemblyReference>
+      <AssemblyReference>System.Private.Uri</AssemblyReference>
+      <AssemblyReference>System.Linq.Async</AssemblyReference>
+      <AssemblyReference>System.Collections</AssemblyReference>
+      <AssemblyReference>System.Collections.NonGeneric</AssemblyReference>
+      <AssemblyReference>System.Linq.Expressions</AssemblyReference>
+      <AssemblyReference>System.Reflection.DispatchProxy</AssemblyReference>
+      <AssemblyReference>System.Reflection.TypeExtensions</AssemblyReference>
+      <AssemblyReference>System.Reflection.Metadata</AssemblyReference>
+      <AssemblyReference>UiPath.MicrosoftOffice365</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+      <AssemblyReference>UiPath.MicrosoftOffice365.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Mail.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationCore</AssemblyReference>
+      <AssemblyReference>UiPath.Testing.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities</AssemblyReference>
+      <AssemblyReference>System.Linq.Async.Queryable</AssemblyReference>
+      <AssemblyReference>System.Linq.Parallel</AssemblyReference>
+      <AssemblyReference>System.Collections.Immutable</AssemblyReference>
+      <AssemblyReference>System.Linq.Queryable</AssemblyReference>
+      <AssemblyReference>System.Runtime.Numerics</AssemblyReference>
+      <AssemblyReference>UiPath.Excel</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.EventBasedAsync</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.Primitives</AssemblyReference>
+      <AssemblyReference>System.Private.Xml</AssemblyReference>
+      <AssemblyReference>netstandard</AssemblyReference>
+      <AssemblyReference>Microsoft.Graph.Core</AssemblyReference>
+      <AssemblyReference>Microsoft.Graph</AssemblyReference>
+      <AssemblyReference>Studio.Generated.TypedDataTable1</AssemblyReference>
+      <AssemblyReference>System.Data.SqlClient</AssemblyReference>
+      <AssemblyReference>UiPath.IntegrationService.Activities.Runtime</AssemblyReference>
+      <AssemblyReference>C9CAE7FC38F_v1_sub_w.3jC274lwd3Q17RCZs3UptlV3</AssemblyReference>
+      <AssemblyReference>System.Text.RegularExpressions</AssemblyReference>
+      <AssemblyReference>COE33334_ERM_10K_Pee.aF9xe2zvgMC1G6Lqd6ut643</AssemblyReference>
+      <AssemblyReference>COE33334_ERM_10K_Pee.D4hpl2CUjFF1pfznojdvAI1</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext.Activities</AssemblyReference>
+    </sco:Collection>
+  </TextExpression.ReferencesForImplementation>
+  <Sequence DisplayName="Main Sequence" sap:VirtualizedContainerService.HintSize="1170.6666666666667,4506.666666666667" sap2010:WorkflowViewState.IdRef="Sequence_1">
+    <Sequence.Variables>
+      <Variable x:TypeArguments="scg:Dictionary(x:String, x:String)" Name="Config" />
+      <Variable x:TypeArguments="x:Int32" Name="intRetryCount" />
+      <Variable x:TypeArguments="x:String" Name="strSEMailtoList" />
+      <Variable x:TypeArguments="umfm:O365DriveRemoteItem[]" Name="filesorfolder" />
+      <Variable x:TypeArguments="sd1:DataTable" Name="dt_PeerCompaniesdata" />
+      <Variable x:TypeArguments="umfm:O365DriveRemoteItem[]" Name="PeerfilesOrFolders" />
+      <Variable x:TypeArguments="x:String" Name="searchSummary" />
+      <Variable x:TypeArguments="x:String" Name="CleanedUrl" />
+    </Sequence.Variables>
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <ui:InvokeProcess ArgumentsVariable="{x:Null}" OutputArguments="{x:Null}" DisplayName="Invoke process to read configuration file" FolderPath="New_Finance/Finance &amp; Accounting/COE-33334_ERM/COE33334_UNATT/COE33334_ERM_Solution" sap:VirtualizedContainerService.HintSize="744.6666666666666,355.3333333333333" sap2010:WorkflowViewState.IdRef="InvokeProcess_1" ProcessName="COE33334_ERM_ReadConfigFile" UsePackage="False">
+      <ui:InvokeProcess.Arguments>
+        <InArgument x:TypeArguments="s:String[]" x:Key="in_ConfigSheets">[New String(){"10K"}]</InArgument>
+        <OutArgument x:TypeArguments="scg:Dictionary(x:String, x:String)" x:Key="out_Config">[Config]</OutArgument>
+      </ui:InvokeProcess.Arguments>
+    </ui:InvokeProcess>
+    <Assign DisplayName="Assign zero to the intRetryCount variable" sap:VirtualizedContainerService.HintSize="744.6666666666666,117.33333333333333" sap2010:WorkflowViewState.IdRef="Assign_1">
+      <Assign.To>
+        <OutArgument x:TypeArguments="x:Int32">[intRetryCount]</OutArgument>
+      </Assign.To>
+      <Assign.Value>
+        <InArgument x:TypeArguments="x:Int32">0</InArgument>
+      </Assign.Value>
+    </Assign>
+    <ui:GetRobotAsset TimeoutMS="{x:Null}" AssetName="COE-33334_ERM_SEMailToList" CacheStrategy="None" DisplayName="Get robot asset" FolderPath="New_Finance/Finance &amp; Accounting/COE-33334_ERM" sap:VirtualizedContainerService.HintSize="744.6666666666666,176.66666666666666" sap2010:WorkflowViewState.IdRef="GetRobotAsset_1">
+      <ui:GetRobotAsset.Value>
+        <OutArgument x:TypeArguments="x:String">[strSEMailtoList]</OutArgument>
+      </ui:GetRobotAsset.Value>
+    </ui:GetRobotAsset>
+    <ui:RetryScope LogRetriedExceptions="{x:Null}" RetriedExceptionsLogLevel="{x:Null}" DisplayName="Retry Scope - Automates 10K peer company comparison, retrieves reports, and updates assets" sap:VirtualizedContainerService.HintSize="744.6666666666666,3834.6666666666665" sap2010:WorkflowViewState.IdRef="RetryScope_1" NumberOfRetries="3" RetryInterval="00:00:05">
+      <ui:RetryScope.ActivityBody>
+        <ActivityAction>
+          <Sequence DisplayName="Action" sap:VirtualizedContainerService.HintSize="710.6666666666666,3610.6666666666665" sap2010:WorkflowViewState.IdRef="Sequence_2">
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+            <TryCatch DisplayName="Try Catch - Automates 10K peer company comparison, including data retrieval, processing, and error handling." sap:VirtualizedContainerService.HintSize="676.6666666666666,3550.6666666666665" sap2010:WorkflowViewState.IdRef="TryCatch_1">
+              <TryCatch.Try>
+                <Sequence sap:VirtualizedContainerService.HintSize="638,3288.6666666666665" sap2010:WorkflowViewState.IdRef="Sequence_3">
+                  <sap:WorkflowViewStateService.ViewState>
+                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                    </scg:Dictionary>
+                  </sap:WorkflowViewStateService.ViewState>
+                  <umaf:GetFileListConnections BrowserParentItemId="{x:Null}" ConnectionAccountName="{x:Null}" ContinueOnError="{x:Null}" DynamicMetadataFilter="{x:Null}" Filter="{x:Null}" FreeTextFilter="{x:Null}" ItemIdBackup="{x:Reference __ReferenceID0}" ManualEntryDriveName="{x:Null}" ManualEntryItemFullPath="{x:Null}" ManualEntryItemId="{x:Null}" ManualEntryItemRelativePath="{x:Null}" ManualEntryItemUrl="{x:Null}" ManualEntrySiteUrl="{x:Null}" MetadataFilter="{x:Null}" QueryFilter="{x:Null}" SharepointLibraryItemFriendlyName="{x:Null}" SharepointListId="{x:Null}" SharepointSiteUrl="{x:Null}" SimpleSearch="{x:Null}" AuthScopesInvalid="False" BrowserDriveId="b!U1NykG_UHkKELp1ASq_MawilVdwR1btJqM2JxcoD2INw149iQyFnSJLv4VEuNcHP" BrowserDriveName="Documents" BrowserItemFriendlyName="10K-Comparison" BrowserItemId="013CB3LHBYJGLOA5XYYJA2ZGJEXWXWJLSP" BrowserSiteUrl="https://uipath.sharepoint.com/sites/EnterpriseRiskManagement/Shared%20Documents/Accelirate%20ERM%20Automation/Agentic%20Team%20Folder/10K-Comparison" BrowserSpecificUrl="https://uipath.sharepoint.com/sites/EnterpriseRiskManagement/Shared%20Documents/Accelirate%20ERM%20Automation/Agentic%20Team%20Folder/10K-Comparison" ConnectionId="4626c47f-84c8-4993-88aa-9e9da5196bc1" DisplayName="Get files from the specified SharePoint folder" sap:VirtualizedContainerService.HintSize="522,154.66666666666666" sap2010:WorkflowViewState.IdRef="GetFileListConnections_1" IncludeSubfolders="False" ItemSelectionMode="Browse" MaxResults="200" Result="[filesorfolder]" SearchMode="UseSimple" SortOptions="Ascending" TrimDuplicates="False" UseConnectionService="True" WhatToReturn="[UiPath.MicrosoftOffice365.Enums.FindFilesAndFoldersResultType.Folders]" WorkingWithDocumentLibrary="False">
+                    <umaf:GetFileListConnections.AllColumns>
+                      <x:Array Type="umsm:Office365SharepointListColumnSlim">
+                        <umsm:Office365SharepointListColumnSlim Choice="{x:Null}" ColumnGroup="{x:Null}" LookupColumn="{x:Null}" LookupListId="{x:Null}" PersonOrGroup="{x:Null}" DisplayName="Name" Guid="8553196d-ec8d-4564-9861-3dbe931050c8" Hidden="False" IsRequired="True" Name="FileLeafRef" ReadOnly="False" Type="DefaultValue">
+                          <umsm:Office365SharepointListColumnSlim.Sample>
+                            <umsm:ColumnSample Value="{x:Null}" />
+                          </umsm:Office365SharepointListColumnSlim.Sample>
+                        </umsm:Office365SharepointListColumnSlim>
+                        <umsm:Office365SharepointListColumnSlim Choice="{x:Null}" ColumnGroup="{x:Null}" LookupColumn="{x:Null}" LookupListId="{x:Null}" PersonOrGroup="{x:Null}" DisplayName="Compliance Asset Id" Guid="3a6b296c-3f50-445c-a13f-9c679ea9dda3" Hidden="False" IsRequired="False" Name="ComplianceAssetId" ReadOnly="True" Type="Text">
+                          <umsm:Office365SharepointListColumnSlim.Sample>
+                            <umsm:ColumnSample Value="{x:Null}" />
+                          </umsm:Office365SharepointListColumnSlim.Sample>
+                        </umsm:Office365SharepointListColumnSlim>
+                        <umsm:Office365SharepointListColumnSlim Choice="{x:Null}" ColumnGroup="{x:Null}" LookupColumn="{x:Null}" LookupListId="{x:Null}" PersonOrGroup="{x:Null}" DisplayName="Title" Guid="fa564e0f-0c70-4ab9-b863-0177e6ddd247" Hidden="False" IsRequired="False" Name="Title" ReadOnly="False" Type="Text">
+                          <umsm:Office365SharepointListColumnSlim.Sample>
+                            <umsm:ColumnSample Value="{x:Null}" />
+                          </umsm:Office365SharepointListColumnSlim.Sample>
+                        </umsm:Office365SharepointListColumnSlim>
+                        <umsm:Office365SharepointListColumnSlim Choice="{x:Null}" ColumnGroup="{x:Null}" LookupColumn="{x:Null}" DisplayName="Shared With" Guid="ef991a83-108d-4407-8ee5-ccc0c3d836b9" Hidden="False" IsRequired="False" LookupListId="__PERSON_OR_GROUP__" Name="SharedWithUsers" ReadOnly="True" Type="PersonOrGroup">
+                          <umsm:Office365SharepointListColumnSlim.PersonOrGroup>
+                            <umsmc:PersonOrGroupColumnMetadata ChooseFromType="peopleAndGroups" MultiSelect="True" />
+                          </umsm:Office365SharepointListColumnSlim.PersonOrGroup>
+                          <umsm:Office365SharepointListColumnSlim.Sample>
+                            <umsm:ColumnSample Value="{x:Null}" />
+                          </umsm:Office365SharepointListColumnSlim.Sample>
+                        </umsm:Office365SharepointListColumnSlim>
+                        <umsm:Office365SharepointListColumnSlim Choice="{x:Null}" ColumnGroup="{x:Null}" LookupColumn="{x:Null}" LookupListId="{x:Null}" PersonOrGroup="{x:Null}" DisplayName="Shared With Details" Guid="d3c9caf7-044c-4c71-ae64-092981e54b33" Hidden="False" IsRequired="False" Name="SharedWithDetails" ReadOnly="True" Type="Text">
+                          <umsm:Office365SharepointListColumnSlim.Sample>
+                            <umsm:ColumnSample Value="{x:Null}" />
+                          </umsm:Office365SharepointListColumnSlim.Sample>
+                        </umsm:Office365SharepointListColumnSlim>
+                        <umsm:Office365SharepointListColumnSlim Choice="{x:Null}" ColumnGroup="{x:Null}" LookupColumn="{x:Null}" LookupListId="{x:Null}" PersonOrGroup="{x:Null}" DisplayName="Image Tags" Guid="5cf76f15-5ced-4ddc-b409-7134ff3c332f" Hidden="False" IsRequired="False" Name="MediaServiceImageTags" ReadOnly="False" Type="ManagedMetadata">
+                          <umsm:Office365SharepointListColumnSlim.Sample>
+                            <umsm:ColumnSample Value="{x:Null}" />
+                          </umsm:Office365SharepointListColumnSlim.Sample>
+                        </umsm:Office365SharepointListColumnSlim>
+                        <umsm:Office365SharepointListColumnSlim Choice="{x:Null}" ColumnGroup="{x:Null}" LookupColumn="{x:Null}" LookupListId="{x:Null}" PersonOrGroup="{x:Null}" DisplayName="Extracted Text" Guid="67aff0cf-8e19-43f2-9987-be89075e1467" Hidden="False" IsRequired="False" Name="MediaServiceOCR" ReadOnly="True" Type="Text">
+                          <umsm:Office365SharepointListColumnSlim.Sample>
+                            <umsm:ColumnSample Value="{x:Null}" />
+                          </umsm:Office365SharepointListColumnSlim.Sample>
+                        </umsm:Office365SharepointListColumnSlim>
+                        <umsm:Office365SharepointListColumnSlim Choice="{x:Null}" ColumnGroup="{x:Null}" LookupColumn="{x:Null}" LookupListId="{x:Null}" PersonOrGroup="{x:Null}" DisplayName="ID" Guid="1d22ea11-1e32-424e-89ab-9fedbadb6ce1" Hidden="False" IsRequired="False" Name="ID" ReadOnly="True" Type="DefaultValue">
+                          <umsm:Office365SharepointListColumnSlim.Sample>
+                            <umsm:ColumnSample Value="{x:Null}" />
+                          </umsm:Office365SharepointListColumnSlim.Sample>
+                        </umsm:Office365SharepointListColumnSlim>
+                        <umsm:Office365SharepointListColumnSlim Choice="{x:Null}" ColumnGroup="{x:Null}" LookupColumn="{x:Null}" LookupListId="{x:Null}" PersonOrGroup="{x:Null}" DisplayName="Content Type" Guid="c042a256-787d-4a6f-8a8a-cf6ab767f12d" Hidden="False" IsRequired="False" Name="ContentType" ReadOnly="False" Type="DefaultValue">
+                          <umsm:Office365SharepointListColumnSlim.Sample>
+                            <umsm:ColumnSample Value="{x:Null}" />
+                          </umsm:Office365SharepointListColumnSlim.Sample>
+                        </umsm:Office365SharepointListColumnSlim>
+                        <umsm:Office365SharepointListColumnSlim Choice="{x:Null}" ColumnGroup="{x:Null}" LookupColumn="{x:Null}" LookupListId="{x:Null}" PersonOrGroup="{x:Null}" DisplayName="Created" Guid="8c06beca-0777-48f7-91c7-6da68bc07b69" Hidden="False" IsRequired="False" Name="Created" ReadOnly="True" Type="DateTime">
+                          <umsm:Office365SharepointListColumnSlim.Sample>
+                            <umsm:ColumnSample Value="{x:Null}" />
+                          </umsm:Office365SharepointListColumnSlim.Sample>
+                        </umsm:Office365SharepointListColumnSlim>
+                        <umsm:Office365SharepointListColumnSlim Choice="{x:Null}" ColumnGroup="{x:Null}" LookupColumn="{x:Null}" DisplayName="Created By" Guid="1df5e554-ec7e-46a6-901d-d85a3881cb18" Hidden="False" IsRequired="False" LookupListId="__PERSON_OR_GROUP__" Name="Author" ReadOnly="True" Type="PersonOrGroup">
+                          <umsm:Office365SharepointListColumnSlim.PersonOrGroup>
+                            <umsmc:PersonOrGroupColumnMetadata ChooseFromType="peopleAndGroups" MultiSelect="False" />
+                          </umsm:Office365SharepointListColumnSlim.PersonOrGroup>
+                          <umsm:Office365SharepointListColumnSlim.Sample>
+                            <umsm:ColumnSample Value="{x:Null}" />
+                          </umsm:Office365SharepointListColumnSlim.Sample>
+                        </umsm:Office365SharepointListColumnSlim>
+                        <umsm:Office365SharepointListColumnSlim Choice="{x:Null}" ColumnGroup="{x:Null}" LookupColumn="{x:Null}" LookupListId="{x:Null}" PersonOrGroup="{x:Null}" DisplayName="Modified" Guid="28cf69c5-fa48-462a-b5cd-27b6f9d2bd5f" Hidden="False" IsRequired="False" Name="Modified" ReadOnly="True" Type="DateTime">
+                          <umsm:Office365SharepointListColumnSlim.Sample>
+                            <umsm:ColumnSample Value="{x:Null}" />
+                          </umsm:Office365SharepointListColumnSlim.Sample>
+                        </umsm:Office365SharepointListColumnSlim>
+                        <umsm:Office365SharepointListColumnSlim Choice="{x:Null}" ColumnGroup="{x:Null}" LookupColumn="{x:Null}" DisplayName="Modified By" Guid="d31655d1-1d5b-4511-95a1-7a09e9b75bf2" Hidden="False" IsRequired="False" LookupListId="__PERSON_OR_GROUP__" Name="Editor" ReadOnly="True" Type="PersonOrGroup">
+                          <umsm:Office365SharepointListColumnSlim.PersonOrGroup>
+                            <umsmc:PersonOrGroupColumnMetadata ChooseFromType="peopleAndGroups" MultiSelect="False" />
+                          </umsm:Office365SharepointListColumnSlim.PersonOrGroup>
+                          <umsm:Office365SharepointListColumnSlim.Sample>
+                            <umsm:ColumnSample Value="{x:Null}" />
+                          </umsm:Office365SharepointListColumnSlim.Sample>
+                        </umsm:Office365SharepointListColumnSlim>
+                        <umsm:Office365SharepointListColumnSlim Choice="{x:Null}" ColumnGroup="{x:Null}" LookupColumn="{x:Null}" DisplayName="Checked Out To" Guid="3881510a-4e4a-4ee8-b102-8ee8e2d0dd4b" Hidden="False" IsRequired="False" LookupListId="__PERSON_OR_GROUP__" Name="CheckoutUser" ReadOnly="True" Type="PersonOrGroup">
+                          <umsm:Office365SharepointListColumnSlim.PersonOrGroup>
+                            <umsmc:PersonOrGroupColumnMetadata ChooseFromType="peopleAndGroups" MultiSelect="False" />
+                          </umsm:Office365SharepointListColumnSlim.PersonOrGroup>
+                          <umsm:Office365SharepointListColumnSlim.Sample>
+                            <umsm:ColumnSample Value="{x:Null}" />
+                          </umsm:Office365SharepointListColumnSlim.Sample>
+                        </umsm:Office365SharepointListColumnSlim>
+                        <umsm:Office365SharepointListColumnSlim Choice="{x:Null}" ColumnGroup="{x:Null}" LookupColumn="{x:Null}" LookupListId="{x:Null}" PersonOrGroup="{x:Null}" DisplayName="Name" Guid="9d30f126-ba48-446b-b8f9-83745f322ebe" Hidden="False" IsRequired="False" Name="LinkFilenameNoMenu" ReadOnly="True" Type="DefaultValue">
+                          <umsm:Office365SharepointListColumnSlim.Sample>
+                            <umsm:ColumnSample Value="{x:Null}" />
+                          </umsm:Office365SharepointListColumnSlim.Sample>
+                        </umsm:Office365SharepointListColumnSlim>
+                        <umsm:Office365SharepointListColumnSlim Choice="{x:Null}" ColumnGroup="{x:Null}" LookupColumn="{x:Null}" LookupListId="{x:Null}" PersonOrGroup="{x:Null}" DisplayName="Name" Guid="5cc6dc79-3710-4374-b433-61cb4a686c12" Hidden="False" IsRequired="False" Name="LinkFilename" ReadOnly="True" Type="DefaultValue">
+                          <umsm:Office365SharepointListColumnSlim.Sample>
+                            <umsm:ColumnSample Value="{x:Null}" />
+                          </umsm:Office365SharepointListColumnSlim.Sample>
+                        </umsm:Office365SharepointListColumnSlim>
+                        <umsm:Office365SharepointListColumnSlim Choice="{x:Null}" ColumnGroup="{x:Null}" LookupColumn="{x:Null}" LookupListId="{x:Null}" PersonOrGroup="{x:Null}" DisplayName="Type" Guid="081c6e4c-5c14-4f20-b23e-1a71ceb6a67c" Hidden="False" IsRequired="False" Name="DocIcon" ReadOnly="True" Type="DefaultValue">
+                          <umsm:Office365SharepointListColumnSlim.Sample>
+                            <umsm:ColumnSample Value="{x:Null}" />
+                          </umsm:Office365SharepointListColumnSlim.Sample>
+                        </umsm:Office365SharepointListColumnSlim>
+                        <umsm:Office365SharepointListColumnSlim Choice="{x:Null}" ColumnGroup="{x:Null}" LookupColumn="{x:Null}" LookupListId="{x:Null}" PersonOrGroup="{x:Null}" DisplayName="File Size" Guid="78a07ba4-bda8-4357-9e0f-580d64487583" Hidden="False" IsRequired="False" Name="FileSizeDisplay" ReadOnly="True" Type="DefaultValue">
+                          <umsm:Office365SharepointListColumnSlim.Sample>
+                            <umsm:ColumnSample Value="{x:Null}" />
+                          </umsm:Office365SharepointListColumnSlim.Sample>
+                        </umsm:Office365SharepointListColumnSlim>
+                        <umsm:Office365SharepointListColumnSlim Choice="{x:Null}" ColumnGroup="{x:Null}" PersonOrGroup="{x:Null}" DisplayName="Item Child Count" Guid="b824e17e-a1b3-426e-aecf-f0184d900485" Hidden="False" IsRequired="False" LookupListId="" Name="ItemChildCount" ReadOnly="True" Type="Lookup">
+                          <umsm:Office365SharepointListColumnSlim.LookupColumn>
+                            <umsmc:LookupColumnMetadata ColumnName="ItemChildCount" MultiSelect="False" />
+                          </umsm:Office365SharepointListColumnSlim.LookupColumn>
+                          <umsm:Office365SharepointListColumnSlim.Sample>
+                            <umsm:ColumnSample Value="{x:Null}" />
+                          </umsm:Office365SharepointListColumnSlim.Sample>
+                        </umsm:Office365SharepointListColumnSlim>
+                        <umsm:Office365SharepointListColumnSlim Choice="{x:Null}" ColumnGroup="{x:Null}" PersonOrGroup="{x:Null}" DisplayName="Folder Child Count" Guid="960ff01f-2b6d-4f1b-9c3f-e19ad8927341" Hidden="False" IsRequired="False" LookupListId="" Name="FolderChildCount" ReadOnly="True" Type="Lookup">
+                          <umsm:Office365SharepointListColumnSlim.LookupColumn>
+                            <umsmc:LookupColumnMetadata ColumnName="FolderChildCount" MultiSelect="False" />
+                          </umsm:Office365SharepointListColumnSlim.LookupColumn>
+                          <umsm:Office365SharepointListColumnSlim.Sample>
+                            <umsm:ColumnSample Value="{x:Null}" />
+                          </umsm:Office365SharepointListColumnSlim.Sample>
+                        </umsm:Office365SharepointListColumnSlim>
+                        <umsm:Office365SharepointListColumnSlim Choice="{x:Null}" ColumnGroup="{x:Null}" PersonOrGroup="{x:Null}" DisplayName="App Created By" Guid="6bfaba20-36bf-44b5-a1b2-eb6346d49716" Hidden="False" IsRequired="False" LookupListId="AppPrincipals" Name="AppAuthor" ReadOnly="True" Type="Lookup">
+                          <umsm:Office365SharepointListColumnSlim.LookupColumn>
+                            <umsmc:LookupColumnMetadata ColumnName="Title" MultiSelect="False" />
+                          </umsm:Office365SharepointListColumnSlim.LookupColumn>
+                          <umsm:Office365SharepointListColumnSlim.Sample>
+                            <umsm:ColumnSample Value="{x:Null}" />
+                          </umsm:Office365SharepointListColumnSlim.Sample>
+                        </umsm:Office365SharepointListColumnSlim>
+                        <umsm:Office365SharepointListColumnSlim Choice="{x:Null}" ColumnGroup="{x:Null}" PersonOrGroup="{x:Null}" DisplayName="App Modified By" Guid="e08400f3-c779-4ed2-a18c-ab7f34caa318" Hidden="False" IsRequired="False" LookupListId="AppPrincipals" Name="AppEditor" ReadOnly="True" Type="Lookup">
+                          <umsm:Office365SharepointListColumnSlim.LookupColumn>
+                            <umsmc:LookupColumnMetadata ColumnName="Title" MultiSelect="False" />
+                          </umsm:Office365SharepointListColumnSlim.LookupColumn>
+                          <umsm:Office365SharepointListColumnSlim.Sample>
+                            <umsm:ColumnSample Value="{x:Null}" />
+                          </umsm:Office365SharepointListColumnSlim.Sample>
+                        </umsm:Office365SharepointListColumnSlim>
+                        <umsm:Office365SharepointListColumnSlim Choice="{x:Null}" ColumnGroup="{x:Null}" LookupColumn="{x:Null}" LookupListId="{x:Null}" PersonOrGroup="{x:Null}" DisplayName="Edit" Guid="503f1caa-358e-4918-9094-4a2cdc4bc034" Hidden="False" IsRequired="False" Name="Edit" ReadOnly="True" Type="DefaultValue">
+                          <umsm:Office365SharepointListColumnSlim.Sample>
+                            <umsm:ColumnSample Value="{x:Null}" />
+                          </umsm:Office365SharepointListColumnSlim.Sample>
+                        </umsm:Office365SharepointListColumnSlim>
+                        <umsm:Office365SharepointListColumnSlim Choice="{x:Null}" ColumnGroup="{x:Null}" PersonOrGroup="{x:Null}" DisplayName="Source Version (Converted Document)" Guid="bc1a8efb-0f4c-49f8-a38f-7fe22af3d3e0" Hidden="False" IsRequired="False" LookupListId="" Name="ParentVersionString" ReadOnly="True" Type="Lookup">
+                          <umsm:Office365SharepointListColumnSlim.LookupColumn>
+                            <umsmc:LookupColumnMetadata ColumnName="ParentVersionString" MultiSelect="False" />
+                          </umsm:Office365SharepointListColumnSlim.LookupColumn>
+                          <umsm:Office365SharepointListColumnSlim.Sample>
+                            <umsm:ColumnSample Value="{x:Null}" />
+                          </umsm:Office365SharepointListColumnSlim.Sample>
+                        </umsm:Office365SharepointListColumnSlim>
+                        <umsm:Office365SharepointListColumnSlim Choice="{x:Null}" ColumnGroup="{x:Null}" PersonOrGroup="{x:Null}" DisplayName="Source Name (Converted Document)" Guid="774eab3a-855f-4a34-99da-69dc21043bec" Hidden="False" IsRequired="False" LookupListId="" Name="ParentLeafName" ReadOnly="True" Type="Lookup">
+                          <umsm:Office365SharepointListColumnSlim.LookupColumn>
+                            <umsmc:LookupColumnMetadata ColumnName="ParentLeafName" MultiSelect="False" />
+                          </umsm:Office365SharepointListColumnSlim.LookupColumn>
+                          <umsm:Office365SharepointListColumnSlim.Sample>
+                            <umsm:ColumnSample Value="{x:Null}" />
+                          </umsm:Office365SharepointListColumnSlim.Sample>
+                        </umsm:Office365SharepointListColumnSlim>
+                      </x:Array>
+                    </umaf:GetFileListConnections.AllColumns>
+                    <umaf:GetFileListConnections.DriveItemArgument>
+                      <umafm:DriveItemArgument BrowserParentDriveId="{x:Null}" BrowserParentDriveName="{x:Null}" BrowserParentItemFriendlyName="{x:Null}" BrowserParentItemId="{x:Null}" BrowserParentPath="{x:Null}" ConnectionDescriptor="{x:Null}" Item="{x:Null}" ManualEntryDriveName="{x:Null}" ManualEntryItemFullPath="{x:Null}" ManualEntryItemId="{x:Null}" ManualEntryItemRelativePath="{x:Null}" ManualEntryItemUrl="{x:Null}" ManualEntrySiteUrl="{x:Null}" ReferenceId="{x:Null}" BrowserDriveId="b!U1NykG_UHkKELp1ASq_MawilVdwR1btJqM2JxcoD2INw149iQyFnSJLv4VEuNcHP" BrowserDriveName="Documents" BrowserItemFriendlyName="10K-Comparison" BrowserItemId="013CB3LHBYJGLOA5XYYJA2ZGJEXWXWJLSP" BrowserSiteUrl="https://uipath.sharepoint.com/sites/EnterpriseRiskManagement/Shared%20Documents/Accelirate%20ERM%20Automation/Agentic%20Team%20Folder/10K-Comparison" BrowserSpecificUrl="https://uipath.sharepoint.com/sites/EnterpriseRiskManagement/Shared%20Documents/Accelirate%20ERM%20Automation/Agentic%20Team%20Folder/10K-Comparison" ConnectionKey="4626c47f-84c8-4993-88aa-9e9da5196bc1" FullPathHint="One Drive/Accelirate ERM Automation/Agentic Team Folder/10K-Comparison" ItemSelectionMode="Browse" ParentFullPathHint="">
+                        <umafm:DriveItemArgument.ItemIdBackup>
+                          <usau:BackupSlot x:TypeArguments="umafe:EDriveItemMode" x:Name="__ReferenceID0" StoredValue="Browse">
+                            <usau:BackupSlot.BackupValues>
+                              <scg:Dictionary x:TypeArguments="umafe:EDriveItemMode, scg:List(x:Object)" />
+                            </usau:BackupSlot.BackupValues>
+                          </usau:BackupSlot>
+                        </umafm:DriveItemArgument.ItemIdBackup>
+                      </umafm:DriveItemArgument>
+                    </umaf:GetFileListConnections.DriveItemArgument>
+                    <umaf:GetFileListConnections.FilterSelectionBackup>
+                      <usau:BackupSlot x:TypeArguments="umafe:SearchSelectionMode" StoredValue="UseSimple">
+                        <usau:BackupSlot.BackupValues>
+                          <scg:Dictionary x:TypeArguments="umafe:SearchSelectionMode, scg:List(x:Object)" />
+                        </usau:BackupSlot.BackupValues>
+                      </usau:BackupSlot>
+                    </umaf:GetFileListConnections.FilterSelectionBackup>
+                  </umaf:GetFileListConnections>
+                  <ui:ForEach x:TypeArguments="umfm:O365DriveRemoteItem" CurrentIndex="{x:Null}" DisplayName="For Each currentO365DriveRemoteItem" sap:VirtualizedContainerService.HintSize="522,57.333333333333336" sap2010:WorkflowViewState.IdRef="ForEach`1_1" Values="[filesorfolder]">
+                    <ui:ForEach.Body>
+                      <ActivityAction x:TypeArguments="umfm:O365DriveRemoteItem">
+                        <ActivityAction.Argument>
+                          <DelegateInArgument x:TypeArguments="umfm:O365DriveRemoteItem" Name="currentO365DriveRemoteItem" />
+                        </ActivityAction.Argument>
+                        <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="484,769" sap2010:WorkflowViewState.IdRef="Sequence_4">
+                          <sap:WorkflowViewStateService.ViewState>
+                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                            </scg:Dictionary>
+                          </sap:WorkflowViewStateService.ViewState>
+                          <If Condition="[currentO365DriveRemoteItem.FullName.Contains(Config(&quot;OneDriveFolderName&quot;).Replace(&quot;{CurrentYear}&quot;,Now.Year.ToString))]" DisplayName="Create Excel workbook and log message if condition is met" sap:VirtualizedContainerService.HintSize="450,709" sap2010:WorkflowViewState.IdRef="If_1">
+                            <If.Then>
+                              <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="416,459" sap2010:WorkflowViewState.IdRef="Sequence_5">
+                                <sap:WorkflowViewStateService.ViewState>
+                                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                  </scg:Dictionary>
+                                </sap:WorkflowViewStateService.ViewState>
+                                <umae:CreateWorkbookConnections BrowserDriveName="{x:Null}" BrowserItemFriendlyName="{x:Null}" BrowserItemId="{x:Null}" BrowserParentItemId="{x:Null}" BrowserSiteUrl="{x:Null}" ConnectionAccountName="{x:Null}" ContinueOnError="{x:Null}" ItemIdBackup="{x:Reference __ReferenceID1}" ManualEntryDriveName="{x:Null}" ManualEntryItemFullPath="{x:Null}" ManualEntryItemId="{x:Null}" ManualEntryItemRelativePath="{x:Null}" ManualEntryItemUrl="{x:Null}" ManualEntrySiteUrl="{x:Null}" Result="{x:Null}" AuthScopesInvalid="False" ConflictResolution="Replace" ConnectionId="4626c47f-84c8-4993-88aa-9e9da5196bc1" DisplayName="Create a new Excel workbook with a dynamic name." FirstSheetName="Sheet1" sap:VirtualizedContainerService.HintSize="382,235" sap2010:WorkflowViewState.IdRef="CreateWorkbookConnections_1" Item="[currentO365DriveRemoteItem]" ItemSelectionMode="UseExisting" UseConnectionService="True" WorkbookName="[Config(&quot;ERM_10KExternalFileName&quot;).Replace(&quot;{CurrentYear}&quot;,Now.Year.ToString)]">
+                                  <umae:CreateWorkbookConnections.DriveItemArgument>
+                                    <umafm:DriveItemArgument BrowserDriveId="{x:Null}" BrowserDriveName="{x:Null}" BrowserItemFriendlyName="{x:Null}" BrowserItemId="{x:Null}" BrowserParentDriveId="{x:Null}" BrowserParentDriveName="{x:Null}" BrowserParentItemFriendlyName="{x:Null}" BrowserParentItemId="{x:Null}" BrowserParentPath="{x:Null}" BrowserSiteUrl="{x:Null}" BrowserSpecificUrl="{x:Null}" ConnectionDescriptor="{x:Null}" FullPathHint="{x:Null}" ManualEntryDriveName="{x:Null}" ManualEntryItemFullPath="{x:Null}" ManualEntryItemId="{x:Null}" ManualEntryItemRelativePath="{x:Null}" ManualEntryItemUrl="{x:Null}" ManualEntrySiteUrl="{x:Null}" ReferenceId="{x:Null}" ConnectionKey="4626c47f-84c8-4993-88aa-9e9da5196bc1" Item="[currentO365DriveRemoteItem]" ItemSelectionMode="UseExisting" ParentFullPathHint="">
+                                      <umafm:DriveItemArgument.ItemIdBackup>
+                                        <usau:BackupSlot x:TypeArguments="umafe:EDriveItemMode" x:Name="__ReferenceID1" StoredValue="UseExisting">
+                                          <usau:BackupSlot.BackupValues>
+                                            <scg:List x:TypeArguments="x:Object" x:Key="Browse" Capacity="8">
+                                              <InArgument x:TypeArguments="x:String">017VX4NIF6Y2GOVW7725BZO354PWSELRRZ</InArgument>
+                                              <InArgument x:TypeArguments="x:String">OneDrive</InArgument>
+                                              <InArgument x:TypeArguments="x:String">b!pWp32w6800uem60S7XT2GZlGWvz-8rlNgYhsG2NKt6OOdhUbDKMRSKQwVeicciHz</InArgument>
+                                              <InArgument x:TypeArguments="x:String">root</InArgument>
+                                              <InArgument x:TypeArguments="x:String">https://uipath-my.sharepoint.com/personal/vinit_kawle_uipath_com/Documents</InArgument>
+                                              <InArgument x:TypeArguments="x:String">https://uipath-my.sharepoint.com/personal/vinit_kawle_uipath_com/Documents</InArgument>
+                                            </scg:List>
+                                          </usau:BackupSlot.BackupValues>
+                                        </usau:BackupSlot>
+                                      </umafm:DriveItemArgument.ItemIdBackup>
+                                    </umafm:DriveItemArgument>
+                                  </umae:CreateWorkbookConnections.DriveItemArgument>
+                                </umae:CreateWorkbookConnections>
+                                <ui:LogMessage DisplayName="Log peer cross check file creation" sap:VirtualizedContainerService.HintSize="382,164" sap2010:WorkflowViewState.IdRef="LogMessage_1" Level="Info" Message="[&quot;Peer Cross Check File is Created&quot;]" />
+                              </Sequence>
+                            </If.Then>
+                            <If.Else>
+                              <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="416,89" sap2010:WorkflowViewState.IdRef="Sequence_6">
+                                <sap:WorkflowViewStateService.ViewState>
+                                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                  </scg:Dictionary>
+                                </sap:WorkflowViewStateService.ViewState>
+                              </Sequence>
+                            </If.Else>
+                          </If>
+                        </Sequence>
+                      </ActivityAction>
+                    </ui:ForEach.Body>
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                        <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                  </ui:ForEach>
+                  <umaf:GetFileListConnections BrowserParentItemId="{x:Null}" ConnectionAccountName="{x:Null}" ContinueOnError="{x:Null}" DynamicMetadataFilter="{x:Null}" Filter="{x:Null}" FreeTextFilter="{x:Null}" ItemIdBackup="{x:Reference __ReferenceID2}" ManualEntryDriveName="{x:Null}" ManualEntryItemFullPath="{x:Null}" ManualEntryItemId="{x:Null}" ManualEntryItemRelativePath="{x:Null}" ManualEntryItemUrl="{x:Null}" ManualEntrySiteUrl="{x:Null}" MetadataFilter="{x:Null}" QueryFilter="{x:Null}" SharepointLibraryItemFriendlyName="{x:Null}" SharepointListId="{x:Null}" SharepointSiteUrl="{x:Null}" SimpleSearch="{x:Null}" AuthScopesInvalid="False" BrowserDriveId="b!U1NykG_UHkKELp1ASq_MawilVdwR1btJqM2JxcoD2INw149iQyFnSJLv4VEuNcHP" BrowserDriveName="Documents" BrowserItemFriendlyName="Peer Companies" BrowserItemId="013CB3LHBP24UNG64QPVCZCQLWKOLRG7RE" BrowserSiteUrl="https://uipath.sharepoint.com/sites/EnterpriseRiskManagement/Shared%20Documents/Accelirate%20ERM%20Automation/Business%20Team%20Folder/10K/Peer%20Companies" BrowserSpecificUrl="https://uipath.sharepoint.com/sites/EnterpriseRiskManagement/Shared%20Documents/Accelirate%20ERM%20Automation/Business%20Team%20Folder/10K/Peer%20Companies" ConnectionId="4626c47f-84c8-4993-88aa-9e9da5196bc1" DisplayName="Get list of files from SharePoint Peer Companies folder" sap:VirtualizedContainerService.HintSize="522,154.66666666666666" sap2010:WorkflowViewState.IdRef="GetFileListConnections_2" IncludeSubfolders="False" ItemSelectionMode="Browse" MaxResults="200" Result="[PeerfilesOrFolders]" SearchMode="UseSimple" SortOptions="Ascending" TrimDuplicates="False" UseConnectionService="True" WhatToReturn="Files" WorkingWithDocumentLibrary="False">
+                    <umaf:GetFileListConnections.AllColumns>
+                      <x:Array Type="umsm:Office365SharepointListColumnSlim">
+                        <umsm:Office365SharepointListColumnSlim Choice="{x:Null}" ColumnGroup="{x:Null}" LookupColumn="{x:Null}" LookupListId="{x:Null}" PersonOrGroup="{x:Null}" DisplayName="Name" Guid="8553196d-ec8d-4564-9861-3dbe931050c8" Hidden="False" IsRequired="True" Name="FileLeafRef" ReadOnly="False" Type="DefaultValue">
+                          <umsm:Office365SharepointListColumnSlim.Sample>
+                            <umsm:ColumnSample Value="{x:Null}" />
+                          </umsm:Office365SharepointListColumnSlim.Sample>
+                        </umsm:Office365SharepointListColumnSlim>
+                        <umsm:Office365SharepointListColumnSlim Choice="{x:Null}" ColumnGroup="{x:Null}" LookupColumn="{x:Null}" LookupListId="{x:Null}" PersonOrGroup="{x:Null}" DisplayName="Compliance Asset Id" Guid="3a6b296c-3f50-445c-a13f-9c679ea9dda3" Hidden="False" IsRequired="False" Name="ComplianceAssetId" ReadOnly="True" Type="Text">
+                          <umsm:Office365SharepointListColumnSlim.Sample>
+                            <umsm:ColumnSample Value="{x:Null}" />
+                          </umsm:Office365SharepointListColumnSlim.Sample>
+                        </umsm:Office365SharepointListColumnSlim>
+                        <umsm:Office365SharepointListColumnSlim Choice="{x:Null}" ColumnGroup="{x:Null}" LookupColumn="{x:Null}" LookupListId="{x:Null}" PersonOrGroup="{x:Null}" DisplayName="Title" Guid="fa564e0f-0c70-4ab9-b863-0177e6ddd247" Hidden="False" IsRequired="False" Name="Title" ReadOnly="False" Type="Text">
+                          <umsm:Office365SharepointListColumnSlim.Sample>
+                            <umsm:ColumnSample Value="{x:Null}" />
+                          </umsm:Office365SharepointListColumnSlim.Sample>
+                        </umsm:Office365SharepointListColumnSlim>
+                        <umsm:Office365SharepointListColumnSlim Choice="{x:Null}" ColumnGroup="{x:Null}" LookupColumn="{x:Null}" DisplayName="Shared With" Guid="ef991a83-108d-4407-8ee5-ccc0c3d836b9" Hidden="False" IsRequired="False" LookupListId="__PERSON_OR_GROUP__" Name="SharedWithUsers" ReadOnly="True" Type="PersonOrGroup">
+                          <umsm:Office365SharepointListColumnSlim.PersonOrGroup>
+                            <umsmc:PersonOrGroupColumnMetadata ChooseFromType="peopleAndGroups" MultiSelect="True" />
+                          </umsm:Office365SharepointListColumnSlim.PersonOrGroup>
+                          <umsm:Office365SharepointListColumnSlim.Sample>
+                            <umsm:ColumnSample Value="{x:Null}" />
+                          </umsm:Office365SharepointListColumnSlim.Sample>
+                        </umsm:Office365SharepointListColumnSlim>
+                        <umsm:Office365SharepointListColumnSlim Choice="{x:Null}" ColumnGroup="{x:Null}" LookupColumn="{x:Null}" LookupListId="{x:Null}" PersonOrGroup="{x:Null}" DisplayName="Shared With Details" Guid="d3c9caf7-044c-4c71-ae64-092981e54b33" Hidden="False" IsRequired="False" Name="SharedWithDetails" ReadOnly="True" Type="Text">
+                          <umsm:Office365SharepointListColumnSlim.Sample>
+                            <umsm:ColumnSample Value="{x:Null}" />
+                          </umsm:Office365SharepointListColumnSlim.Sample>
+                        </umsm:Office365SharepointListColumnSlim>
+                        <umsm:Office365SharepointListColumnSlim Choice="{x:Null}" ColumnGroup="{x:Null}" LookupColumn="{x:Null}" LookupListId="{x:Null}" PersonOrGroup="{x:Null}" DisplayName="Image Tags" Guid="5cf76f15-5ced-4ddc-b409-7134ff3c332f" Hidden="False" IsRequired="False" Name="MediaServiceImageTags" ReadOnly="False" Type="ManagedMetadata">
+                          <umsm:Office365SharepointListColumnSlim.Sample>
+                            <umsm:ColumnSample Value="{x:Null}" />
+                          </umsm:Office365SharepointListColumnSlim.Sample>
+                        </umsm:Office365SharepointListColumnSlim>
+                        <umsm:Office365SharepointListColumnSlim Choice="{x:Null}" ColumnGroup="{x:Null}" LookupColumn="{x:Null}" LookupListId="{x:Null}" PersonOrGroup="{x:Null}" DisplayName="Extracted Text" Guid="67aff0cf-8e19-43f2-9987-be89075e1467" Hidden="False" IsRequired="False" Name="MediaServiceOCR" ReadOnly="True" Type="Text">
+                          <umsm:Office365SharepointListColumnSlim.Sample>
+                            <umsm:ColumnSample Value="{x:Null}" />
+                          </umsm:Office365SharepointListColumnSlim.Sample>
+                        </umsm:Office365SharepointListColumnSlim>
+                        <umsm:Office365SharepointListColumnSlim Choice="{x:Null}" ColumnGroup="{x:Null}" LookupColumn="{x:Null}" LookupListId="{x:Null}" PersonOrGroup="{x:Null}" DisplayName="ID" Guid="1d22ea11-1e32-424e-89ab-9fedbadb6ce1" Hidden="False" IsRequired="False" Name="ID" ReadOnly="True" Type="DefaultValue">
+                          <umsm:Office365SharepointListColumnSlim.Sample>
+                            <umsm:ColumnSample Value="{x:Null}" />
+                          </umsm:Office365SharepointListColumnSlim.Sample>
+                        </umsm:Office365SharepointListColumnSlim>
+                        <umsm:Office365SharepointListColumnSlim Choice="{x:Null}" ColumnGroup="{x:Null}" LookupColumn="{x:Null}" LookupListId="{x:Null}" PersonOrGroup="{x:Null}" DisplayName="Content Type" Guid="c042a256-787d-4a6f-8a8a-cf6ab767f12d" Hidden="False" IsRequired="False" Name="ContentType" ReadOnly="False" Type="DefaultValue">
+                          <umsm:Office365SharepointListColumnSlim.Sample>
+                            <umsm:ColumnSample Value="{x:Null}" />
+                          </umsm:Office365SharepointListColumnSlim.Sample>
+                        </umsm:Office365SharepointListColumnSlim>
+                        <umsm:Office365SharepointListColumnSlim Choice="{x:Null}" ColumnGroup="{x:Null}" LookupColumn="{x:Null}" LookupListId="{x:Null}" PersonOrGroup="{x:Null}" DisplayName="Created" Guid="8c06beca-0777-48f7-91c7-6da68bc07b69" Hidden="False" IsRequired="False" Name="Created" ReadOnly="True" Type="DateTime">
+                          <umsm:Office365SharepointListColumnSlim.Sample>
+                            <umsm:ColumnSample Value="{x:Null}" />
+                          </umsm:Office365SharepointListColumnSlim.Sample>
+                        </umsm:Office365SharepointListColumnSlim>
+                        <umsm:Office365SharepointListColumnSlim Choice="{x:Null}" ColumnGroup="{x:Null}" LookupColumn="{x:Null}" DisplayName="Created By" Guid="1df5e554-ec7e-46a6-901d-d85a3881cb18" Hidden="False" IsRequired="False" LookupListId="__PERSON_OR_GROUP__" Name="Author" ReadOnly="True" Type="PersonOrGroup">
+                          <umsm:Office365SharepointListColumnSlim.PersonOrGroup>
+                            <umsmc:PersonOrGroupColumnMetadata ChooseFromType="peopleAndGroups" MultiSelect="False" />
+                          </umsm:Office365SharepointListColumnSlim.PersonOrGroup>
+                          <umsm:Office365SharepointListColumnSlim.Sample>
+                            <umsm:ColumnSample Value="{x:Null}" />
+                          </umsm:Office365SharepointListColumnSlim.Sample>
+                        </umsm:Office365SharepointListColumnSlim>
+                        <umsm:Office365SharepointListColumnSlim Choice="{x:Null}" ColumnGroup="{x:Null}" LookupColumn="{x:Null}" LookupListId="{x:Null}" PersonOrGroup="{x:Null}" DisplayName="Modified" Guid="28cf69c5-fa48-462a-b5cd-27b6f9d2bd5f" Hidden="False" IsRequired="False" Name="Modified" ReadOnly="True" Type="DateTime">
+                          <umsm:Office365SharepointListColumnSlim.Sample>
+                            <umsm:ColumnSample Value="{x:Null}" />
+                          </umsm:Office365SharepointListColumnSlim.Sample>
+                        </umsm:Office365SharepointListColumnSlim>
+                        <umsm:Office365SharepointListColumnSlim Choice="{x:Null}" ColumnGroup="{x:Null}" LookupColumn="{x:Null}" DisplayName="Modified By" Guid="d31655d1-1d5b-4511-95a1-7a09e9b75bf2" Hidden="False" IsRequired="False" LookupListId="__PERSON_OR_GROUP__" Name="Editor" ReadOnly="True" Type="PersonOrGroup">
+                          <umsm:Office365SharepointListColumnSlim.PersonOrGroup>
+                            <umsmc:PersonOrGroupColumnMetadata ChooseFromType="peopleAndGroups" MultiSelect="False" />
+                          </umsm:Office365SharepointListColumnSlim.PersonOrGroup>
+                          <umsm:Office365SharepointListColumnSlim.Sample>
+                            <umsm:ColumnSample Value="{x:Null}" />
+                          </umsm:Office365SharepointListColumnSlim.Sample>
+                        </umsm:Office365SharepointListColumnSlim>
+                        <umsm:Office365SharepointListColumnSlim Choice="{x:Null}" ColumnGroup="{x:Null}" LookupColumn="{x:Null}" DisplayName="Checked Out To" Guid="3881510a-4e4a-4ee8-b102-8ee8e2d0dd4b" Hidden="False" IsRequired="False" LookupListId="__PERSON_OR_GROUP__" Name="CheckoutUser" ReadOnly="True" Type="PersonOrGroup">
+                          <umsm:Office365SharepointListColumnSlim.PersonOrGroup>
+                            <umsmc:PersonOrGroupColumnMetadata ChooseFromType="peopleAndGroups" MultiSelect="False" />
+                          </umsm:Office365SharepointListColumnSlim.PersonOrGroup>
+                          <umsm:Office365SharepointListColumnSlim.Sample>
+                            <umsm:ColumnSample Value="{x:Null}" />
+                          </umsm:Office365SharepointListColumnSlim.Sample>
+                        </umsm:Office365SharepointListColumnSlim>
+                        <umsm:Office365SharepointListColumnSlim Choice="{x:Null}" ColumnGroup="{x:Null}" LookupColumn="{x:Null}" LookupListId="{x:Null}" PersonOrGroup="{x:Null}" DisplayName="Name" Guid="9d30f126-ba48-446b-b8f9-83745f322ebe" Hidden="False" IsRequired="False" Name="LinkFilenameNoMenu" ReadOnly="True" Type="DefaultValue">
+                          <umsm:Office365SharepointListColumnSlim.Sample>
+                            <umsm:ColumnSample Value="{x:Null}" />
+                          </umsm:Office365SharepointListColumnSlim.Sample>
+                        </umsm:Office365SharepointListColumnSlim>
+                        <umsm:Office365SharepointListColumnSlim Choice="{x:Null}" ColumnGroup="{x:Null}" LookupColumn="{x:Null}" LookupListId="{x:Null}" PersonOrGroup="{x:Null}" DisplayName="Name" Guid="5cc6dc79-3710-4374-b433-61cb4a686c12" Hidden="False" IsRequired="False" Name="LinkFilename" ReadOnly="True" Type="DefaultValue">
+                          <umsm:Office365SharepointListColumnSlim.Sample>
+                            <umsm:ColumnSample Value="{x:Null}" />
+                          </umsm:Office365SharepointListColumnSlim.Sample>
+                        </umsm:Office365SharepointListColumnSlim>
+                        <umsm:Office365SharepointListColumnSlim Choice="{x:Null}" ColumnGroup="{x:Null}" LookupColumn="{x:Null}" LookupListId="{x:Null}" PersonOrGroup="{x:Null}" DisplayName="Type" Guid="081c6e4c-5c14-4f20-b23e-1a71ceb6a67c" Hidden="False" IsRequired="False" Name="DocIcon" ReadOnly="True" Type="DefaultValue">
+                          <umsm:Office365SharepointListColumnSlim.Sample>
+                            <umsm:ColumnSample Value="{x:Null}" />
+                          </umsm:Office365SharepointListColumnSlim.Sample>
+                        </umsm:Office365SharepointListColumnSlim>
+                        <umsm:Office365SharepointListColumnSlim Choice="{x:Null}" ColumnGroup="{x:Null}" LookupColumn="{x:Null}" LookupListId="{x:Null}" PersonOrGroup="{x:Null}" DisplayName="File Size" Guid="78a07ba4-bda8-4357-9e0f-580d64487583" Hidden="False" IsRequired="False" Name="FileSizeDisplay" ReadOnly="True" Type="DefaultValue">
+                          <umsm:Office365SharepointListColumnSlim.Sample>
+                            <umsm:ColumnSample Value="{x:Null}" />
+                          </umsm:Office365SharepointListColumnSlim.Sample>
+                        </umsm:Office365SharepointListColumnSlim>
+                        <umsm:Office365SharepointListColumnSlim Choice="{x:Null}" ColumnGroup="{x:Null}" PersonOrGroup="{x:Null}" DisplayName="Item Child Count" Guid="b824e17e-a1b3-426e-aecf-f0184d900485" Hidden="False" IsRequired="False" LookupListId="" Name="ItemChildCount" ReadOnly="True" Type="Lookup">
+                          <umsm:Office365SharepointListColumnSlim.LookupColumn>
+                            <umsmc:LookupColumnMetadata ColumnName="ItemChildCount" MultiSelect="False" />
+                          </umsm:Office365SharepointListColumnSlim.LookupColumn>
+                          <umsm:Office365SharepointListColumnSlim.Sample>
+                            <umsm:ColumnSample Value="{x:Null}" />
+                          </umsm:Office365SharepointListColumnSlim.Sample>
+                        </umsm:Office365SharepointListColumnSlim>
+                        <umsm:Office365SharepointListColumnSlim Choice="{x:Null}" ColumnGroup="{x:Null}" PersonOrGroup="{x:Null}" DisplayName="Folder Child Count" Guid="960ff01f-2b6d-4f1b-9c3f-e19ad8927341" Hidden="False" IsRequired="False" LookupListId="" Name="FolderChildCount" ReadOnly="True" Type="Lookup">
+                          <umsm:Office365SharepointListColumnSlim.LookupColumn>
+                            <umsmc:LookupColumnMetadata ColumnName="FolderChildCount" MultiSelect="False" />
+                          </umsm:Office365SharepointListColumnSlim.LookupColumn>
+                          <umsm:Office365SharepointListColumnSlim.Sample>
+                            <umsm:ColumnSample Value="{x:Null}" />
+                          </umsm:Office365SharepointListColumnSlim.Sample>
+                        </umsm:Office365SharepointListColumnSlim>
+                        <umsm:Office365SharepointListColumnSlim Choice="{x:Null}" ColumnGroup="{x:Null}" PersonOrGroup="{x:Null}" DisplayName="App Created By" Guid="6bfaba20-36bf-44b5-a1b2-eb6346d49716" Hidden="False" IsRequired="False" LookupListId="AppPrincipals" Name="AppAuthor" ReadOnly="True" Type="Lookup">
+                          <umsm:Office365SharepointListColumnSlim.LookupColumn>
+                            <umsmc:LookupColumnMetadata ColumnName="Title" MultiSelect="False" />
+                          </umsm:Office365SharepointListColumnSlim.LookupColumn>
+                          <umsm:Office365SharepointListColumnSlim.Sample>
+                            <umsm:ColumnSample Value="{x:Null}" />
+                          </umsm:Office365SharepointListColumnSlim.Sample>
+                        </umsm:Office365SharepointListColumnSlim>
+                        <umsm:Office365SharepointListColumnSlim Choice="{x:Null}" ColumnGroup="{x:Null}" PersonOrGroup="{x:Null}" DisplayName="App Modified By" Guid="e08400f3-c779-4ed2-a18c-ab7f34caa318" Hidden="False" IsRequired="False" LookupListId="AppPrincipals" Name="AppEditor" ReadOnly="True" Type="Lookup">
+                          <umsm:Office365SharepointListColumnSlim.LookupColumn>
+                            <umsmc:LookupColumnMetadata ColumnName="Title" MultiSelect="False" />
+                          </umsm:Office365SharepointListColumnSlim.LookupColumn>
+                          <umsm:Office365SharepointListColumnSlim.Sample>
+                            <umsm:ColumnSample Value="{x:Null}" />
+                          </umsm:Office365SharepointListColumnSlim.Sample>
+                        </umsm:Office365SharepointListColumnSlim>
+                        <umsm:Office365SharepointListColumnSlim Choice="{x:Null}" ColumnGroup="{x:Null}" LookupColumn="{x:Null}" LookupListId="{x:Null}" PersonOrGroup="{x:Null}" DisplayName="Edit" Guid="503f1caa-358e-4918-9094-4a2cdc4bc034" Hidden="False" IsRequired="False" Name="Edit" ReadOnly="True" Type="DefaultValue">
+                          <umsm:Office365SharepointListColumnSlim.Sample>
+                            <umsm:ColumnSample Value="{x:Null}" />
+                          </umsm:Office365SharepointListColumnSlim.Sample>
+                        </umsm:Office365SharepointListColumnSlim>
+                        <umsm:Office365SharepointListColumnSlim Choice="{x:Null}" ColumnGroup="{x:Null}" PersonOrGroup="{x:Null}" DisplayName="Source Version (Converted Document)" Guid="bc1a8efb-0f4c-49f8-a38f-7fe22af3d3e0" Hidden="False" IsRequired="False" LookupListId="" Name="ParentVersionString" ReadOnly="True" Type="Lookup">
+                          <umsm:Office365SharepointListColumnSlim.LookupColumn>
+                            <umsmc:LookupColumnMetadata ColumnName="ParentVersionString" MultiSelect="False" />
+                          </umsm:Office365SharepointListColumnSlim.LookupColumn>
+                          <umsm:Office365SharepointListColumnSlim.Sample>
+                            <umsm:ColumnSample Value="{x:Null}" />
+                          </umsm:Office365SharepointListColumnSlim.Sample>
+                        </umsm:Office365SharepointListColumnSlim>
+                        <umsm:Office365SharepointListColumnSlim Choice="{x:Null}" ColumnGroup="{x:Null}" PersonOrGroup="{x:Null}" DisplayName="Source Name (Converted Document)" Guid="774eab3a-855f-4a34-99da-69dc21043bec" Hidden="False" IsRequired="False" LookupListId="" Name="ParentLeafName" ReadOnly="True" Type="Lookup">
+                          <umsm:Office365SharepointListColumnSlim.LookupColumn>
+                            <umsmc:LookupColumnMetadata ColumnName="ParentLeafName" MultiSelect="False" />
+                          </umsm:Office365SharepointListColumnSlim.LookupColumn>
+                          <umsm:Office365SharepointListColumnSlim.Sample>
+                            <umsm:ColumnSample Value="{x:Null}" />
+                          </umsm:Office365SharepointListColumnSlim.Sample>
+                        </umsm:Office365SharepointListColumnSlim>
+                      </x:Array>
+                    </umaf:GetFileListConnections.AllColumns>
+                    <umaf:GetFileListConnections.DriveItemArgument>
+                      <umafm:DriveItemArgument BrowserParentDriveId="{x:Null}" BrowserParentDriveName="{x:Null}" BrowserParentItemFriendlyName="{x:Null}" BrowserParentItemId="{x:Null}" BrowserParentPath="{x:Null}" ConnectionDescriptor="{x:Null}" Item="{x:Null}" ManualEntryDriveName="{x:Null}" ManualEntryItemFullPath="{x:Null}" ManualEntryItemId="{x:Null}" ManualEntryItemRelativePath="{x:Null}" ManualEntryItemUrl="{x:Null}" ManualEntrySiteUrl="{x:Null}" ReferenceId="{x:Null}" BrowserDriveId="b!U1NykG_UHkKELp1ASq_MawilVdwR1btJqM2JxcoD2INw149iQyFnSJLv4VEuNcHP" BrowserDriveName="Documents" BrowserItemFriendlyName="Peer Companies" BrowserItemId="013CB3LHBP24UNG64QPVCZCQLWKOLRG7RE" BrowserSiteUrl="https://uipath.sharepoint.com/sites/EnterpriseRiskManagement/Shared%20Documents/Accelirate%20ERM%20Automation/Business%20Team%20Folder/10K/Peer%20Companies" BrowserSpecificUrl="https://uipath.sharepoint.com/sites/EnterpriseRiskManagement/Shared%20Documents/Accelirate%20ERM%20Automation/Business%20Team%20Folder/10K/Peer%20Companies" ConnectionKey="4626c47f-84c8-4993-88aa-9e9da5196bc1" FullPathHint="One Drive/Accelirate ERM Automation/Business Team Folder/10K/Peer Companies" ItemSelectionMode="Browse" ParentFullPathHint="">
+                        <umafm:DriveItemArgument.ItemIdBackup>
+                          <usau:BackupSlot x:TypeArguments="umafe:EDriveItemMode" x:Name="__ReferenceID2" StoredValue="Browse">
+                            <usau:BackupSlot.BackupValues>
+                              <scg:Dictionary x:TypeArguments="umafe:EDriveItemMode, scg:List(x:Object)" />
+                            </usau:BackupSlot.BackupValues>
+                          </usau:BackupSlot>
+                        </umafm:DriveItemArgument.ItemIdBackup>
+                      </umafm:DriveItemArgument>
+                    </umaf:GetFileListConnections.DriveItemArgument>
+                    <umaf:GetFileListConnections.FilterSelectionBackup>
+                      <usau:BackupSlot x:TypeArguments="umafe:SearchSelectionMode" StoredValue="UseSimple">
+                        <usau:BackupSlot.BackupValues>
+                          <scg:Dictionary x:TypeArguments="umafe:SearchSelectionMode, scg:List(x:Object)" />
+                        </usau:BackupSlot.BackupValues>
+                      </usau:BackupSlot>
+                    </umaf:GetFileListConnections.FilterSelectionBackup>
+                  </umaf:GetFileListConnections>
+                  <If Condition="[PeerfilesOrFolders IsNot Nothing AndAlso PeerfilesOrFolders.Count &gt; 0]" DisplayName="If - Reads peer company data from Excel or throws an exception" sap:VirtualizedContainerService.HintSize="522,834" sap2010:WorkflowViewState.IdRef="If_2">
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                        <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                    <If.Then>
+                      <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="416,487.3333333333333" sap2010:WorkflowViewState.IdRef="Sequence_7">
+                        <sap:WorkflowViewStateService.ViewState>
+                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                            <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                          </scg:Dictionary>
+                        </sap:WorkflowViewStateService.ViewState>
+                        <umae:ReadRangeConnections x:TypeArguments="sd:DataTable1" BrowserParentItemId="{x:Null}" ConnectionAccountName="{x:Null}" ContinueOnError="{x:Null}" ItemIdBackup="{x:Reference __ReferenceID3}" ManualEntryDriveName="{x:Null}" ManualEntryItemFullPath="{x:Null}" ManualEntryItemId="{x:Null}" ManualEntryItemRelativePath="{x:Null}" ManualEntryItemUrl="{x:Null}" ManualEntrySiteUrl="{x:Null}" RangeInformation="{x:Null}" WorkbookSample="{x:Null}" AuthScopesInvalid="False" BrowserDriveId="b!U1NykG_UHkKELp1ASq_MawilVdwR1btJqM2JxcoD2INw149iQyFnSJLv4VEuNcHP" BrowserDriveName="Documents" BrowserItemFriendlyName="PeerCompanies_list.xlsx" BrowserItemId="013CB3LHGZ2SIRIZT3SVG3BKCLV5H2FGD2" BrowserSiteUrl="https://uipath.sharepoint.com/sites/EnterpriseRiskManagement/_layouts/15/Doc.aspx?sourcedoc=%7B1491D4D9-7B66-4D95-B0A8-4BAF4FA2987A%7D&amp;file=PeerCompanies_list.xlsx&amp;action=default&amp;mobileredirect=true" ConnectionId="4626c47f-84c8-4993-88aa-9e9da5196bc1" DisplayName="Read peer companies data from Excel" HasHeaders="True" sap:VirtualizedContainerService.HintSize="382,260" sap2010:WorkflowViewState.IdRef="ReadRangeConnections`1_1" ItemSelectionMode="Browse" Range="PeerCompanies" RangeMode="Sheet" ReadAs="Values" Result="[dt_PeerCompaniesdata]" TemplateBrowserDriveId="b!U1NykG_UHkKELp1ASq_MawilVdwR1btJqM2JxcoD2INw149iQyFnSJLv4VEuNcHP" TemplateBrowserDriveName="Documents" TemplateBrowserItemFriendlyName="PeerCompanies_list.xlsx" TemplateBrowserItemId="013CB3LHGZ2SIRIZT3SVG3BKCLV5H2FGD2" TemplateBrowserSiteUrl="https://uipath.sharepoint.com/sites/EnterpriseRiskManagement/_layouts/15/Doc.aspx?sourcedoc=%7B1491D4D9-7B66-4D95-B0A8-4BAF4FA2987A%7D&amp;file=PeerCompanies_list.xlsx&amp;action=default&amp;mobileredirect=true" UseConnectionService="True" WorkingWithTemplateWorkbook="False">
+                          <umae:ReadRangeConnections.ColumnNames>
+                            <x:Array Type="x:String">
+                              <x:String>Company Name</x:String>
+                              <x:String>Date</x:String>
+                            </x:Array>
+                          </umae:ReadRangeConnections.ColumnNames>
+                          <umae:ReadRangeConnections.DriveItemArgument>
+                            <umafm:DriveItemArgument BrowserParentDriveId="{x:Null}" BrowserParentDriveName="{x:Null}" BrowserParentItemFriendlyName="{x:Null}" BrowserParentItemId="{x:Null}" BrowserParentPath="{x:Null}" ConnectionDescriptor="{x:Null}" Item="{x:Null}" ManualEntryDriveName="{x:Null}" ManualEntryItemFullPath="{x:Null}" ManualEntryItemId="{x:Null}" ManualEntryItemRelativePath="{x:Null}" ManualEntryItemUrl="{x:Null}" ManualEntrySiteUrl="{x:Null}" ReferenceId="{x:Null}" BrowserDriveId="b!U1NykG_UHkKELp1ASq_MawilVdwR1btJqM2JxcoD2INw149iQyFnSJLv4VEuNcHP" BrowserDriveName="Documents" BrowserItemFriendlyName="PeerCompanies_list.xlsx" BrowserItemId="013CB3LHGZ2SIRIZT3SVG3BKCLV5H2FGD2" BrowserSiteUrl="https://uipath.sharepoint.com/sites/EnterpriseRiskManagement/_layouts/15/Doc.aspx?sourcedoc=%7B1491D4D9-7B66-4D95-B0A8-4BAF4FA2987A%7D&amp;file=PeerCompanies_list.xlsx&amp;action=default&amp;mobileredirect=true" BrowserSpecificUrl="https://uipath.sharepoint.com/sites/EnterpriseRiskManagement/_layouts/15/Doc.aspx?sourcedoc=%7B1491D4D9-7B66-4D95-B0A8-4BAF4FA2987A%7D&amp;file=PeerCompanies_list.xlsx&amp;action=default&amp;mobileredirect=true" ConnectionKey="4626c47f-84c8-4993-88aa-9e9da5196bc1" FullPathHint="One Drive/Accelirate ERM Automation/Business Team Folder/10K/Peer Companies/PeerCompanies_list.xlsx" ItemSelectionMode="Browse" ParentFullPathHint="">
+                              <umafm:DriveItemArgument.ItemIdBackup>
+                                <usau:BackupSlot x:TypeArguments="umafe:EDriveItemMode" x:Name="__ReferenceID3" StoredValue="Browse">
+                                  <usau:BackupSlot.BackupValues>
+                                    <scg:Dictionary x:TypeArguments="umafe:EDriveItemMode, scg:List(x:Object)" />
+                                  </usau:BackupSlot.BackupValues>
+                                </usau:BackupSlot>
+                              </umafm:DriveItemArgument.ItemIdBackup>
+                            </umafm:DriveItemArgument>
+                          </umae:ReadRangeConnections.DriveItemArgument>
+                          <umae:ReadRangeConnections.RangeMetadata>
+                            <umem:RangeMetadataSlim ColumnStart="1" RangeType="Sheet" />
+                          </umae:ReadRangeConnections.RangeMetadata>
+                          <umae:ReadRangeConnections.TemplateArgument>
+                            <umafm:DriveItemArgument BrowserParentDriveId="{x:Null}" BrowserParentDriveName="{x:Null}" BrowserParentItemFriendlyName="{x:Null}" BrowserParentItemId="{x:Null}" BrowserParentPath="{x:Null}" ConnectionDescriptor="{x:Null}" ConnectionKey="{x:Null}" Item="{x:Null}" ManualEntryDriveName="{x:Null}" ManualEntryItemFullPath="{x:Null}" ManualEntryItemId="{x:Null}" ManualEntryItemRelativePath="{x:Null}" ManualEntryItemUrl="{x:Null}" ManualEntrySiteUrl="{x:Null}" ReferenceId="{x:Null}" BrowserDriveId="b!U1NykG_UHkKELp1ASq_MawilVdwR1btJqM2JxcoD2INw149iQyFnSJLv4VEuNcHP" BrowserDriveName="Documents" BrowserItemFriendlyName="PeerCompanies_list.xlsx" BrowserItemId="013CB3LHGZ2SIRIZT3SVG3BKCLV5H2FGD2" BrowserSiteUrl="https://uipath.sharepoint.com/sites/EnterpriseRiskManagement/_layouts/15/Doc.aspx?sourcedoc=%7B1491D4D9-7B66-4D95-B0A8-4BAF4FA2987A%7D&amp;file=PeerCompanies_list.xlsx&amp;action=default&amp;mobileredirect=true" BrowserSpecificUrl="https://uipath.sharepoint.com/sites/EnterpriseRiskManagement/_layouts/15/Doc.aspx?sourcedoc=%7B1491D4D9-7B66-4D95-B0A8-4BAF4FA2987A%7D&amp;file=PeerCompanies_list.xlsx&amp;action=default&amp;mobileredirect=true" FullPathHint="One Drive/Accelirate ERM Automation/Business Team Folder/10K/Peer Companies/PeerCompanies_list.xlsx" ItemSelectionMode="Browse" ParentFullPathHint="">
+                              <umafm:DriveItemArgument.ItemIdBackup>
+                                <usau:BackupSlot x:TypeArguments="umafe:EDriveItemMode" StoredValue="Browse">
+                                  <usau:BackupSlot.BackupValues>
+                                    <scg:Dictionary x:TypeArguments="umafe:EDriveItemMode, scg:List(x:Object)" />
+                                  </usau:BackupSlot.BackupValues>
+                                </usau:BackupSlot>
+                              </umafm:DriveItemArgument.ItemIdBackup>
+                            </umafm:DriveItemArgument>
+                          </umae:ReadRangeConnections.TemplateArgument>
+                        </umae:ReadRangeConnections>
+                        <ui:LogMessage DisplayName="Log message indicating peer companies info is gathered" sap:VirtualizedContainerService.HintSize="382,167.33333333333334" sap2010:WorkflowViewState.IdRef="LogMessage_2" Level="Info" Message="[&quot;Peer Companies Info is Gathered&quot;]" />
+                      </Sequence>
+                    </If.Then>
+                    <If.Else>
+                      <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="416,174.66666666666666" sap2010:WorkflowViewState.IdRef="Sequence_8">
+                        <sap:WorkflowViewStateService.ViewState>
+                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                            <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                          </scg:Dictionary>
+                        </sap:WorkflowViewStateService.ViewState>
+                        <Throw DisplayName="Throw a business rule exception if file not found" Exception="[New UiPath.Core.BusinessRuleException(&quot;PeerCompanies_List.xlsx File Not Found&quot;)]" sap:VirtualizedContainerService.HintSize="382,114.66666666666667" sap2010:WorkflowViewState.IdRef="Throw_1" />
+                      </Sequence>
+                    </If.Else>
+                  </If>
+                  <ui:ForEach x:TypeArguments="sd1:DataRow" CurrentIndex="{x:Null}" DisplayName="For Each - Automates 10-K peer company comparison, extracts URLs, and manages files" sap:VirtualizedContainerService.HintSize="522,1806.6666666666667" sap2010:WorkflowViewState.IdRef="ForEach`1_2" Values="[dt_PeerCompaniesdata.Rows]">
+                    <ui:ForEach.Body>
+                      <ActivityAction x:TypeArguments="sd1:DataRow">
+                        <ActivityAction.Argument>
+                          <DelegateInArgument x:TypeArguments="sd1:DataRow" Name="currentDataRow" />
+                        </ActivityAction.Argument>
+                        <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="487.3333333333333,1658.6666666666667" sap2010:WorkflowViewState.IdRef="Sequence_9">
+                          <sap:WorkflowViewStateService.ViewState>
+                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                            </scg:Dictionary>
+                          </sap:WorkflowViewStateService.ViewState>
+                          <ui:LogMessage DisplayName="Log the company name being processed" sap:VirtualizedContainerService.HintSize="453.3333333333333,176.66666666666666" sap2010:WorkflowViewState.IdRef="LogMessage_3" Level="Info" Message="[&quot;Started Processing for : &quot;+currentDataRow(&quot;Company Name&quot;).ToString]" />
+                          <isactr:ConnectorActivity Configuration="H4sIAAAAAAAACs1VXW8aMRD8K6d7rOglhEi0SHkI16SlJeXKRyI1iiJzt4CDsS/2moQi/nvXdyaBBuhTpYoHsHd3vDseD8vwkoPITKwkMi5Bh41l2AOm0wkbCiiDYeP2rhK2ZG7xZWMZfmczCBthrtWcZ1RYCT9xkwu28IESJbiQY8J1UTCp5jlyJSnan0BgygwoMgJUgTUQUWZ/kTsAg5rLMa17SmNHuzMaVYczYlbgNRPWZSWgcwHPHBeUeSHtbLO5reCOitVd0RcfU0vLsK1Y1lx4/LCB2kIlTJThvudE8xnTVFUJu/BouYZsnVXw0lYp86lNlbm8l0YeLVDhbop2ciMZWs1EIJgcWzaGoEBwJHnWkJKeYBiMlD5M2ck/HZEI7FjcqYyvHO/n1UaDuuzZWQH7JwE3NMBGbIuF16kGPGE4iVoSYayL43ug5zyF6DxFPqfewUS9mwuJ5c/4Y3x+Ub+Max8uqYF7Y4f3rz3cxxoYQtS0MhMQ7YtXgl0oUe0hPqmfiqes9qNa78Y/TW2Qo7iuVYJr0IY6O6tGx+5D9cSw1XAmwSLdZCVI7FDw9Bss+moK8kxaIcKSZjB0FyMmDNHcBZMraWAf7SXbVNiRMZNzZtaJLUOEF9nlzob6Uo5Fubl9d/fmDuJ18M0NDLpt495k5mQ3BnIHIqYQntegBkNDmh36O6i41d+nXq9jegS4X4N7yNgYXa+B99jTPvUV/lTGAjV6eW3bg0f/3+R3dERLGmQyhYRpmhVJmK4dL1CqLSRKpWT6ElJUmjRJ25bn9Mze+y/GdTalJP/EFn7OdVt08PCBij2bb975F8T8CnCiaAJnMOgsxfUv+C/I1qA7bSBm6QRoVjW1eeHZrv3Ver+p1ZMB3UKY+X3vWTSE/6dKWDoly9wc+KS2PbE/uHSW4DPI81bwaiabmZso9dMCpZz8kJMd5qaTu5dUgpZu84awTq9Pe645Wh3Nq0dbAG3/p0AxkLS+Ys8JLXtELfn98TGhMdMk5ClpMp5QtuPQC65lupaccgax4CBxYAqgUmV9eMamUOm0YHL1Gz+RcSseCAAA" ConnectionId="5cab6ed2-b208-4714-a69b-ef9cae7fc38f" DisplayName="Find SEC EDGAR 10-K filing URL for company" sap:VirtualizedContainerService.HintSize="453.3333333333333,270" sap2010:WorkflowViewState.IdRef="ConnectorActivity_1" UiPathActivityTypeId="bf4d5ff0-9b68-3384-aee7-6d442dbd034b">
+                            <isactr:ConnectorActivity.FieldObjects>
+                              <isactr:FieldObject Name="provider" Type="FieldArgument">
+                                <isactr:FieldObject.Value>
+                                  <InArgument x:TypeArguments="x:String">Perplexity</InArgument>
+                                </isactr:FieldObject.Value>
+                              </isactr:FieldObject>
+                              <isactr:FieldObject Name="query" Type="FieldArgument">
+                                <isactr:FieldObject.Value>
+                                  <InArgument x:TypeArguments="x:String" xml:space="preserve">["Locate the official SEC EDGAR Form 10-K Annual Report filing for " _
+&amp; currentDataRow("Company Name").ToString() _
+&amp; " for the " &amp; currentDataRow("Date").ToString() &amp; ". " _
+&amp; "Use the date value without ordinal suffixes (st, nd, rd, th). " _
+&amp; "Respond with only the exact primary filing document URL (the HTML file in the Documents table) " _
+&amp; "and no additional text. The URL must: " _
+&amp; "1) point to the actual 10-K document (an .htm file like wday-YYYYMMDD.htm), " _
+&amp; "2) NOT be the filing detail index URL (do NOT return any URL ending with -index.htm), " _
+&amp; "3) match this pattern exactly: https://www.sec.gov/Archives/edgar/data/{CIK}/{ACCESSION}/{DOCUMENT}.htm. " _
+&amp; "Example of an INVALID URL (do not return): https://www.sec.gov/Archives/edgar/data/1327811/0001327811-24-000044-index.htm " _
+&amp; "Example of a VALID URL: https://www.sec.gov/Archives/edgar/data/1327811/000132781125000056/wday-20250131.htm"]</InArgument>
+                                </isactr:FieldObject.Value>
+                              </isactr:FieldObject>
+                              <isactr:FieldObject Name="Jit_v1_sub_webSummary" Type="FieldArgument">
+                                <isactr:FieldObject.Value>
+                                  <OutArgument x:TypeArguments="uiascb:v1_sub_webSummary_Create" />
+                                </isactr:FieldObject.Value>
+                              </isactr:FieldObject>
+                              <isactr:FieldObject Name="out_citations_array" Type="FieldArgument">
+                                <isactr:FieldObject.Value>
+                                  <OutArgument x:TypeArguments="s:String[]" />
+                                </isactr:FieldObject.Value>
+                              </isactr:FieldObject>
+                              <isactr:FieldObject Name="out_response" Type="FieldArgument">
+                                <isactr:FieldObject.Value>
+                                  <OutArgument x:TypeArguments="x:String">[searchSummary]</OutArgument>
+                                </isactr:FieldObject.Value>
+                              </isactr:FieldObject>
+                            </isactr:ConnectorActivity.FieldObjects>
+                          </isactr:ConnectorActivity>
+                          <ui:LogMessage DisplayName="Log message indicating the URL was located" sap:VirtualizedContainerService.HintSize="453.3333333333333,176.66666666666666" sap2010:WorkflowViewState.IdRef="LogMessage_4" Level="Info" Message="[&quot;Located the Url for Current Company&quot;]" />
+                          <Assign DisplayName="Assign regex match to CleanedUrl" sap:VirtualizedContainerService.HintSize="453.3333333333333,117.33333333333333" sap2010:WorkflowViewState.IdRef="Assign_3">
+                            <Assign.To>
+                              <OutArgument x:TypeArguments="x:String">[CleanedUrl]</OutArgument>
+                            </Assign.To>
+                            <Assign.Value>
+                              <InArgument x:TypeArguments="x:String">[system.text.RegularExpressions.Regex.Match(searchSummary,".*(htm)").Value]</InArgument>
+                            </Assign.Value>
+                          </Assign>
+                          <ui:LogMessage DisplayName="Log the URL for a company" sap:VirtualizedContainerService.HintSize="453.3333333333333,176.66666666666666" sap2010:WorkflowViewState.IdRef="LogMessage_5" Level="Info" Message="[&quot;Url for Company : &quot;+currentDataRow(&quot;Company Name&quot;).ToString+&quot; is &quot;+CleanedUrl]" />
+                          <ui:RetryScope LogRetriedExceptions="{x:Null}" RetriedExceptionsLogLevel="{x:Null}" DisplayName="Retry Scope - Automates peer company comparison by running an agent with retry logic." sap:VirtualizedContainerService.HintSize="453.3333333333333,681.3333333333334" sap2010:WorkflowViewState.IdRef="RetryScope_2" NumberOfRetries="3" RetryInterval="00:00:05">
+                            <ui:RetryScope.ActivityBody>
+                              <ActivityAction>
+                                <Sequence DisplayName="Action" sap:VirtualizedContainerService.HintSize="419.3333333333333,457.3333333333333" sap2010:WorkflowViewState.IdRef="Sequence_10">
+                                  <sap:WorkflowViewStateService.ViewState>
+                                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                    </scg:Dictionary>
+                                  </sap:WorkflowViewStateService.ViewState>
+                                  <uasj:RunJob Account="{x:Null}" Input="{x:Null}" Job="{x:Null}" Machine="{x:Null}" Output="{x:Null}" ContinueOnError="False" DisplayName="Run Agent: COE33334_ERM_10K_PeerCompComparisonAgent" ExecutionMode="Busy" FailWhenFaulted="True" FolderPath="New_Finance/Finance &amp; Accounting/COE-33334_ERM/COE33334_UNATT/COE33334_ERM_Solution" sap:VirtualizedContainerService.HintSize="382,230" sap2010:WorkflowViewState.IdRef="RunJob_1" ProcessName="COE33334_ERM_10K_PeerCompComparisonAgent" TimeoutMS="600000">
+                                    <uasj:RunJob.Arguments>
+                                      <InArgument x:TypeArguments="x:String" x:Key="in_SearchUrl">[CleanedUrl]</InArgument>
+                                      <InArgument x:TypeArguments="x:String" x:Key="in_CompanyName">[currentDataRow("Company Name").ToString]</InArgument>
+                                      <InArgument x:TypeArguments="x:String" x:Key="in_ExcelData">[in_ExcelData]</InArgument>
+                                    </uasj:RunJob.Arguments>
+                                  </uasj:RunJob>
+                                  <ui:LogMessage DisplayName="Log message indicating company agent is running" sap:VirtualizedContainerService.HintSize="382,167.33333333333334" sap2010:WorkflowViewState.IdRef="LogMessage_6" Level="Info" Message="[&quot;Peer Companies Agent is Completed for &quot;+currentDataRow(&quot;Company Name&quot;).ToString]" />
+                                </Sequence>
+                              </ActivityAction>
+                            </ui:RetryScope.ActivityBody>
+                            <ui:RetryScope.Condition>
+                              <ActivityFunc x:TypeArguments="x:Boolean" />
+                            </ui:RetryScope.Condition>
+                            <sap:WorkflowViewStateService.ViewState>
+                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                              </scg:Dictionary>
+                            </sap:WorkflowViewStateService.ViewState>
+                          </ui:RetryScope>
+                        </Sequence>
+                      </ActivityAction>
+                    </ui:ForEach.Body>
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                        <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                  </ui:ForEach>
+                  <umaf:ForEachFileFolderConnections BrowserDriveName="{x:Null}" BrowserItemFriendlyName="{x:Null}" BrowserItemId="{x:Null}" BrowserSiteUrl="{x:Null}" BrowserSpecificUrl="{x:Null}" ConnectionAccountName="{x:Null}" Filter="{x:Null}" FreeTextFilter="{x:Null}" ItemIdBackup="{x:Reference __ReferenceID5}" Length="{x:Null}" ManualEntryDriveName="{x:Null}" ManualEntryItemFullPath="{x:Null}" ManualEntryItemId="{x:Null}" ManualEntryItemUrl="{x:Null}" ManualEntrySiteUrl="{x:Null}" QueryFilter="{x:Null}" SimpleSearch="{x:Null}" AuthScopesInvalid="False" BrowserParentDriveId="b!U1NykG_UHkKELp1ASq_MawilVdwR1btJqM2JxcoD2INw149iQyFnSJLv4VEuNcHP" BrowserParentDriveName="Documents" BrowserParentItemFriendlyName="10K-Comparison" BrowserParentItemId="013CB3LHBYJGLOA5XYYJA2ZGJEXWXWJLSP" BrowserParentPath="https://uipath.sharepoint.com/sites/EnterpriseRiskManagement/Shared%20Documents/Accelirate%20ERM%20Automation/Agentic%20Team%20Folder/10K-Comparison" ConnectionId="4626c47f-84c8-4993-88aa-9e9da5196bc1" CurrentItemVariableName="CurrentItem" DisplayName="Iterate through each file or folder in the specified OneDrive folder" sap:VirtualizedContainerService.HintSize="522,57" sap2010:WorkflowViewState.IdRef="ForEachFileFolderConnections_2" IncludeSubfolders="False" ItemSelectionMode="RelativePath" ManualEntryItemRelativePath="[Config(&quot;OneDriveFolderName&quot;).replace(&quot;{CurrentYear}&quot;,now.year.tostring)]" MaxResults="200" SearchMode="UseSimple" SortOptions="Ascending" TrimDuplicates="False" UseConnectionService="True" WhatToReturn="FilesAndFolders">
+                    <umaf:ForEachFileFolderConnections.Body>
+                      <ActivityAction x:TypeArguments="umfm:O365DriveRemoteItem, x:Int32">
+                        <ActivityAction.Argument1>
+                          <DelegateInArgument x:TypeArguments="umfm:O365DriveRemoteItem" Name="CurrentItem" />
+                        </ActivityAction.Argument1>
+                        <ActivityAction.Argument2>
+                          <DelegateInArgument x:TypeArguments="x:Int32" Name="CurrentItemIndex" />
+                        </ActivityAction.Argument2>
+                        <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="538,1360" sap2010:WorkflowViewState.IdRef="Sequence_19">
+                          <sap:WorkflowViewStateService.ViewState>
+                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                            </scg:Dictionary>
+                          </sap:WorkflowViewStateService.ViewState>
+                          <If Condition="[CurrentItem.FullName = Config(&quot;ERM_10KExternalFileName&quot;).Replace(&quot;{CurrentYear}&quot;,Now.Year.ToString)]" DisplayName="Delete Sheet1 from the Excel file if the file name matches the configured name" sap:VirtualizedContainerService.HintSize="504,1300" sap2010:WorkflowViewState.IdRef="If_5">
+                            <If.Then>
+                              <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="470,915" sap2010:WorkflowViewState.IdRef="Sequence_17">
+                                <sap:WorkflowViewStateService.ViewState>
+                                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                  </scg:Dictionary>
+                                </sap:WorkflowViewStateService.ViewState>
+                                <umae:DeleteSheetConnections BrowserDriveName="{x:Null}" BrowserItemFriendlyName="{x:Null}" BrowserItemId="{x:Null}" BrowserParentItemId="{x:Null}" BrowserSiteUrl="{x:Null}" ConnectionAccountName="{x:Null}" ContinueOnError="{x:Null}" ItemIdBackup="{x:Reference __ReferenceID4}" ManualEntryDriveName="{x:Null}" ManualEntryItemFullPath="{x:Null}" ManualEntryItemId="{x:Null}" ManualEntryItemRelativePath="{x:Null}" ManualEntryItemUrl="{x:Null}" ManualEntrySiteUrl="{x:Null}" AuthScopesInvalid="False" ConnectionId="4626c47f-84c8-4993-88aa-9e9da5196bc1" DisplayName="Delete a specified sheet in Excel" sap:VirtualizedContainerService.HintSize="382,235" sap2010:WorkflowViewState.IdRef="DeleteSheetConnections_2" Item="[CurrentItem]" ItemSelectionMode="UseExisting" SheetName="Sheet1" UseConnectionService="True">
+                                  <umae:DeleteSheetConnections.DriveItemArgument>
+                                    <umafm:DriveItemArgument BrowserDriveId="{x:Null}" BrowserDriveName="{x:Null}" BrowserItemFriendlyName="{x:Null}" BrowserItemId="{x:Null}" BrowserParentDriveId="{x:Null}" BrowserParentDriveName="{x:Null}" BrowserParentItemFriendlyName="{x:Null}" BrowserParentItemId="{x:Null}" BrowserParentPath="{x:Null}" BrowserSiteUrl="{x:Null}" BrowserSpecificUrl="{x:Null}" ConnectionDescriptor="{x:Null}" ConnectionKey="{x:Null}" ManualEntryDriveName="{x:Null}" ManualEntryItemFullPath="{x:Null}" ManualEntryItemId="{x:Null}" ManualEntryItemRelativePath="{x:Null}" ManualEntryItemUrl="{x:Null}" ManualEntrySiteUrl="{x:Null}" ReferenceId="{x:Null}" FullPathHint="" Item="[CurrentItem]" ItemSelectionMode="UseExisting" ParentFullPathHint="">
+                                      <umafm:DriveItemArgument.ItemIdBackup>
+                                        <usau:BackupSlot x:TypeArguments="umafe:EDriveItemMode" x:Name="__ReferenceID4" StoredValue="UseExisting">
+                                          <usau:BackupSlot.BackupValues>
+                                            <scg:List x:TypeArguments="x:Object" x:Key="Browse" Capacity="6">
+                                              <x:Null />
+                                              <x:Null />
+                                              <x:Null />
+                                              <x:Null />
+                                              <x:Null />
+                                              <x:Null />
+                                            </scg:List>
+                                          </usau:BackupSlot.BackupValues>
+                                        </usau:BackupSlot>
+                                      </umafm:DriveItemArgument.ItemIdBackup>
+                                    </umafm:DriveItemArgument>
+                                  </umae:DeleteSheetConnections.DriveItemArgument>
+                                </umae:DeleteSheetConnections>
+                                <ui:LogMessage DisplayName="Log the full name of the deleted sheet" sap:VirtualizedContainerService.HintSize="382,173" sap2010:WorkflowViewState.IdRef="LogMessage_15" Level="Info" Message="[&quot;Unneccessary Sheet is Deleted from : &quot;+CurrentItem.FullName]" />
+                                <ui:SetAsset TimeoutMS="{x:Null}" AssetName="COE33334_ERM_10K_External10KFileUrl" DisplayName="Set asset value to the current item URL" FolderPath="New_Finance/Finance &amp; Accounting/COE-33334_ERM" sap:VirtualizedContainerService.HintSize="382,226" sap2010:WorkflowViewState.IdRef="SetAsset_2" Value="[CurrentItem.Url]" />
+                                <ui:LogMessage DisplayName="Log the message that the URL is set into asset" sap:VirtualizedContainerService.HintSize="382,173" sap2010:WorkflowViewState.IdRef="LogMessage_16" Level="Info" Message="[&quot;The Url is set into Asset&quot;]" />
+                                <ui:Break DisplayName="Break the loop" sap:VirtualizedContainerService.HintSize="382,48" sap2010:WorkflowViewState.IdRef="Break_2" />
+                              </Sequence>
+                            </If.Then>
+                            <If.Else>
+                              <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="470,224" sap2010:WorkflowViewState.IdRef="Sequence_18">
+                                <sap:WorkflowViewStateService.ViewState>
+                                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                  </scg:Dictionary>
+                                </sap:WorkflowViewStateService.ViewState>
+                                <ui:LogMessage DisplayName="Log the full name of the current file" sap:VirtualizedContainerService.HintSize="382,164" sap2010:WorkflowViewState.IdRef="LogMessage_17" Level="Info" Message="[&quot;Current File is : &quot;+CurrentItem.FullName]" />
+                              </Sequence>
+                            </If.Else>
+                          </If>
+                        </Sequence>
+                      </ActivityAction>
+                    </umaf:ForEachFileFolderConnections.Body>
+                    <umaf:ForEachFileFolderConnections.DriveItemArgument>
+                      <umafm:DriveItemArgument BrowserDriveId="{x:Null}" BrowserDriveName="{x:Null}" BrowserItemFriendlyName="{x:Null}" BrowserItemId="{x:Null}" BrowserSiteUrl="{x:Null}" BrowserSpecificUrl="{x:Null}" ConnectionDescriptor="{x:Null}" FullPathHint="{x:Null}" Item="{x:Null}" ManualEntryDriveName="{x:Null}" ManualEntryItemFullPath="{x:Null}" ManualEntryItemId="{x:Null}" ManualEntryItemUrl="{x:Null}" ManualEntrySiteUrl="{x:Null}" ReferenceId="{x:Null}" BrowserParentDriveId="b!U1NykG_UHkKELp1ASq_MawilVdwR1btJqM2JxcoD2INw149iQyFnSJLv4VEuNcHP" BrowserParentDriveName="Documents" BrowserParentItemFriendlyName="10K-Comparison" BrowserParentItemId="013CB3LHBYJGLOA5XYYJA2ZGJEXWXWJLSP" BrowserParentPath="https://uipath.sharepoint.com/sites/EnterpriseRiskManagement/Shared%20Documents/Accelirate%20ERM%20Automation/Agentic%20Team%20Folder/10K-Comparison" ConnectionKey="4626c47f-84c8-4993-88aa-9e9da5196bc1" ItemSelectionMode="RelativePath" ManualEntryItemRelativePath="[Config(&quot;OneDriveFolderName&quot;).replace(&quot;{CurrentYear}&quot;,now.year.tostring)]" ParentFullPathHint="One Drive/Accelirate ERM Automation/Agentic Team Folder/10K-Comparison">
+                        <umafm:DriveItemArgument.ItemIdBackup>
+                          <usau:BackupSlot x:TypeArguments="umafe:EDriveItemMode" x:Name="__ReferenceID5" StoredValue="RelativePath">
+                            <usau:BackupSlot.BackupValues>
+                              <scg:List x:TypeArguments="x:Object" x:Key="Browse" Capacity="6">
+                                <InArgument x:TypeArguments="x:String">013S32QEF6Y2GOVW7725BZO354PWSELRRZ</InArgument>
+                                <InArgument x:TypeArguments="x:String">OneDrive</InArgument>
+                                <InArgument x:TypeArguments="x:String">b!tb-5lmEr1UWeUWU26SdF-sAAl6Eh8flAgZdhGtqscIGJUBv6EbSsT4EqtNDxxjCU</InArgument>
+                                <InArgument x:TypeArguments="x:String">root</InArgument>
+                                <InArgument x:TypeArguments="x:String">https://uipath-my.sharepoint.com/personal/shahzad_ansari_uipath_com/Documents</InArgument>
+                                <InArgument x:TypeArguments="x:String">https://uipath-my.sharepoint.com/personal/shahzad_ansari_uipath_com/Documents</InArgument>
+                              </scg:List>
+                            </usau:BackupSlot.BackupValues>
+                          </usau:BackupSlot>
+                        </umafm:DriveItemArgument.ItemIdBackup>
+                      </umafm:DriveItemArgument>
+                    </umaf:ForEachFileFolderConnections.DriveItemArgument>
+                    <umaf:ForEachFileFolderConnections.FilterSelectionBackup>
+                      <usau:BackupSlot x:TypeArguments="umafe:SearchSelectionMode" StoredValue="UseSimple">
+                        <usau:BackupSlot.BackupValues>
+                          <scg:Dictionary x:TypeArguments="umafe:SearchSelectionMode, scg:List(x:Object)" />
+                        </usau:BackupSlot.BackupValues>
+                      </usau:BackupSlot>
+                    </umaf:ForEachFileFolderConnections.FilterSelectionBackup>
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                        <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                  </umaf:ForEachFileFolderConnections>
+                  <ui:LogMessage DisplayName="Log a message indicating successful completion" sap:VirtualizedContainerService.HintSize="522,164" sap2010:WorkflowViewState.IdRef="LogMessage_14" Level="Info" Message="[&quot;Successfully Completed Processing the Peer Companies Data&quot;]" />
+                </Sequence>
+              </TryCatch.Try>
+              <TryCatch.Catches>
+                <Catch x:TypeArguments="s:Exception" sap:VirtualizedContainerService.HintSize="642.6666666666666,23.333333333333332" sap2010:WorkflowViewState.IdRef="Catch`1_1">
+                  <sap:WorkflowViewStateService.ViewState>
+                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                      <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                      <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                    </scg:Dictionary>
+                  </sap:WorkflowViewStateService.ViewState>
+                  <ActivityAction x:TypeArguments="s:Exception">
+                    <ActivityAction.Argument>
+                      <DelegateInArgument x:TypeArguments="s:Exception" Name="exception" />
+                    </ActivityAction.Argument>
+                    <Sequence sap:VirtualizedContainerService.HintSize="636.6666666666666,1573.3333333333333" sap2010:WorkflowViewState.IdRef="Sequence_14">
+                      <sap:WorkflowViewStateService.ViewState>
+                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                        </scg:Dictionary>
+                      </sap:WorkflowViewStateService.ViewState>
+                      <ui:LogMessage DisplayName="Log error message during risk scoring creation" sap:VirtualizedContainerService.HintSize="450,176.66666666666666" sap2010:WorkflowViewState.IdRef="LogMessage_11" Level="Info" Message="[&quot;Exception Occurred is &quot;+exception.Message+&quot; and its Source is &quot;+exception.Source]" />
+                      <ui:LogMessage DisplayName="Log message indicating the process is retrying" sap:VirtualizedContainerService.HintSize="450,173" sap2010:WorkflowViewState.IdRef="LogMessage_12" Level="Info" Message="[&quot;Current Retry Count is: &quot;+intRetryCount.ToString]" />
+                      <Assign DisplayName="Increment the retry count" sap:VirtualizedContainerService.HintSize="450,114" sap2010:WorkflowViewState.IdRef="Assign_4">
+                        <Assign.To>
+                          <OutArgument x:TypeArguments="x:Int32">[intRetryCount]</OutArgument>
+                        </Assign.To>
+                        <Assign.Value>
+                          <InArgument x:TypeArguments="x:Int32">[intRetryCount+1]</InArgument>
+                        </Assign.Value>
+                      </Assign>
+                      <ui:LogMessage DisplayName="Log the retry count" sap:VirtualizedContainerService.HintSize="450,173" sap2010:WorkflowViewState.IdRef="LogMessage_13" Level="Info" Message="[&quot;Retrying the Process for = &quot;+intRetryCount.ToString]" />
+                      <If Condition="[intRetryCount = CInt(Config(&quot;RetryNumber&quot;))]" DisplayName="If RetryCount = 3, invoke screenshot process" sap:VirtualizedContainerService.HintSize="450,917" sap2010:WorkflowViewState.IdRef="If_4">
+                        <sap:WorkflowViewStateService.ViewState>
+                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                            <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                            <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                          </scg:Dictionary>
+                        </sap:WorkflowViewStateService.ViewState>
+                        <If.Then>
+                          <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="416,658" sap2010:WorkflowViewState.IdRef="Sequence_15">
+                            <sap:WorkflowViewStateService.ViewState>
+                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                              </scg:Dictionary>
+                            </sap:WorkflowViewStateService.ViewState>
+                            <umam:SendMailConnections ArgumentAttachmentPaths="{x:Null}" AttachmentList="{x:Null}" AttachmentPaths="{x:Null}" Attachments="{x:Null}" Bcc="{x:Null}" Cc="{x:Null}" ConnectionAccountName="{x:Null}" ContinueOnError="{x:Null}" Mailbox="{x:Null}" MailboxBackup="{x:Reference __ReferenceID6}" ReplyTo="{x:Null}" TextBody="{x:Null}" AttachmentInputMode="Existing" AuthScopesInvalid="False" Body="[Config(&quot;10K_ExceptionMailBody&quot;).Replace(&quot;{ProcessName}&quot;,&quot;COE33334_ERM_10K_PeerCompaniesComparisonWorkflow&quot;).Replace(&quot;{exception.Source}&quot;,exception.Message).Replace(&quot;{exception.Message}&quot;,exception.Message)]" ConnectionId="96e75136-ae3a-4958-a4a0-d26e2f151925" DisplayName="Send an email" sap:VirtualizedContainerService.HintSize="382,434" sap2010:WorkflowViewState.IdRef="SendMailConnections_1" Importance="Normal" InputType="HTML" SaveAsDraft="False" Subject="[Config(&quot;10K_ExceptionMailSubject&quot;).Replace(&quot;{ProcessName}&quot;,&quot;COE33334_ERM_10K_PeerCompaniesComparisonWorkflow&quot;).Replace(&quot;{exception.Message}&quot;,&quot; - Exception Occured&quot;)]" To="[strSEMailtoList.Split({&quot;,&quot;},StringSplitOptions.RemoveEmptyEntries)]" UseConnectionService="True" UseSharedMailbox="False">
+                              <umam:SendMailConnections.AttachmentsBackup>
+                                <usau:BackupSlot x:TypeArguments="umame:AttachmentInputMode" StoredValue="Existing">
+                                  <usau:BackupSlot.BackupValues>
+                                    <scg:Dictionary x:TypeArguments="umame:AttachmentInputMode, scg:List(x:Object)" />
+                                  </usau:BackupSlot.BackupValues>
+                                </usau:BackupSlot>
+                              </umam:SendMailConnections.AttachmentsBackup>
+                              <umam:SendMailConnections.InputTypeBackup>
+                                <usau:BackupSlot x:TypeArguments="umame:BodyInputType" StoredValue="HTML">
+                                  <usau:BackupSlot.BackupValues>
+                                    <scg:Dictionary x:TypeArguments="umame:BodyInputType, scg:List(x:Object)" />
+                                  </usau:BackupSlot.BackupValues>
+                                </usau:BackupSlot>
+                              </umam:SendMailConnections.InputTypeBackup>
+                              <umam:SendMailConnections.MailboxArg>
+                                <umamm:MailboxArgument SharedMailbox="{x:Null}" UseSharedMailbox="False">
+                                  <umamm:MailboxArgument.Backup>
+                                    <usau:BackupSlot x:TypeArguments="umame:MailboxSelectionMode" x:Name="__ReferenceID6" StoredValue="NoMailbox">
+                                      <usau:BackupSlot.BackupValues>
+                                        <scg:Dictionary x:TypeArguments="umame:MailboxSelectionMode, scg:List(x:Object)" />
+                                      </usau:BackupSlot.BackupValues>
+                                    </usau:BackupSlot>
+                                  </umamm:MailboxArgument.Backup>
+                                </umamm:MailboxArgument>
+                              </umam:SendMailConnections.MailboxArg>
+                            </umam:SendMailConnections>
+                            <ui:LogMessage DisplayName="Log message to send exception mail to support" sap:VirtualizedContainerService.HintSize="382,164" sap2010:WorkflowViewState.IdRef="LogMessage_18" Level="Info" Message="[&quot;send an Exception Mail to Support Team&quot;]" />
+                          </Sequence>
+                        </If.Then>
+                        <If.Else>
+                          <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="416,89" sap2010:WorkflowViewState.IdRef="Sequence_16">
+                            <sap:WorkflowViewStateService.ViewState>
+                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                              </scg:Dictionary>
+                            </sap:WorkflowViewStateService.ViewState>
+                          </Sequence>
+                        </If.Else>
+                      </If>
+                      <Rethrow DisplayName="Rethrow the current exception" sap:VirtualizedContainerService.HintSize="450,48" sap2010:WorkflowViewState.IdRef="Rethrow_1" />
+                    </Sequence>
+                  </ActivityAction>
+                </Catch>
+              </TryCatch.Catches>
+            </TryCatch>
+          </Sequence>
+        </ActivityAction>
+      </ui:RetryScope.ActivityBody>
+      <ui:RetryScope.Condition>
+        <ActivityFunc x:TypeArguments="x:Boolean" />
+      </ui:RetryScope.Condition>
+    </ui:RetryScope>
+  </Sequence>
+</Activity>

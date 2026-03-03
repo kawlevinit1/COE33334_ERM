@@ -1,0 +1,770 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="C_Suite_Follow_Up" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:isactr="http://schemas.uipath.com/workflow/integration-service-activities/isactr" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:s="clr-namespace:System;assembly=System.Private.CoreLib" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:sc="clr-namespace:System.ComponentModel;assembly=System.ComponentModel.TypeConverter" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:sd="clr-namespace:System.Data;assembly=System.Data.Common" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:uiascb="clr-namespace:UiPath.IntegrationService.Activities.SWEntities.CA2182153B3_COE33334ERmMasterTracker.Bundle;assembly=CA2182153B3_COE33334.zABlZ8YbiG1PkjPQ2URxIW3" xmlns:uiascb1="clr-namespace:UiPath.IntegrationService.Activities.SWEntities.CFA9CD37EF3_COE33334ERmMasterTracker.Bundle;assembly=CFA9CD37EF3_COE33334.T5XzG4SeKyO1voBum281kif" xmlns:umam="clr-namespace:UiPath.MicrosoftOffice365.Activities.Mail;assembly=UiPath.MicrosoftOffice365.Activities" xmlns:umame="clr-namespace:UiPath.MicrosoftOffice365.Activities.Mail.Enums;assembly=UiPath.MicrosoftOffice365.Activities" xmlns:umamm="clr-namespace:UiPath.MicrosoftOffice365.Activities.Mail.Models;assembly=UiPath.MicrosoftOffice365.Activities" xmlns:usau="clr-namespace:UiPath.Shared.Activities.Utils;assembly=UiPath.MicrosoftOffice365.Activities" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <x:Members>
+    <x:Property Name="in_Config" Type="InArgument(scg:Dictionary(x:String, x:String))" />
+  </x:Members>
+  <VisualBasic.Settings>
+    <x:Null />
+  </VisualBasic.Settings>
+  <sap2010:WorkflowViewState.IdRef>C_Suite_Follow_Up_1</sap2010:WorkflowViewState.IdRef>
+  <TextExpression.NamespacesForImplementation>
+    <sco:Collection x:TypeArguments="x:String">
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>Microsoft.VisualBasic.Activities</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Net.Mail</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>System.Windows.Markup</x:String>
+      <x:String>GlobalVariablesNamespace</x:String>
+      <x:String>GlobalConstantsNamespace</x:String>
+      <x:String>System.Linq.Expressions</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+      <x:String>System.Activities.Runtime.Collections</x:String>
+      <x:String>UiPath.IntegrationService.Activities.Runtime.Models.FilterBuilder</x:String>
+      <x:String>UiPath.IntegrationService.Activities.Runtime.Models</x:String>
+      <x:String>System.ComponentModel</x:String>
+      <x:String>UiPath.IntegrationService.Activities.Runtime.Helpers.TypeDetailsCustomization</x:String>
+      <x:String>UiPath.IntegrationService.Activities.Runtime.Activities</x:String>
+      <x:String>UiPath.Platform.Activities</x:String>
+      <x:String>UiPath.IntegrationService.Activities.SWEntities.CFA9CD37EF3_COE33334ERmMasterTracker.Bundle</x:String>
+      <x:String>UiPath.IntegrationService.Activities.SWEntities.CFA9CD37EF3_COE33334ERmMasterTracker.Bundle</x:String>
+      <x:String>System.Reflection</x:String>
+      <x:String>UiPath.Mail</x:String>
+      <x:String>UiPath.Mail.Activities.Enums</x:String>
+      <x:String>UiPath.Shared.Activities.Utils</x:String>
+      <x:String>UiPath.Mail.Outlook.Activities</x:String>
+      <x:String>UiPath.Shared.Activities</x:String>
+      <x:String>UiPath.Mail.Activities</x:String>
+      <x:String>System.Xml.Serialization</x:String>
+      <x:String>UiPath.IntegrationService.Activities.SWEntities.CA2182153B3_COE33334ERmMasterTracker.Bundle</x:String>
+      <x:String>System.Numerics</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Models</x:String>
+      <x:String>UiPath.Shared.Services.Graph.Mail.Models</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Activities.Mail.Models</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Activities.Mail.Enums</x:String>
+      <x:String>UiPath.Platform.ResourceHandling</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Activities.Mail</x:String>
+      <x:String>UiPath.Shared.Activities.ConnectionService.Contracts</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Activities</x:String>
+      <x:String>System.Globalization</x:String>
+    </sco:Collection>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <sco:Collection x:TypeArguments="AssemblyReference">
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>mscorlib</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System.Data.Common</AssemblyReference>
+      <AssemblyReference>System.Data.DataSetExtensions</AssemblyReference>
+      <AssemblyReference>System.Drawing</AssemblyReference>
+      <AssemblyReference>System.Drawing.Common</AssemblyReference>
+      <AssemblyReference>System.Drawing.Primitives</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.Net.Mail</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>System.Memory.Data</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities.Design</AssemblyReference>
+      <AssemblyReference>System.Console</AssemblyReference>
+      <AssemblyReference>System.Security.Permissions</AssemblyReference>
+      <AssemblyReference>System.Configuration.ConfigurationManager</AssemblyReference>
+      <AssemblyReference>System.ComponentModel</AssemblyReference>
+      <AssemblyReference>System.Memory</AssemblyReference>
+      <AssemblyReference>System.Private.Uri</AssemblyReference>
+      <AssemblyReference>System.Linq.Expressions</AssemblyReference>
+      <AssemblyReference>System.Private.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
+      <AssemblyReference>UiPath.IntegrationService.Activities.Runtime</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.EventBasedAsync</AssemblyReference>
+      <AssemblyReference>PresentationFramework</AssemblyReference>
+      <AssemblyReference>WindowsBase</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.Primitives</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+      <AssemblyReference>CFA9CD37EF3_COE33334.T5XzG4SeKyO1voBum281kif</AssemblyReference>
+      <AssemblyReference>System.Reflection.DispatchProxy</AssemblyReference>
+      <AssemblyReference>System.Reflection.TypeExtensions</AssemblyReference>
+      <AssemblyReference>System.Reflection.Metadata</AssemblyReference>
+      <AssemblyReference>System.Collections.NonGeneric</AssemblyReference>
+      <AssemblyReference>System.Collections</AssemblyReference>
+      <AssemblyReference>System.Linq.Async</AssemblyReference>
+      <AssemblyReference>UiPath.Mail.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Mail</AssemblyReference>
+      <AssemblyReference>UiPath.MicrosoftOffice365.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.DataService.Activities.Core</AssemblyReference>
+      <AssemblyReference>UiPath.Web.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationCore</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Testing.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Mail.Activities.Design</AssemblyReference>
+      <AssemblyReference>System.CodeDom</AssemblyReference>
+      <AssemblyReference>Microsoft.VisualBasic.Forms</AssemblyReference>
+      <AssemblyReference>Microsoft.VisualBasic.Core</AssemblyReference>
+      <AssemblyReference>System.Private.Xml</AssemblyReference>
+      <AssemblyReference>System.Data.SqlClient</AssemblyReference>
+      <AssemblyReference>CA2182153B3_COE33334.zABlZ8YbiG1PkjPQ2URxIW3</AssemblyReference>
+      <AssemblyReference>System.Linq.Async.Queryable</AssemblyReference>
+      <AssemblyReference>System.Linq.Parallel</AssemblyReference>
+      <AssemblyReference>System.Collections.Immutable</AssemblyReference>
+      <AssemblyReference>System.Linq.Queryable</AssemblyReference>
+      <AssemblyReference>System.Runtime.Numerics</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities.ViewModels</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities.Design</AssemblyReference>
+      <AssemblyReference>UiPath.MicrosoftOffice365</AssemblyReference>
+    </sco:Collection>
+  </TextExpression.ReferencesForImplementation>
+  <Sequence sap2010:Annotation.AnnotationText="This is the workflow which Read all the records of the Entity and checks if the Survey sent to the C-Suite and Response Captured or Not,&#xA;And then according to that sends he Follow Up Email to the SME for Response Reminder.&#xA;There are two Follow-Up Emails and then Escalation Email." DisplayName="C_Suite_Follow_Up" sap:VirtualizedContainerService.HintSize="817.9999999999999,2890" sap2010:WorkflowViewState.IdRef="Sequence_1">
+    <Sequence.Variables>
+      <Variable x:TypeArguments="s:DateTime" Name="Survey_Sent_Date" />
+      <Variable x:TypeArguments="s:DateTime" Name="First_Follow_Up" />
+      <Variable x:TypeArguments="s:DateTime" Name="Second_Follow_Up" />
+      <Variable x:TypeArguments="s:DateTime" Name="Escalation_Date" />
+      <Variable x:TypeArguments="sd:DataTable" Name="dt_EscalationMailData" />
+      <Variable x:TypeArguments="uiascb:COE33334ERmMasterTracker[]" Name="EntityRecords" />
+      <Variable x:TypeArguments="x:String" Name="strHTMLBodyescalation" />
+      <Variable x:TypeArguments="x:Int32" Name="index">
+        <sap:WorkflowViewStateService.ViewState>
+          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+            <x:String x:Key="SourceIdRef">ForEach`1_1</x:String>
+            <x:String x:Key="SourcePropertyName">CurrentIndex</x:String>
+          </scg:Dictionary>
+        </sap:WorkflowViewStateService.ViewState>
+      </Variable>
+      <Variable x:TypeArguments="x:String" Name="strConversationalActionUrl" />
+    </Sequence.Variables>
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+        <x:Boolean x:Key="IsAnnotationDocked">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <ui:LogMessage DisplayName="Process Started" sap:VirtualizedContainerService.HintSize="768,57.333333333333336" sap2010:WorkflowViewState.IdRef="LogMessage_1" Level="Info" Message="[&quot;Component Started: C-Suite Follow Up&quot;]">
+      <sap:WorkflowViewStateService.ViewState>
+        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+          <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+          <x:Boolean x:Key="IsPinned">False</x:Boolean>
+        </scg:Dictionary>
+      </sap:WorkflowViewStateService.ViewState>
+    </ui:LogMessage>
+    <TryCatch DisplayName="Query records, send follow-up emails, and escalate" sap:VirtualizedContainerService.HintSize="768,2700" sap2010:WorkflowViewState.IdRef="TryCatch_1">
+      <TryCatch.Try>
+        <Sequence sap:VirtualizedContainerService.HintSize="729.3333333333334,2428.6666666666665" sap2010:WorkflowViewState.IdRef="Sequence_3">
+          <sap:WorkflowViewStateService.ViewState>
+            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+            </scg:Dictionary>
+          </sap:WorkflowViewStateService.ViewState>
+          <ui:BuildDataTable DataTable="[dt_EscalationMailData]" DisplayName="Build Data Table" sap:VirtualizedContainerService.HintSize="695.3333333333334,57.333333333333336" sap2010:WorkflowViewState.IdRef="BuildDataTable_1" TableInfo="&lt;NewDataSet&gt;&#xA;  &lt;xs:schema id=&quot;NewDataSet&quot; xmlns=&quot;&quot; xmlns:xs=&quot;http://www.w3.org/2001/XMLSchema&quot; xmlns:msdata=&quot;urn:schemas-microsoft-com:xml-msdata&quot;&gt;&#xA;    &lt;xs:element name=&quot;NewDataSet&quot; msdata:IsDataSet=&quot;true&quot; msdata:MainDataTable=&quot;TableName&quot; msdata:UseCurrentLocale=&quot;true&quot;&gt;&#xA;      &lt;xs:complexType&gt;&#xA;        &lt;xs:choice minOccurs=&quot;0&quot; maxOccurs=&quot;unbounded&quot;&gt;&#xA;          &lt;xs:element name=&quot;TableName&quot;&gt;&#xA;            &lt;xs:complexType&gt;&#xA;              &lt;xs:sequence&gt;&#xA;                &lt;xs:element name=&quot;Risk_x0020_Owner&quot; msdata:Caption=&quot;&quot; minOccurs=&quot;0&quot;&gt;&#xA;                  &lt;xs:simpleType&gt;&#xA;                    &lt;xs:restriction base=&quot;xs:string&quot;&gt;&#xA;                      &lt;xs:maxLength value=&quot;100&quot; /&gt;&#xA;                    &lt;/xs:restriction&gt;&#xA;                  &lt;/xs:simpleType&gt;&#xA;                &lt;/xs:element&gt;&#xA;                &lt;xs:element name=&quot;First_x0020_Follow_x0020_Up_x0020_Date&quot; msdata:Caption=&quot;&quot; type=&quot;xs:string&quot; minOccurs=&quot;0&quot; /&gt;&#xA;                &lt;xs:element name=&quot;Second_x0020_Follow_x0020_Up_x0020_Date&quot; msdata:Caption=&quot;&quot; type=&quot;xs:string&quot; minOccurs=&quot;0&quot; /&gt;&#xA;              &lt;/xs:sequence&gt;&#xA;            &lt;/xs:complexType&gt;&#xA;          &lt;/xs:element&gt;&#xA;        &lt;/xs:choice&gt;&#xA;      &lt;/xs:complexType&gt;&#xA;    &lt;/xs:element&gt;&#xA;  &lt;/xs:schema&gt;&#xA;&lt;/NewDataSet&gt;">
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                <x:Boolean x:Key="IsPinned">False</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+          </ui:BuildDataTable>
+          <isactr:ConnectorActivity Configuration="H4sIAAAAAAAACsVW224bNxD9FYJPNqBsdYkBw4AfLEVJ1DqxbMkx2iYouLsjLSMuuSW5sjeCgXxG+3v5kg65XF0i23VfGuvBS85wOOfMGZIr+pqDSM1AScu4BE1PVnQCTCcZiwXURnry+6cWfcvMteQzDum0KgAnrS6hRUeyKO3ab0XfsxzoCTWWaUtb9BU3hWBVmJ0seOEmwSSaF5YriZNvQRSGVKokBs3EZkBmXBtLPlL5kRINidKpiXCd29jH1lzO6zh8jiFWdKwMD+Em6C9Tpit636rRnauEBeNlCWho0Qs5YHLJNijMO7CZSsdMY6bW8eAM9601IJ66rEGmYetdXEpbcrZt3kHozKYBQrgkrHElOAOaxMxASpQM4DFnYgpIPNvO/9vXv/wW/erb179JoVUB2lYRmWbcBH8lRUVMWRR+r75SApgkSyZKMORg6lCS10wYOHTLgKQwY6WwtQfBMM5li+S4jvA/s+yx+O8HKe5XxO+1x7BDJNGRqNkWh05Tt0xaYhUxbr0GlA4skdSmGLFnMSzOmHGuMRDjhjhijh+ehnhYCRfcgIDEYpChtNxWxCJjhMmUSIDUR8jYEmpXFydhBbcY5ovn50cLWfCc73fmVO035iRI0HgoObvjeZkTWeYxShaJbjjcsKpK6yugEO66cT2/jWY3Eg3SnGmVk44jrdNutx/RJpp+NG1wVzBpMMo5IhV7/A0bMxGNfYfLgwv/xcQh2aU1hcJmNZuCOVE1rNZC3HDriarlp5c8gdD9zyC2t8UdlxbmCG+LvCdo+ndabjPQ+81608zuNelgeHmOCNwFQ5BSDcaR9kBt/2tKeENdlPbBu+hnbv8YXAx7+PdyeJW/YwaXTTVLFjURO6k/5biDZpPzNR8zm0UjR632+U5Cic4Sy5coTDDR5MafFu5zcNbtHHc7R71+79G8on4pUwHRY3a8kclDcaIvZ33x2/GvMX/TGS8+jy+711d3o5tei3wA7ag+7URt98Pl2GKlhlMJpdVMtMi4jAVPfoFqqhYgT2UpnI6v4E+Uk6UnM3d7uLEplDTQtM73haqr4CuFxNfH9abL8JHRBNgy3X9CEW6/LgYqLzAgPkE27wx8UsgE1nXHEq9oAIXbeli4K75kJJ7OSiMOnC45xslehH8ps3jT+tqga6hOFcr4BvD9wxN3OmBHNXDOOWLH7BxCPMIhbVYFvXhdNjfBVejdg/dwe+iSYUkGSI5alMUH35Z1v9Xzfa1uMZuRhTzMjzXP8eTC1J2A6SilKOsxFpzNYRtqtxu1X8RgWdRtd4863fZx1NnGHnJ7hXDx0o9rVGvrdqSXR9GxQxx/RtOzO6F2f4bf90TiM9Laou5gR/lwilOue3Dw0xOBzpmcl0iCO4jdaYGP0b4GtsCzYpChzREb9DmFO9sXKln4d+v9P34mayLiCgAA" ConnectionId="15c8dd21-785e-4ea9-aeaa-0ca2182153b3" DisplayName="Query Entity Records (New)" sap:VirtualizedContainerService.HintSize="695.3333333333334,57.333333333333336" sap2010:WorkflowViewState.IdRef="ConnectorActivity_1" UiPathActivityTypeId="cd178e84-c8b5-3955-a5ac-f4da3e19f55c">
+            <isactr:ConnectorActivity.FieldObjects>
+              <isactr:FieldObject Name="Jit_COE33334ERmMasterTracker" Type="FieldArgument">
+                <isactr:FieldObject.Value>
+                  <OutArgument x:TypeArguments="uiascb:COE33334ERmMasterTracker[]">[EntityRecords]</OutArgument>
+                </isactr:FieldObject.Value>
+              </isactr:FieldObject>
+              <isactr:FieldObject Name="start" Type="FieldArgument">
+                <isactr:FieldObject.Value>
+                  <InArgument x:TypeArguments="x:String" />
+                </isactr:FieldObject.Value>
+              </isactr:FieldObject>
+              <isactr:FieldObject Name="idDescending" Type="FieldArgument" />
+              <isactr:FieldObject Name="fieldName" Type="FieldArgument">
+                <isactr:FieldObject.Value>
+                  <InArgument x:TypeArguments="x:String" />
+                </isactr:FieldObject.Value>
+              </isactr:FieldObject>
+              <isactr:FieldObject Name="limit" Type="FieldArgument">
+                <isactr:FieldObject.Value>
+                  <InArgument x:TypeArguments="x:String" />
+                </isactr:FieldObject.Value>
+              </isactr:FieldObject>
+            </isactr:ConnectorActivity.FieldObjects>
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                <x:Boolean x:Key="IsPinned">False</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+          </isactr:ConnectorActivity>
+          <ui:ForEach x:TypeArguments="uiascb:COE33334ERmMasterTracker" CurrentIndex="[index]" DisplayName="For Each CurrentEntityRecord" sap:VirtualizedContainerService.HintSize="695.3333333333334,1194" sap2010:WorkflowViewState.IdRef="ForEach`1_1" Values="[EntityRecords]">
+            <ui:ForEach.Body>
+              <ActivityAction x:TypeArguments="uiascb:COE33334ERmMasterTracker">
+                <ActivityAction.Argument>
+                  <DelegateInArgument x:TypeArguments="uiascb:COE33334ERmMasterTracker" Name="CurrentEntityRecord" />
+                </ActivityAction.Argument>
+                <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="661.3333333333334,1046" sap2010:WorkflowViewState.IdRef="Sequence_2">
+                  <sap:WorkflowViewStateService.ViewState>
+                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                    </scg:Dictionary>
+                  </sap:WorkflowViewStateService.ViewState>
+                  <If Condition="[CurrentEntityRecord.SurveySentCSuites = &quot;Yes&quot; AndAlso CurrentEntityRecord.ResponseCapturedCSuites = &quot;&quot;]" DisplayName="Checking If Survey Sent is Yes and Response Captured is Empty" sap:VirtualizedContainerService.HintSize="627.3333333333334,986" sap2010:WorkflowViewState.IdRef="If_1">
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                        <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                    <If.Then>
+                      <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="593.3333333333334,596" sap2010:WorkflowViewState.IdRef="Sequence_4">
+                        <sap:WorkflowViewStateService.ViewState>
+                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                            <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                            <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                          </scg:Dictionary>
+                        </sap:WorkflowViewStateService.ViewState>
+                        <Sequence DisplayName="Date Initialization" sap:VirtualizedContainerService.HintSize="559.3333333333334,57.333333333333336" sap2010:WorkflowViewState.IdRef="Sequence_7">
+                          <sap:WorkflowViewStateService.ViewState>
+                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                              <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                              <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                            </scg:Dictionary>
+                          </sap:WorkflowViewStateService.ViewState>
+                          <ui:LogMessage DisplayName="Log the start of follow up date creation" sap:VirtualizedContainerService.HintSize="434,57.333333333333336" sap2010:WorkflowViewState.IdRef="LogMessage_3" Level="Info" Message="[&quot;Follow Up Date creation Started&quot;]">
+                            <sap:WorkflowViewStateService.ViewState>
+                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                              </scg:Dictionary>
+                            </sap:WorkflowViewStateService.ViewState>
+                          </ui:LogMessage>
+                          <ui:CommentOut DisplayName="Excel logic Comment Out" sap:VirtualizedContainerService.HintSize="434,57.333333333333336" sap2010:WorkflowViewState.IdRef="CommentOut_2">
+                            <ui:CommentOut.Body>
+                              <Sequence DisplayName="Ignored Activities" sap:VirtualizedContainerService.HintSize="468,168" sap2010:WorkflowViewState.IdRef="Sequence_8">
+                                <sap:WorkflowViewStateService.ViewState>
+                                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                  </scg:Dictionary>
+                                </sap:WorkflowViewStateService.ViewState>
+                                <Assign DisplayName="Survey Sent Date" sap:VirtualizedContainerService.HintSize="434,108" sap2010:WorkflowViewState.IdRef="Assign_5">
+                                  <Assign.To>
+                                    <OutArgument x:TypeArguments="s:DateTime">[Survey_Sent_Date]</OutArgument>
+                                  </Assign.To>
+                                  <Assign.Value>
+                                    <InArgument x:TypeArguments="s:DateTime">[Convert.ToDateTime(dt_reportData.Rows(0)("Survey Sent Date"))]</InArgument>
+                                  </Assign.Value>
+                                </Assign>
+                              </Sequence>
+                            </ui:CommentOut.Body>
+                            <sap:WorkflowViewStateService.ViewState>
+                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                              </scg:Dictionary>
+                            </sap:WorkflowViewStateService.ViewState>
+                          </ui:CommentOut>
+                          <Assign DisplayName="Survey Sent Date" sap:VirtualizedContainerService.HintSize="434,117.33333333333333" sap2010:WorkflowViewState.IdRef="Assign_1">
+                            <Assign.To>
+                              <OutArgument x:TypeArguments="s:DateTime">[Survey_Sent_Date]</OutArgument>
+                            </Assign.To>
+                            <Assign.Value>
+                              <InArgument x:TypeArguments="s:DateTime">[Convert.ToDateTime(CurrentEntityRecord.SurveySentDateCSuite)]</InArgument>
+                            </Assign.Value>
+                            <sap:WorkflowViewStateService.ViewState>
+                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                              </scg:Dictionary>
+                            </sap:WorkflowViewStateService.ViewState>
+                          </Assign>
+                          <Assign DisplayName="First Follow Up" sap:VirtualizedContainerService.HintSize="434,118" sap2010:WorkflowViewState.IdRef="Assign_2">
+                            <Assign.To>
+                              <OutArgument x:TypeArguments="s:DateTime">[First_Follow_Up]</OutArgument>
+                            </Assign.To>
+                            <Assign.Value>
+                              <InArgument x:TypeArguments="s:DateTime" xml:space="preserve">[Enumerable.Range(1, 7) _
+                           .Select(Function(i) Survey_Sent_Date.AddDays(i)) _
+                           .Where(Function(d) Not ({System.DayOfWeek.Saturday, System.DayOfWeek.Sunday}).Contains(d.DayOfWeek)) _
+                           .Take(4) _
+                           .Last()]</InArgument>
+                            </Assign.Value>
+                            <sap:WorkflowViewStateService.ViewState>
+                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                              </scg:Dictionary>
+                            </sap:WorkflowViewStateService.ViewState>
+                          </Assign>
+                          <Assign DisplayName="Second Follow Up" sap:VirtualizedContainerService.HintSize="434,57.333333333333336" sap2010:WorkflowViewState.IdRef="Assign_3">
+                            <Assign.To>
+                              <OutArgument x:TypeArguments="s:DateTime">[Second_Follow_Up]</OutArgument>
+                            </Assign.To>
+                            <Assign.Value>
+                              <InArgument x:TypeArguments="s:DateTime" xml:space="preserve">[Enumerable.Range(1, 7) _
+                            .Select(Function(i) First_Follow_Up.AddDays(i)) _
+                            .Where(Function(d) Not ({System.DayOfWeek.Saturday, System.DayOfWeek.Sunday}).Contains(d.DayOfWeek)) _
+                            .Take(4) _
+                            .Last()]</InArgument>
+                            </Assign.Value>
+                            <sap:WorkflowViewStateService.ViewState>
+                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                              </scg:Dictionary>
+                            </sap:WorkflowViewStateService.ViewState>
+                          </Assign>
+                          <Assign DisplayName="Escalation Date" sap:VirtualizedContainerService.HintSize="434,57.333333333333336" sap2010:WorkflowViewState.IdRef="Assign_4">
+                            <Assign.To>
+                              <OutArgument x:TypeArguments="s:DateTime">[Escalation_Date]</OutArgument>
+                            </Assign.To>
+                            <Assign.Value>
+                              <InArgument x:TypeArguments="s:DateTime">[Survey_Sent_Date.AddDays(14)]</InArgument>
+                            </Assign.Value>
+                            <sap:WorkflowViewStateService.ViewState>
+                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                              </scg:Dictionary>
+                            </sap:WorkflowViewStateService.ViewState>
+                          </Assign>
+                          <ui:LogMessage DisplayName="Log a message indicating follow up date creation ended" sap:VirtualizedContainerService.HintSize="434,48" sap2010:WorkflowViewState.IdRef="LogMessage_4" Level="Info" Message="[&quot;Follow Up Date Creation ended&quot;]">
+                            <sap:WorkflowViewStateService.ViewState>
+                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                              </scg:Dictionary>
+                            </sap:WorkflowViewStateService.ViewState>
+                          </ui:LogMessage>
+                        </Sequence>
+                        <ui:GetRobotAsset TimeoutMS="{x:Null}" AssetName="ERM_RI_Conversational_Agent_App" CacheStrategy="None" DisplayName="Get the value of the specified robot asset" FolderPath="New_Finance/Finance &amp; Accounting/COE-33334_ERM" sap:VirtualizedContainerService.HintSize="559.3333333333334,57.333333333333336" sap2010:WorkflowViewState.IdRef="GetRobotAsset_1">
+                          <ui:GetRobotAsset.Value>
+                            <OutArgument x:TypeArguments="x:String">[strConversationalActionUrl]</OutArgument>
+                          </ui:GetRobotAsset.Value>
+                          <sap:WorkflowViewStateService.ViewState>
+                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                              <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                              <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                            </scg:Dictionary>
+                          </sap:WorkflowViewStateService.ViewState>
+                        </ui:GetRobotAsset>
+                        <ui:IfElseIfV2 Condition="[Now.Date.ToShortDateString = First_Follow_Up.ToShortDateString]" DisplayName="Check dates, send follow-up emails, and update records" sap:VirtualizedContainerService.HintSize="559.3333333333334,421.3333333333333" sap2010:WorkflowViewState.IdRef="IfElseIfV2_1">
+                          <ui:IfElseIfV2.Else>
+                            <Sequence DisplayName="Else No date matched" sap:VirtualizedContainerService.HintSize="525.3333333333334,25.333333333333332" sap2010:WorkflowViewState.IdRef="Sequence_12">
+                              <sap:WorkflowViewStateService.ViewState>
+                                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                  <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                  <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                </scg:Dictionary>
+                              </sap:WorkflowViewStateService.ViewState>
+                              <ui:LogMessage DisplayName="Log message when no date matches the follow-up schedule" sap:VirtualizedContainerService.HintSize="382,48" sap2010:WorkflowViewState.IdRef="LogMessage_6" Level="Info" Message="[&quot;No date matched for Follow-Up Schedule.&quot;]">
+                                <sap:WorkflowViewStateService.ViewState>
+                                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                    <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                    <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                  </scg:Dictionary>
+                                </sap:WorkflowViewStateService.ViewState>
+                              </ui:LogMessage>
+                            </Sequence>
+                          </ui:IfElseIfV2.Else>
+                          <ui:IfElseIfV2.ElseIfs>
+                            <sc:BindingList x:TypeArguments="ui:IfElseIfBlock" AllowEdit="True" AllowNew="True" AllowRemove="True" RaiseListChangedEvents="True">
+                              <ui:IfElseIfBlock BlockType="ElseIf" Condition="[Now.Date.ToShortDateString = Second_Follow_Up.ToShortDateString]" DisplayName="If else if block" sap2010:WorkflowViewState.IdRef="IfElseIfBlock_3">
+                                <ui:IfElseIfBlock.Then>
+                                  <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="525.3333333333334,25.333333333333332" sap2010:WorkflowViewState.IdRef="Sequence_10">
+                                    <sap:WorkflowViewStateService.ViewState>
+                                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                        <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                        <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                      </scg:Dictionary>
+                                    </sap:WorkflowViewStateService.ViewState>
+                                    <ui:LogMessage DisplayName="Log a message about the second follow-up date" sap:VirtualizedContainerService.HintSize="382,57.333333333333336" sap2010:WorkflowViewState.IdRef="LogMessage_11" Level="Info" Message="[&quot;Today is Second Follow-Up Date. Hence, Sending Email.&quot;]">
+                                      <sap:WorkflowViewStateService.ViewState>
+                                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                          <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                          <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                        </scg:Dictionary>
+                                      </sap:WorkflowViewStateService.ViewState>
+                                    </ui:LogMessage>
+                                    <ui:RetryScope DisplayName="Send email with risk identification report" sap:VirtualizedContainerService.HintSize="382,57.333333333333336" sap2010:WorkflowViewState.IdRef="RetryScope_3">
+                                      <ui:RetryScope.ActivityBody>
+                                        <ActivityAction>
+                                          <Sequence DisplayName="Action" sap:VirtualizedContainerService.HintSize="416,496" sap2010:WorkflowViewState.IdRef="Sequence_25">
+                                            <sap:WorkflowViewStateService.ViewState>
+                                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                              </scg:Dictionary>
+                                            </sap:WorkflowViewStateService.ViewState>
+                                            <umam:SendMailConnections ArgumentAttachmentPaths="{x:Null}" AttachmentList="{x:Null}" AttachmentPaths="{x:Null}" Attachments="{x:Null}" Bcc="{x:Null}" Cc="{x:Null}" ConnectionAccountName="{x:Null}" ContinueOnError="{x:Null}" Mailbox="{x:Null}" MailboxBackup="{x:Reference __ReferenceID1}" ReplyTo="{x:Null}" TextBody="{x:Null}" AttachmentInputMode="Existing" AuthScopesInvalid="False" Body="[in_Config(&quot;CSuiteFollowUpMailBody&quot;).ToString.Replace(&quot;{username}&quot;,CurrentEntityRecord.RiskOwner.Split(&quot;@&quot;c)(0).Split(&quot;.&quot;c)(0)).Replace(&quot;{Count}&quot;,&quot;Second&quot;).Replace(&quot;{ActionUrl}&quot;,strConversationalActionUrl)]" ConnectionId="d256b607-f9e5-4763-9a10-922b0e800911" DisplayName="Send email with risk identification report" sap:VirtualizedContainerService.HintSize="382,436" sap2010:WorkflowViewState.IdRef="SendMailConnections_2" Importance="Normal" InputType="HTML" SaveAsDraft="False" Subject="[in_Config(&quot;CSuiteFollowUpMailSubject&quot;).ToString+&quot;Conversational Agent&quot;]" To="[New List(Of String) From {CurrentEntityRecord.Email}]" UseConnectionService="True" UseSharedMailbox="False">
+                                              <umam:SendMailConnections.AttachmentsBackup>
+                                                <usau:BackupSlot x:TypeArguments="umame:AttachmentInputMode" StoredValue="Existing">
+                                                  <usau:BackupSlot.BackupValues>
+                                                    <scg:Dictionary x:TypeArguments="umame:AttachmentInputMode, scg:List(x:Object)" />
+                                                  </usau:BackupSlot.BackupValues>
+                                                </usau:BackupSlot>
+                                              </umam:SendMailConnections.AttachmentsBackup>
+                                              <umam:SendMailConnections.InputTypeBackup>
+                                                <usau:BackupSlot x:TypeArguments="umame:BodyInputType" StoredValue="HTML">
+                                                  <usau:BackupSlot.BackupValues>
+                                                    <scg:Dictionary x:TypeArguments="umame:BodyInputType, scg:List(x:Object)" />
+                                                  </usau:BackupSlot.BackupValues>
+                                                </usau:BackupSlot>
+                                              </umam:SendMailConnections.InputTypeBackup>
+                                              <umam:SendMailConnections.MailboxArg>
+                                                <umamm:MailboxArgument SharedMailbox="{x:Null}" UseSharedMailbox="False">
+                                                  <umamm:MailboxArgument.Backup>
+                                                    <usau:BackupSlot x:TypeArguments="umame:MailboxSelectionMode" x:Name="__ReferenceID1" StoredValue="NoMailbox">
+                                                      <usau:BackupSlot.BackupValues>
+                                                        <scg:Dictionary x:TypeArguments="umame:MailboxSelectionMode, scg:List(x:Object)" />
+                                                      </usau:BackupSlot.BackupValues>
+                                                    </usau:BackupSlot>
+                                                  </umamm:MailboxArgument.Backup>
+                                                </umamm:MailboxArgument>
+                                              </umam:SendMailConnections.MailboxArg>
+                                            </umam:SendMailConnections>
+                                          </Sequence>
+                                        </ActivityAction>
+                                      </ui:RetryScope.ActivityBody>
+                                      <ui:RetryScope.Condition>
+                                        <ActivityFunc x:TypeArguments="x:Boolean" />
+                                      </ui:RetryScope.Condition>
+                                      <sap:WorkflowViewStateService.ViewState>
+                                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                          <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                          <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                        </scg:Dictionary>
+                                      </sap:WorkflowViewStateService.ViewState>
+                                    </ui:RetryScope>
+                                    <isactr:ConnectorActivity Configuration="H4sIAAAAAAAACuVY33PaOBD+VzR+SmcITUgyl2YmD8GBHtekMAF6vbnpZBR7E3TYkk+SSSmT//1Wlg0u/kHbmKdLHgBptfvt960leVdOn0HgK1dwTRkH6VysnDFQ6c3oQwB20rn4+0vL+YPpAY9inYwZs480BOfCjN+7w94J/p327sJbqjTIiaTeHL21nGumooAuU+M6Q1CeZJFmgtcYEmYwEPHwD3gaV02WkfE7ZSOqZ+0B1/AkqfExBrlgHrSvPM0WTDNQ7fGfPa7tV7d/9c69Pvmt1z+pBN/uxtwPoF013yJlXtqTs8/f3p+O4cNyeLwQ3TjsnB/P2WOLfAKpENjlcfvI/OPyONCxhEsOsZY0aJFR/BAw7wMsJ2IO/JLHQYAp3sG/MSjtXDzSQIH9zSSgBlrG+DsR5EZ4SdpWkGFCTyIXOhgoHEplM0teWs7vVE05e2TgGwJV5mojsBF9LTHzy4S8T/K9793d3tdrOZkBqbEng+uNkEpLxp+sC/aEq1fOSCiWehpJFlK5dF6KLHTRF65M03QGBvI2M6ZGEj5uQc+EP6ISk0EgGS3rhHshZUEh52x0G+odqEhwBVWCdIVvIG+8K48GaZFyXQyznibpfLMBh/yaatgVlgw5Se1eHf4rcsxp8IkGzE+MXAnWuAAiNSUbW5Izbh5J5mF82/shMJn9AS54s1duykUqQsrsm1Krz6TSfREE4nkalRZoYkGsCZlGTVVpIXApA2XBG0s9Cx7LBSzdcczKAGxCJ2ZkbfdL4VvOkLuUL2i6CVfCKavQAhZr9FoeMnuXRuaA8m2GqhA+syOZIdlYvhoDU/Phs7mRFKLiDMmmmggz9oRZbcmMowrdk7CpaVp/h3F04B4m5m/2g6VM9AogDW1IORC3ABo/zMM1YSG4ajcv6RKSrUF6klX7QcY43uxA4Q7wM9jsKmKW7QneDWavdLaF1dRTBs0u2Oxle6qq73FV1VYlqOYrrHyjqUVV2HP2xNU2tF1sFXE1T1d6EJh6301UdiLYMt8HRRs4u8jJY2mIljF4gvu19xRr0vxFpRi69KZSGr6pq4pl9CqKpFjgS1AhtiU8N99MwMqLe3YXau6uvl3sxetHrqoavHhs4parmgvaqJY7jovtuK+8dubC/4XtnkK4dPDXfGO3aBjr0lbCfrpF/9dGUL0YVoOSBlDSAsF2X+Yg3xv6gr2VfGvIFWGEDrEZuGkSKU25B+v2CQq8ctKkMGySFkbFniLHLpSQmAcOxwz9zA7TD3x3pcoqg6apNstUxPeAl3vmmXejCKyKydsGlgaaI0CTZMC+gZ8tTAtmGqFfIIm6SzyS8fjxycFHeDYnjku9GSA/Yh5H+PqMVBrctlVm12OZYt+ovu5sgboiiENuKruuE0YOydtKX/iQjJPHqi9kSPW2Y2d19PIzXbfaWJh8rLQIcxpbNrpSPKMMAw2hYQPH0xYbapZkh3wg0BG6oU+Q17jTaR8dPoCm7c5R5+y4c3TePs6LniLGrYqSPn2wcq5n855Oz9rnRupEiB/eAPK61dqVVBD2P7WObBMQh0fTCQ4lzcELp5LEtyvmG0VuKH+KkQy0BXPOYSu1i6eeaT66M5wzZZU+oBP4qruB8OZJC/3lP62iQM9tFwAA" ConnectionId="c9424d1c-28be-49b7-8322-5cfa9cd37ef3" DisplayName="Update Entity Record (New)" sap:VirtualizedContainerService.HintSize="382,48" sap2010:WorkflowViewState.IdRef="ConnectorActivity_6" UiPathActivityTypeId="5d90668e-7959-37d6-98d8-0e37934717b7">
+                                      <isactr:ConnectorActivity.FieldObjects>
+                                        <isactr:FieldObject Name="id" Type="FieldArgument">
+                                          <isactr:FieldObject.Value>
+                                            <InArgument x:TypeArguments="x:String">[CurrentEntityRecord.Id]</InArgument>
+                                          </isactr:FieldObject.Value>
+                                        </isactr:FieldObject>
+                                        <isactr:FieldObject Name="Jit_COE33334ERmMasterTracker" Type="FieldArgument">
+                                          <isactr:FieldObject.Value>
+                                            <OutArgument x:TypeArguments="uiascb1:COE33334ERmMasterTracker" />
+                                          </isactr:FieldObject.Value>
+                                        </isactr:FieldObject>
+                                        <isactr:FieldObject Name="FollowUpSurveyCSuite" Type="FieldArgument">
+                                          <isactr:FieldObject.Value>
+                                            <InArgument x:TypeArguments="x:String">2</InArgument>
+                                          </isactr:FieldObject.Value>
+                                        </isactr:FieldObject>
+                                      </isactr:ConnectorActivity.FieldObjects>
+                                      <sap:WorkflowViewStateService.ViewState>
+                                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                          <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                          <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                        </scg:Dictionary>
+                                      </sap:WorkflowViewStateService.ViewState>
+                                    </isactr:ConnectorActivity>
+                                  </Sequence>
+                                </ui:IfElseIfBlock.Then>
+                              </ui:IfElseIfBlock>
+                              <ui:IfElseIfBlock BlockType="ElseIf" Condition="[Now.Date.ToShortDateString = Escalation_Date.ToShortDateString]" DisplayName="If else if block" sap2010:WorkflowViewState.IdRef="IfElseIfBlock_4">
+                                <ui:IfElseIfBlock.Then>
+                                  <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="525.3333333333334,25.333333333333332" sap2010:WorkflowViewState.IdRef="Sequence_11">
+                                    <sap:WorkflowViewStateService.ViewState>
+                                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                        <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                        <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                      </scg:Dictionary>
+                                    </sap:WorkflowViewStateService.ViewState>
+                                    <ui:LogMessage DisplayName="Log message indicating adding follow-up dates" sap:VirtualizedContainerService.HintSize="382,57.333333333333336" sap2010:WorkflowViewState.IdRef="LogMessage_12" Level="Info" Message="[&quot;Adding the Follow-Up Dates to Escalation Table.&quot;]">
+                                      <sap:WorkflowViewStateService.ViewState>
+                                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                          <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                          <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                        </scg:Dictionary>
+                                      </sap:WorkflowViewStateService.ViewState>
+                                    </ui:LogMessage>
+                                    <ui:AddDataRow DataRow="{x:Null}" ArrayRow="[New Object() {CurrentEntityRecord.RiskOwner, First_Follow_Up.ToShortDateString, Second_Follow_Up.ToShortDateString}]" DataTable="[dt_EscalationMailData]" DisplayName="Add data to the data table" sap:VirtualizedContainerService.HintSize="382,214" sap2010:WorkflowViewState.IdRef="AddDataRow_1">
+                                      <sap:WorkflowViewStateService.ViewState>
+                                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                          <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                        </scg:Dictionary>
+                                      </sap:WorkflowViewStateService.ViewState>
+                                    </ui:AddDataRow>
+                                  </Sequence>
+                                </ui:IfElseIfBlock.Then>
+                              </ui:IfElseIfBlock>
+                            </sc:BindingList>
+                          </ui:IfElseIfV2.ElseIfs>
+                          <sap:WorkflowViewStateService.ViewState>
+                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                              <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                            </scg:Dictionary>
+                          </sap:WorkflowViewStateService.ViewState>
+                          <ui:IfElseIfV2.Then>
+                            <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="525.3333333333334,25.333333333333332" sap2010:WorkflowViewState.IdRef="Sequence_9">
+                              <sap:WorkflowViewStateService.ViewState>
+                                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                  <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                  <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                </scg:Dictionary>
+                              </sap:WorkflowViewStateService.ViewState>
+                              <ui:LogMessage DisplayName="Log message indicating email is being sent" sap:VirtualizedContainerService.HintSize="382,57.333333333333336" sap2010:WorkflowViewState.IdRef="LogMessage_10" Level="Info" Message="[&quot;Today is First Follow-Up Date. Hence, sending Email.&quot;]">
+                                <sap:WorkflowViewStateService.ViewState>
+                                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                    <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                    <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                  </scg:Dictionary>
+                                </sap:WorkflowViewStateService.ViewState>
+                              </ui:LogMessage>
+                              <ui:RetryScope DisplayName="Retry sending email with risk information" sap:VirtualizedContainerService.HintSize="382,57.333333333333336" sap2010:WorkflowViewState.IdRef="RetryScope_2">
+                                <ui:RetryScope.ActivityBody>
+                                  <ActivityAction>
+                                    <Sequence DisplayName="Action" sap:VirtualizedContainerService.HintSize="416,496" sap2010:WorkflowViewState.IdRef="Sequence_23">
+                                      <sap:WorkflowViewStateService.ViewState>
+                                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                        </scg:Dictionary>
+                                      </sap:WorkflowViewStateService.ViewState>
+                                      <umam:SendMailConnections ArgumentAttachmentPaths="{x:Null}" AttachmentList="{x:Null}" AttachmentPaths="{x:Null}" Attachments="{x:Null}" Bcc="{x:Null}" Cc="{x:Null}" ConnectionAccountName="{x:Null}" ContinueOnError="{x:Null}" Mailbox="{x:Null}" MailboxBackup="{x:Reference __ReferenceID0}" ReplyTo="{x:Null}" TextBody="{x:Null}" AttachmentInputMode="Existing" AuthScopesInvalid="False" Body="[in_Config(&quot;CSuiteFollowUpMailBody&quot;).ToString.Replace(&quot;{username}&quot;,CurrentEntityRecord.RiskOwner.Split(&quot;@&quot;c)(0).Split(&quot;.&quot;c)(0)).Replace(&quot;{Count}&quot;,&quot;First&quot;).Replace(&quot;{ActionUrl}&quot;,strConversationalActionUrl)]" ConnectionId="d256b607-f9e5-4763-9a10-922b0e800911" DisplayName="Send email with risk identification report" sap:VirtualizedContainerService.HintSize="382,436" sap2010:WorkflowViewState.IdRef="SendMailConnections_1" Importance="Normal" InputType="HTML" SaveAsDraft="False" Subject="[in_Config(&quot;CSuiteFollowUpMailSubject&quot;).ToString+&quot;Conversational Agent&quot;]" To="[New List(Of String) From {CurrentEntityRecord.Email}]" UseConnectionService="True" UseSharedMailbox="False">
+                                        <umam:SendMailConnections.AttachmentsBackup>
+                                          <usau:BackupSlot x:TypeArguments="umame:AttachmentInputMode" StoredValue="Existing">
+                                            <usau:BackupSlot.BackupValues>
+                                              <scg:Dictionary x:TypeArguments="umame:AttachmentInputMode, scg:List(x:Object)" />
+                                            </usau:BackupSlot.BackupValues>
+                                          </usau:BackupSlot>
+                                        </umam:SendMailConnections.AttachmentsBackup>
+                                        <umam:SendMailConnections.InputTypeBackup>
+                                          <usau:BackupSlot x:TypeArguments="umame:BodyInputType" StoredValue="HTML">
+                                            <usau:BackupSlot.BackupValues>
+                                              <scg:Dictionary x:TypeArguments="umame:BodyInputType, scg:List(x:Object)" />
+                                            </usau:BackupSlot.BackupValues>
+                                          </usau:BackupSlot>
+                                        </umam:SendMailConnections.InputTypeBackup>
+                                        <umam:SendMailConnections.MailboxArg>
+                                          <umamm:MailboxArgument SharedMailbox="{x:Null}" UseSharedMailbox="False">
+                                            <umamm:MailboxArgument.Backup>
+                                              <usau:BackupSlot x:TypeArguments="umame:MailboxSelectionMode" x:Name="__ReferenceID0" StoredValue="NoMailbox">
+                                                <usau:BackupSlot.BackupValues>
+                                                  <scg:Dictionary x:TypeArguments="umame:MailboxSelectionMode, scg:List(x:Object)" />
+                                                </usau:BackupSlot.BackupValues>
+                                              </usau:BackupSlot>
+                                            </umamm:MailboxArgument.Backup>
+                                          </umamm:MailboxArgument>
+                                        </umam:SendMailConnections.MailboxArg>
+                                      </umam:SendMailConnections>
+                                    </Sequence>
+                                  </ActivityAction>
+                                </ui:RetryScope.ActivityBody>
+                                <ui:RetryScope.Condition>
+                                  <ActivityFunc x:TypeArguments="x:Boolean" />
+                                </ui:RetryScope.Condition>
+                                <sap:WorkflowViewStateService.ViewState>
+                                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                    <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                    <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                  </scg:Dictionary>
+                                </sap:WorkflowViewStateService.ViewState>
+                              </ui:RetryScope>
+                              <isactr:ConnectorActivity Configuration="H4sIAAAAAAAACuVZUXPaOBD+Kxo/tTOEAknmcpnJQ3CgxyUUJkDvbm46GcXeBB1G8lkyCWXy328l2eBiG9LEPF37kERe7X6732olrVZOl0HgS1dwRRmHyDlfOSOgkTel9wHYj875399qzu9M9XgYKzOmxb7QOTjnevzOHXSO8d9J53bep1JBNI6oN0NtNeeKyTCgy0R4lyBIL2KhYoLvECRMYyDi/h/wFM4aL0Otd8KGVE3rPa7gMaJaxwiiBfOgfukptmCKgayP/uhwZX91u5e/ulfHv3S6x6Xg6+2Y+wHUy77XSJGW+vj0z++fT0ZwvRw0F6Idz1tnzRl7qJGvEEkEdtGsN/R/nB4HKo7ggkOsIhrUyDC+D5h3DcuxmAG/4HEQoIu38G8MUjnnDzSQYP9mESAHKorxb0PIjfCM25aQgQmPoQsV9CQOJbTpKS815zcqJ5w9MPB1AGWqakOwJn1NMfOLiLwz/t51bvt3u7kcT4HskCe9qw2RUkWMP1oV7BFnr5yhkCzRNIzYnEZL5yUfhTbqwpmJm05PQ96OjM4RE48+qKnwhzRCZxBIGpa1w5fNxvVXGjDfzHQjsBq2g6DFyEaOZAS33bkFGQouoYy0tvC1W3sQXFEFr0ZBEun3QsHaIIXRDn5XBIF4moSjOFrActTv5BMjI02sOJmExE74gDM+VgzJar4Mw0gsMB124rGyJCNcPZLSbClCUmHG5JGMgKvCjClCooWrypjOnLIgZzUdfbd26dEgqfFc5c2sPxufKjc4KF6FW2bJoLL113kGL8ZNDErCmn4mlQX4GWsip8ErKmAqeqAqmEeSaigqPUVgUvmqKk95bIqzIg+p6vLcZZFU67pctCKMRLYWV7MscoYLI1BkvDLXU+P9Du6BedNro4Z9YmUqM2qr/ShmRV5vbXxkLfcm8zVnwF3KFzQ5qZXCKVoWOSxW6L1xSOVdGupTrF9CQipGUrlKydgGYcMsX4FiI/luDEzOBk/67pSzil9I+qkKMyNP6NmW0TgsST5jNhFNVt5RHH5wj4z4x8NgKcq8EiAVleIMiD6Awh+6rIzZHFy5Py7JFJLOwfCYWYdBxjjeQUFi7fsZbHYW0dMOBO8GvZcqLd478imFZidsqviBsupHXGW5VQqq+gwrLjQ7UeVqzoFiVVCIfxJX9eHaXEBeEajMDeRAIdrA2RecLJaKwjICT3B/5wnNilR/RMubLjyjFZqv6pC2535e/ZV8zzW8+pv3drLnjx/ZO3Z1B489t/wDXOx/tFiytLftvvPsmzH/Fzamc+aSwbfpxr72IFaFTc/D9LX/ry3r3WRYDgpa1aZZiw8TqYJsF/sbdoGzTWxXzENUiM8Wm3a2VJR7sG70IsErJ3EKzRq30Cr2wzj2y0WEfuBwzFDP9Cj5gbd2Ki0zKJpws0xI/Ax4uGeevqCFYFk0tw1MDRRHgNrJgH0HP52YJMwk1N03Ythd4paM2w/ejL7Ak95xXOpNAeMjZnGIjQMMpcZtm/p2PqYpdrh3551NUFcE8ZzrzN7VsydH5FOpLlwkI7OsuiKaU7Wt2Fk1XooWxJtsofOxVGKe4dhGox2JJ6Shp2Cuo4HjyWMAcma8w3gg0CGqoY+Q5bjVqjeO7kHReqvROm22Gmf1Zpb0BDGWKkq69N7Suf6a1XRyWj/TVBsiXl0AsrztlCvIIHypUSq0zxU4PJyMccg8Y5w7pUH8tGK+ZuSG8scYg4GyoPc5fPRp466nn0ncKX7TaZUs0DE8q3YgvJl57Hv5DzUkGq4XHAAA" ConnectionId="c9424d1c-28be-49b7-8322-5cfa9cd37ef3" DisplayName="Update Entity Record (New)" sap:VirtualizedContainerService.HintSize="382,48" sap2010:WorkflowViewState.IdRef="ConnectorActivity_5" UiPathActivityTypeId="5d90668e-7959-37d6-98d8-0e37934717b7">
+                                <isactr:ConnectorActivity.FieldObjects>
+                                  <isactr:FieldObject Name="id" Type="FieldArgument">
+                                    <isactr:FieldObject.Value>
+                                      <InArgument x:TypeArguments="x:String">[CurrentEntityRecord.Id]</InArgument>
+                                    </isactr:FieldObject.Value>
+                                  </isactr:FieldObject>
+                                  <isactr:FieldObject Name="Jit_COE33334ERmMasterTracker" Type="FieldArgument">
+                                    <isactr:FieldObject.Value>
+                                      <OutArgument x:TypeArguments="uiascb1:COE33334ERmMasterTracker" />
+                                    </isactr:FieldObject.Value>
+                                  </isactr:FieldObject>
+                                  <isactr:FieldObject Name="FollowUpSurveyCSuite" Type="FieldArgument">
+                                    <isactr:FieldObject.Value>
+                                      <InArgument x:TypeArguments="x:String">1</InArgument>
+                                    </isactr:FieldObject.Value>
+                                  </isactr:FieldObject>
+                                </isactr:ConnectorActivity.FieldObjects>
+                                <sap:WorkflowViewStateService.ViewState>
+                                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                    <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                    <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                  </scg:Dictionary>
+                                </sap:WorkflowViewStateService.ViewState>
+                              </isactr:ConnectorActivity>
+                            </Sequence>
+                          </ui:IfElseIfV2.Then>
+                        </ui:IfElseIfV2>
+                      </Sequence>
+                    </If.Then>
+                    <If.Else>
+                      <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="593.3333333333334,227.33333333333334" sap2010:WorkflowViewState.IdRef="Sequence_5">
+                        <sap:WorkflowViewStateService.ViewState>
+                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                            <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                            <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                          </scg:Dictionary>
+                        </sap:WorkflowViewStateService.ViewState>
+                        <ui:LogMessage DisplayName="Log message indicating no follow-up is required" sap:VirtualizedContainerService.HintSize="382,167.33333333333334" sap2010:WorkflowViewState.IdRef="LogMessage_7" Level="Info" Message="[&quot;Everything on Track for - &quot;+CurrentEntityRecord.RiskOwner+&quot; No Follow-Up required.&quot;]" />
+                      </Sequence>
+                    </If.Else>
+                  </If>
+                </Sequence>
+              </ActivityAction>
+            </ui:ForEach.Body>
+          </ui:ForEach>
+          <If Condition="[dt_EscalationMailData.RowCount &gt; 0]" DisplayName="Checking the count of people for escalation" sap:VirtualizedContainerService.HintSize="695.3333333333334,1060" sap2010:WorkflowViewState.IdRef="If_4">
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                <x:Boolean x:Key="IsPinned">False</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+            <If.Then>
+              <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="492,872" sap2010:WorkflowViewState.IdRef="Sequence_19">
+                <sap:WorkflowViewStateService.ViewState>
+                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                  </scg:Dictionary>
+                </sap:WorkflowViewStateService.ViewState>
+                <ui:LogMessage DisplayName="Log sending escalation email to SME" sap:VirtualizedContainerService.HintSize="458,57.333333333333336" sap2010:WorkflowViewState.IdRef="LogMessage_8" Level="Info" Message="[&quot;Sending the Escalation Mail to SME&quot;]">
+                  <sap:WorkflowViewStateService.ViewState>
+                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                      <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                      <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                    </scg:Dictionary>
+                  </sap:WorkflowViewStateService.ViewState>
+                </ui:LogMessage>
+                <ui:InvokeWorkflowFile ArgumentsVariable="{x:Null}" ContinueOnError="{x:Null}" DisplayName="DataTableToHtmlText - Invoke Workflow File (Structure\DataTableToHtmlText.xaml)" sap:VirtualizedContainerService.HintSize="458,57.333333333333336" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_1" UnSafe="False" WorkflowFileName="Structure\DataTableToHtmlText.xaml">
+                  <ui:InvokeWorkflowFile.Arguments>
+                    <OutArgument x:TypeArguments="x:String" x:Key="out_strHtmlText">[strHTMLBodyescalation]</OutArgument>
+                    <InArgument x:TypeArguments="sd:DataTable" x:Key="in_dt_InputDatatable">[dt_EscalationMailData]</InArgument>
+                  </ui:InvokeWorkflowFile.Arguments>
+                  <sap:WorkflowViewStateService.ViewState>
+                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                      <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                      <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                    </scg:Dictionary>
+                  </sap:WorkflowViewStateService.ViewState>
+                </ui:InvokeWorkflowFile>
+                <ui:RetryScope DisplayName="Send Risk Identification Report" sap:VirtualizedContainerService.HintSize="458,697.3333333333334" sap2010:WorkflowViewState.IdRef="RetryScope_1">
+                  <ui:RetryScope.ActivityBody>
+                    <ActivityAction>
+                      <Sequence DisplayName="Action" sap:VirtualizedContainerService.HintSize="416,496" sap2010:WorkflowViewState.IdRef="Sequence_22">
+                        <sap:WorkflowViewStateService.ViewState>
+                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                            <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                          </scg:Dictionary>
+                        </sap:WorkflowViewStateService.ViewState>
+                        <umam:SendMailConnections ArgumentAttachmentPaths="{x:Null}" AttachmentList="{x:Null}" AttachmentPaths="{x:Null}" Attachments="{x:Null}" Bcc="{x:Null}" Cc="{x:Null}" ConnectionAccountName="{x:Null}" ContinueOnError="{x:Null}" Mailbox="{x:Null}" MailboxBackup="{x:Reference __ReferenceID2}" ReplyTo="{x:Null}" TextBody="{x:Null}" AttachmentInputMode="Existing" AuthScopesInvalid="False" Body="[in_Config(&quot;CSuiteEscalationMailBody&quot;).ToString.Replace(&quot;{username}&quot;,System.Globalization.CultureInfo.CurrentCulture.TextInfo.ToTitleCase(in_Config(&quot;SmeEmail&quot;).ToString.Split(&quot;@&quot;c)(0).Split(&quot;.&quot;c)(0))).Replace(&quot;{ActionUrl}&quot;,strConversationalActionUrl).Replace(&quot;%&quot;,strHTMLBodyescalation)]" ConnectionId="d256b607-f9e5-4763-9a10-922b0e800911" DisplayName="Send an email with risk identification report" sap:VirtualizedContainerService.HintSize="382,436" sap2010:WorkflowViewState.IdRef="SendMailConnections_3" Importance="Normal" InputType="HTML" SaveAsDraft="False" Subject="[in_Config(&quot;EscalationMailSubject&quot;).ToString+&quot; Conversational Agent Response&quot;]" To="[in_Config(&quot;SmeEmail&quot;).ToString.Split({&quot;,&quot;},StringSplitOptions.RemoveEmptyEntries)]" UseConnectionService="True" UseSharedMailbox="False">
+                          <umam:SendMailConnections.AttachmentsBackup>
+                            <usau:BackupSlot x:TypeArguments="umame:AttachmentInputMode" StoredValue="Existing">
+                              <usau:BackupSlot.BackupValues>
+                                <scg:Dictionary x:TypeArguments="umame:AttachmentInputMode, scg:List(x:Object)" />
+                              </usau:BackupSlot.BackupValues>
+                            </usau:BackupSlot>
+                          </umam:SendMailConnections.AttachmentsBackup>
+                          <umam:SendMailConnections.InputTypeBackup>
+                            <usau:BackupSlot x:TypeArguments="umame:BodyInputType" StoredValue="HTML">
+                              <usau:BackupSlot.BackupValues>
+                                <scg:Dictionary x:TypeArguments="umame:BodyInputType, scg:List(x:Object)" />
+                              </usau:BackupSlot.BackupValues>
+                            </usau:BackupSlot>
+                          </umam:SendMailConnections.InputTypeBackup>
+                          <umam:SendMailConnections.MailboxArg>
+                            <umamm:MailboxArgument SharedMailbox="{x:Null}" UseSharedMailbox="False">
+                              <umamm:MailboxArgument.Backup>
+                                <usau:BackupSlot x:TypeArguments="umame:MailboxSelectionMode" x:Name="__ReferenceID2" StoredValue="NoMailbox">
+                                  <usau:BackupSlot.BackupValues>
+                                    <scg:Dictionary x:TypeArguments="umame:MailboxSelectionMode, scg:List(x:Object)" />
+                                  </usau:BackupSlot.BackupValues>
+                                </usau:BackupSlot>
+                              </umamm:MailboxArgument.Backup>
+                            </umamm:MailboxArgument>
+                          </umam:SendMailConnections.MailboxArg>
+                          <sap:WorkflowViewStateService.ViewState>
+                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                              <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                            </scg:Dictionary>
+                          </sap:WorkflowViewStateService.ViewState>
+                        </umam:SendMailConnections>
+                      </Sequence>
+                    </ActivityAction>
+                  </ui:RetryScope.ActivityBody>
+                  <ui:RetryScope.Condition>
+                    <ActivityFunc x:TypeArguments="x:Boolean" />
+                  </ui:RetryScope.Condition>
+                </ui:RetryScope>
+              </Sequence>
+            </If.Then>
+            <If.Else>
+              <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="492,25.333333333333332" sap2010:WorkflowViewState.IdRef="Sequence_21">
+                <sap:WorkflowViewStateService.ViewState>
+                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                    <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                    <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                  </scg:Dictionary>
+                </sap:WorkflowViewStateService.ViewState>
+                <ui:LogMessage DisplayName="Log message when no escalation email is sent" sap:VirtualizedContainerService.HintSize="382,167.33333333333334" sap2010:WorkflowViewState.IdRef="LogMessage_9" Level="Info" Message="[&quot;No Esclation Email Sent as Everything is On Track&quot;]" />
+              </Sequence>
+            </If.Else>
+          </If>
+        </Sequence>
+      </TryCatch.Try>
+      <TryCatch.Catches>
+        <Catch x:TypeArguments="s:Exception" sap:VirtualizedContainerService.HintSize="734,23.333333333333332" sap2010:WorkflowViewState.IdRef="Catch`1_1">
+          <sap:WorkflowViewStateService.ViewState>
+            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+              <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+              <x:Boolean x:Key="IsPinned">False</x:Boolean>
+            </scg:Dictionary>
+          </sap:WorkflowViewStateService.ViewState>
+          <ActivityAction x:TypeArguments="s:Exception">
+            <ActivityAction.Argument>
+              <DelegateInArgument x:TypeArguments="s:Exception" Name="exception" />
+            </ActivityAction.Argument>
+            <Sequence sap:VirtualizedContainerService.HintSize="416,284.6666666666667" sap2010:WorkflowViewState.IdRef="Sequence_28">
+              <sap:WorkflowViewStateService.ViewState>
+                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                </scg:Dictionary>
+              </sap:WorkflowViewStateService.ViewState>
+              <ui:LogMessage DisplayName="Log exception source and message" sap:VirtualizedContainerService.HintSize="382,176.66666666666666" sap2010:WorkflowViewState.IdRef="LogMessage_13" Level="Error" Message="[&quot;Exception Source - &quot;+exception.Source+Environment.NewLine+&quot;Exception Message - &quot;+exception.Message]" />
+              <Rethrow DisplayName="Rethrow the current exception." sap:VirtualizedContainerService.HintSize="382,48" sap2010:WorkflowViewState.IdRef="Rethrow_1" />
+            </Sequence>
+          </ActivityAction>
+        </Catch>
+      </TryCatch.Catches>
+    </TryCatch>
+    <ui:LogMessage DisplayName="Process Ended" sap:VirtualizedContainerService.HintSize="768,48" sap2010:WorkflowViewState.IdRef="LogMessage_2" Level="Info" Message="[&quot;Component Ended: C-Suite Follow Up&quot;]">
+      <sap:WorkflowViewStateService.ViewState>
+        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+          <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+          <x:Boolean x:Key="IsPinned">False</x:Boolean>
+        </scg:Dictionary>
+      </sap:WorkflowViewStateService.ViewState>
+    </ui:LogMessage>
+  </Sequence>
+</Activity>

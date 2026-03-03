@@ -1,0 +1,28 @@
+{
+  "Workflows": [
+    {
+      "Path": null,
+      "SortBy": 0,
+      "VariablesSectionElementsOrder": [],
+      "ArgumentsSectionElementsOrder": null,
+      "ConstantsSectionElementsOrder": [],
+      "AddedNamespaces": null
+    },
+    {
+      "Path": "Main.xaml",
+      "SortBy": 0,
+      "VariablesSectionElementsOrder": [
+        "in_Config&Sequence_2",
+        "str_SEMailToList&Sequence_2",
+        "GetFileAgendaFile&Sequence_12",
+        "int_RetryNumber&Sequence_2",
+        "dtTempResults&Sequence_1"
+      ],
+      "ArgumentsSectionElementsOrder": [
+        "out_Results"
+      ],
+      "ConstantsSectionElementsOrder": [],
+      "AddedNamespaces": null
+    }
+  ]
+}

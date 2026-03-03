@@ -1,0 +1,31 @@
+{
+  "assemblyStates": {
+    "CC30AFE2D18_COE33334.sJF0I2yaF7R1drZR22do1Xz": {
+      "namespace": "UiPath.IntegrationService.Activities.SWEntities.CC30AFE2D18_COE33334ERmMasterTracker.Bundle",
+      "providerName": "CustomEntities",
+      "key": {
+        "name": "UiPath.IntegrationService.Activities.SWEntities.CC30AFE2D18_COE33334ERmMasterTracker",
+        "hash": "UFFWUVlGQjJ3Z3Y1bEZyNzZmSmtKSVQ1Qkk2Rkdtb3YyR3JHdk5oK0pUNzlUTzBHTmFnSUxLUU9qdUpkaktUWWorc3piNERnbUlTekdVaU1PaHB0OHc9PQ",
+        "assemblyName": "CC30AFE2D18_COE33334.sJF0I2yaF7R1drZR22do1Xz"
+      }
+    },
+    "C2287CFAC69_COE33334.CMoHb4R5gMS1sN6qj3MgPg21": {
+      "namespace": "UiPath.IntegrationService.Activities.SWEntities.C2287CFAC69_COE33334ERmMasterTracker.Bundle",
+      "providerName": "CustomEntities",
+      "key": {
+        "name": "UiPath.IntegrationService.Activities.SWEntities.C2287CFAC69_COE33334ERmMasterTracker",
+        "hash": "S2VCQ1R3T1JJbUlkZVh5cjJ6dHkxaWc4VFh1ODMvRHpRcml2VitqRS9QWnlMYSt2WVVRTmhjRnNqeDhtN3Z1S29nRi9GSW11STVtbkhoTnFpUlBXV1E9PQ",
+        "assemblyName": "C2287CFAC69_COE33334.CMoHb4R5gMS1sN6qj3MgPg21"
+      }
+    },
+    "Studio.Generated.TypedDataTable1": {
+      "namespace": "System.Data",
+      "providerName": "TypedDataTable",
+      "key": {
+        "name": "Studio.Generated.TypedDataTable1",
+        "hash": "ReadRangeConnections\u00601_1|DataTable|uMxRg7P19aSRptrZsMDczKzk9N8O9DbMvQujlQ0g",
+        "assemblyName": "Studio.Generated.TypedDataTable1"
+      }
+    }
+  }
+}

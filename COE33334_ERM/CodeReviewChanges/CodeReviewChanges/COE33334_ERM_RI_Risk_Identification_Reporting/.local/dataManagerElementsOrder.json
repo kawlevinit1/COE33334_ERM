@@ -1,0 +1,206 @@
+{
+  "Workflows": [
+    {
+      "Path": null,
+      "SortBy": 0,
+      "VariablesSectionElementsOrder": [],
+      "ArgumentsSectionElementsOrder": null,
+      "ConstantsSectionElementsOrder": [],
+      "AddedNamespaces": null
+    },
+    {
+      "Path": "test.xaml",
+      "SortBy": 0,
+      "VariablesSectionElementsOrder": [
+        "responsestatus&Sequence_1",
+        "responseheader&Sequence_1",
+        "responsebody&Sequence_1",
+        "test&Sequence_1"
+      ],
+      "ArgumentsSectionElementsOrder": [],
+      "ConstantsSectionElementsOrder": [],
+      "AddedNamespaces": null
+    },
+    {
+      "Path": "Structure/SurveyReporting.xaml",
+      "SortBy": 0,
+      "VariablesSectionElementsOrder": [
+        "strAppUrl&Sequence_34",
+        "EntityRecords&Sequence_21"
+      ],
+      "ArgumentsSectionElementsOrder": [
+        "in_strRiskOwnerName",
+        "in_Config",
+        "in_taskName"
+      ],
+      "ConstantsSectionElementsOrder": [],
+      "AddedNamespaces": null
+    },
+    {
+      "Path": "Main.xaml",
+      "SortBy": 0,
+      "VariablesSectionElementsOrder": [
+        "str_SEMailToList&Sequence_1",
+        "int_RetryNumber&Sequence_1",
+        "TrackerEntity&Sequence_2"
+      ],
+      "ArgumentsSectionElementsOrder": [
+        "out_ConsolidatedSurveyCreated",
+        "out_ConsolidatedSurveyApproved",
+        "in_strRiskOwnerName",
+        "out_ResponseCaptured",
+        "out_SurveySentCSuites",
+        "out_SurveyApproved",
+        "out_SurveyCreation",
+        "in_strTaskName",
+        "in_Config"
+      ],
+      "ConstantsSectionElementsOrder": [],
+      "AddedNamespaces": null
+    },
+    {
+      "Path": "Structure/FollowUpSurveySME_Reporting.xaml",
+      "SortBy": 0,
+      "VariablesSectionElementsOrder": [
+        "dt_reportData&Sequence_1",
+        "bool_reportFileExists&Sequence_1",
+        "followupdate&Sequence_1",
+        "str_flwUpSmeCol&Sequence_8",
+        "str_riskowner&Sequence_8"
+      ],
+      "ArgumentsSectionElementsOrder": [
+        "in_Config",
+        "in_taskName"
+      ],
+      "ConstantsSectionElementsOrder": [],
+      "AddedNamespaces": null
+    },
+    {
+      "Path": "Structure/InitAllSettings.xaml",
+      "SortBy": 0,
+      "VariablesSectionElementsOrder": null,
+      "ArgumentsSectionElementsOrder": null,
+      "ConstantsSectionElementsOrder": [],
+      "AddedNamespaces": null
+    },
+    {
+      "Path": "Structure/SME_Follow_Up.xaml",
+      "SortBy": 0,
+      "VariablesSectionElementsOrder": [
+        "Survey_Sent_Date&Sequence_1",
+        "First_Follow_Up&Sequence_1",
+        "Second_Follow_Up&Sequence_1",
+        "Escalation_Date&Sequence_1",
+        "SurveyApprovedCount&Sequence_14",
+        "EntityRecords&Sequence_14",
+        "strActionAppUrl&Sequence_9"
+      ],
+      "ArgumentsSectionElementsOrder": [
+        "in_taskName",
+        "in_Config"
+      ],
+      "ConstantsSectionElementsOrder": [],
+      "AddedNamespaces": null
+    },
+    {
+      "Path": "Structure/SendFollowUpRiskOwner_Reporting.xaml",
+      "SortBy": 0,
+      "VariablesSectionElementsOrder": [
+        "str_lastFlwUpDateCol&Sequence_2",
+        "str_riskOwnerRow&Sequence_2",
+        "str_flwUpSentCol&Sequence_2"
+      ],
+      "ArgumentsSectionElementsOrder": [
+        "in_Config",
+        "RiskOwnerRow"
+      ],
+      "ConstantsSectionElementsOrder": [],
+      "AddedNamespaces": null
+    },
+    {
+      "Path": "Structure/ResponseCapturedReporting.xaml",
+      "SortBy": 0,
+      "VariablesSectionElementsOrder": [
+        "ReportData&Sequence_1",
+        "bool_reportFileExists&Sequence_1",
+        "str_riskOwner&Sequence_7",
+        "str_resCapCol&Sequence_7"
+      ],
+      "ArgumentsSectionElementsOrder": [
+        "in_Config",
+        "in_taskName"
+      ],
+      "ConstantsSectionElementsOrder": [],
+      "AddedNamespaces": null
+    },
+    {
+      "Path": "Structure/If_NoResponseFromCSuite_ButResponseCaptured.xaml",
+      "SortBy": 0,
+      "VariablesSectionElementsOrder": [
+        "dt_trackingFileData&Sequence_1",
+        "riskOwner&Sequence_5",
+        "SurveySentCol&Sequence_5"
+      ],
+      "ArgumentsSectionElementsOrder": [
+        "in_Config"
+      ],
+      "ConstantsSectionElementsOrder": [],
+      "AddedNamespaces": null
+    },
+    {
+      "Path": "Structure/C_Suite_Follow_Up.xaml",
+      "SortBy": 0,
+      "VariablesSectionElementsOrder": [
+        "index&Sequence_1",
+        "strConversationalActionUrl&Sequence_1",
+        "strHTMLBodyescalation&Sequence_1",
+        "Survey_Sent_Date&Sequence_1",
+        "First_Follow_Up&Sequence_1",
+        "Second_Follow_Up&Sequence_1",
+        "Escalation_Date&Sequence_1",
+        "dt_EscalationMailData&Sequence_1",
+        "EntityRecords&Sequence_1"
+      ],
+      "ArgumentsSectionElementsOrder": [
+        "in_Config"
+      ],
+      "ConstantsSectionElementsOrder": [],
+      "AddedNamespaces": null
+    },
+    {
+      "Path": "Structure/DataTableToHtmlText.xaml",
+      "SortBy": 0,
+      "VariablesSectionElementsOrder": [
+        "intIndex&Sequence_3",
+        "strHeaderTagth&Sequence_3",
+        "strTdTag&Sequence_3",
+        "strTableTagtd&Sequence_3"
+      ],
+      "ArgumentsSectionElementsOrder": [
+        "out_strHtmlText",
+        "in_dt_InputDatatable"
+      ],
+      "ConstantsSectionElementsOrder": [],
+      "AddedNamespaces": null
+    },
+    {
+      "Path": "Structure/SME_Follow_Up_Second.xaml",
+      "SortBy": 0,
+      "VariablesSectionElementsOrder": [
+        "Survey_Sent_Date&Sequence_1",
+        "First_Follow_Up&Sequence_1",
+        "Second_Follow_Up&Sequence_1",
+        "Escalation_Date&Sequence_1",
+        "SurveyApprovedCount&Sequence_1",
+        "EntityRecords&Sequence_1",
+        "strActionAppUrl&Sequence_9"
+      ],
+      "ArgumentsSectionElementsOrder": [
+        "in_Config",
+        "in_taskName"
+      ],
+      "ConstantsSectionElementsOrder": [],
+      "AddedNamespaces": null
+    }
+  ]
+}

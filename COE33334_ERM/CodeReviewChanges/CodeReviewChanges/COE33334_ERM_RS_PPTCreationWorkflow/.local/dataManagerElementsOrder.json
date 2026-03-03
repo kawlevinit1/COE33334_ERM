@@ -1,0 +1,98 @@
+{
+  "Workflows": [
+    {
+      "Path": null,
+      "SortBy": 0,
+      "VariablesSectionElementsOrder": [],
+      "ArgumentsSectionElementsOrder": null,
+      "ConstantsSectionElementsOrder": [],
+      "AddedNamespaces": null
+    },
+    {
+      "Path": "Main.xaml",
+      "SortBy": 0,
+      "VariablesSectionElementsOrder": [
+        "isSuccess&Sequence_1",
+        "Slide1Content&Sequence_1",
+        "Slide3Data&Sequence_1",
+        "EnterpriseAllRisks&Sequence_1",
+        "dt_Slide3Data&Sequence_1",
+        "Slide2LegendImage&Sequence_1",
+        "Slide2Image&Sequence_1",
+        "Config&Sequence_1",
+        "intRetryCount&Sequence_1",
+        "dt_Slide3HighRisksTable&Sequence_1",
+        "strUsername&Sequence_1",
+        "NewFolderPath&Sequence_1",
+        "Slide2Text&Sequence_1",
+        "dt_Slide6&Sequence_1",
+        "dt_AllRisks&Sequence_1"
+      ],
+      "ArgumentsSectionElementsOrder": [],
+      "ConstantsSectionElementsOrder": [],
+      "AddedNamespaces": null
+    },
+    {
+      "Path": "Workflows/PPTCreation.xaml",
+      "SortBy": 0,
+      "VariablesSectionElementsOrder": [
+        "ChunkSize&Sequence_1",
+        "dtList&Sequence_1",
+        "SlideNumber&Sequence_1",
+        "TotalSlides&Sequence_1",
+        "CurrentSlide&Sequence_1"
+      ],
+      "ArgumentsSectionElementsOrder": [
+        "in_dt_Slide3HighRisksTable",
+        "in_FolderPath",
+        "in_Slide2Text",
+        "in_Slide1Content",
+        "in_dt_AllRisks",
+        "in_dt_Slide6",
+        "in_dt_SlideData",
+        "in_Slide2legendImage",
+        "in_Slide2Image",
+        "in_Config"
+      ],
+      "ConstantsSectionElementsOrder": [],
+      "AddedNamespaces": null
+    },
+    {
+      "Path": "Workflows/ProcesssingStorageContentFiles.xaml",
+      "SortBy": 0,
+      "VariablesSectionElementsOrder": [
+        "JAllRisks&Sequence_2",
+        "jobj&Sequence_5",
+        "str_RiskTitles&Sequence_5"
+      ],
+      "ArgumentsSectionElementsOrder": [
+        "out_dt_Slide3HighRisksTable",
+        "io_Slide1Content",
+        "out_dt_Slide3Table",
+        "out_dt_AllRisks",
+        "out_dt_Slide6",
+        "out_Slide2Text",
+        "in_EnterpriseAllRisks",
+        "in_Slide3Data"
+      ],
+      "ConstantsSectionElementsOrder": [],
+      "AddedNamespaces": null
+    },
+    {
+      "Path": "Workflows/ReadingStorageContentFiles.xaml",
+      "SortBy": 0,
+      "VariablesSectionElementsOrder": [],
+      "ArgumentsSectionElementsOrder": [
+        "in_Folderpath",
+        "in_Config",
+        "Slide2legendImage",
+        "Slide2Image",
+        "out_Slide1Content",
+        "out_Slide3Data",
+        "out_EnterpriseAllRisks"
+      ],
+      "ConstantsSectionElementsOrder": [],
+      "AddedNamespaces": null
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "version": "2.0",
+  "resources": [
+    {
+      "activityDisplayName": "Get file or folder from SharePoint",
+      "activityId": "GetFileFolderConnections_1",
+      "resource": "Connection",
+      "key": "4abb85b4-4108-46ce-8152-695e8dc15f2d",
+      "id": "Connection4abb85b4-4108-46ce-8152-695e8dc15f2d4abb85b4-4108-46ce-8152-695e8dc15f2dFalse",
+      "value": {
+        "ConnectionId": {
+          "defaultValue": "4abb85b4-4108-46ce-8152-695e8dc15f2d",
+          "isExpression": false,
+          "displayName": "Connection",
+          "description": "The connection to be used"
+        }
+      },
+      "metadata": {
+        "BindingsVersion": "2.2",
+        "Connector": "uipath-microsoft-onedrive",
+        "UseConnectionService": "True"
+      }
+    },
+    {
+      "activityDisplayName": "Get the COE-33334_ERM_SEMailToList robot asset",
+      "activityId": "GetRobotAsset_1",
+      "resource": "asset",
+      "key": "New_Finance/Finance & Accounting/COE-33334_ERM.COE-33334_ERM_SEMailToList",
+      "id": "assetNew_Finance/Finance & Accounting/COE-33334_ERM.COE-33334_ERM_SEMailToListNew_Finance/Finance & Accounting/COE-33334_ERMFalseCOE-33334_ERM_SEMailToListFalse",
+      "value": {
+        "folderPath": {
+          "defaultValue": "New_Finance/Finance & Accounting/COE-33334_ERM",
+          "isExpression": false
+        },
+        "name": {
+          "defaultValue": "COE-33334_ERM_SEMailToList",
+          "isExpression": false
+        }
+      },
+      "metadata": {
+        "BindingsVersion": "2.2"
+      }
+    },
+    {
+      "activityDisplayName": "Send email with exception details and screenshot",
+      "activityId": "SendMailConnections_1",
+      "resource": "Connection",
+      "key": "7105e89e-f00b-4254-a543-d827fba1cdce",
+      "id": "Connection7105e89e-f00b-4254-a543-d827fba1cdce7105e89e-f00b-4254-a543-d827fba1cdceFalse",
+      "value": {
+        "ConnectionId": {
+          "defaultValue": "7105e89e-f00b-4254-a543-d827fba1cdce",
+          "isExpression": false,
+          "displayName": "Connection",
+          "description": "The connection to be used"
+        }
+      },
+      "metadata": {
+        "BindingsVersion": "2.2",
+        "Connector": "uipath-microsoft-outlook365",
+        "UseConnectionService": "True"
+      }
+    },
+    {
+      "activityDisplayName": "Upload files to SharePoint folder",
+      "activityId": "UploadFilesConnections_1",
+      "resource": "Property",
+      "key": "4abb85b4-4108-46ce-8152-695e8dc15f2d.Upload files to SharePoint folder",
+      "id": "Property4abb85b4-4108-46ce-8152-695e8dc15f2d.Upload files to SharePoint folderSystemExceptionScreenshotsFalse013CB3LHBARWD2ORDAC5DL3CBNNASTQOPZFalseb!U1NykG_UHkKELp1ASq_MawilVdwR1btJqM2JxcoD2INw149iQyFnSJLv4VEuNcHPFalse",
+      "value": {
+        "FullName": {
+          "defaultValue": "SystemExceptionScreenshots",
+          "isExpression": false,
+          "displayName": "Destination folder",
+          "description": "The destination folder where to upload the files. If not specified, it defaults to OneDrive root folder"
+        },
+        "ID": {
+          "defaultValue": "013CB3LHBARWD2ORDAC5DL3CBNNASTQOPZ",
+          "isExpression": false,
+          "displayName": "File or folder",
+          "description": "The file or folder of interest"
+        },
+        "ParentDriveID": {
+          "defaultValue": "b!U1NykG_UHkKELp1ASq_MawilVdwR1btJqM2JxcoD2INw149iQyFnSJLv4VEuNcHP",
+          "isExpression": false,
+          "displayName": "Drive",
+          "description": "The drive (OneDrive/SharePoint) of file or folder"
+        }
+      },
+      "metadata": {
+        "BindingsVersion": "2.1",
+        "ActivityName": "Upload files to SharePoint folder",
+        "ObjectName": "CuratedFile",
+        "DisplayLabel": "FullName",
+        "ParentResourceKey": "Connection.4abb85b4-4108-46ce-8152-695e8dc15f2d"
+      }
+    }
+  ]
+}

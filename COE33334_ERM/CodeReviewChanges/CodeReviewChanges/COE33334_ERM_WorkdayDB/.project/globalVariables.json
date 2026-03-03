@@ -1,0 +1,10 @@
+[
+  {
+    "Constant": false,
+    "Name": "outputRecord",
+    "TypeFullyQualifiedName": "DataService.Entities.COE33334ERMCSuiteInfo, DataService.DataService.Entities, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+    "UnresolvedTypeFullyQualifiedName": null,
+    "Expression": "new DataService.Entities.COE33334ERMCSuiteInfo",
+    "IsLiteral": false
+  }
+]

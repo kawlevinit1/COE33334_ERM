@@ -1,0 +1,58 @@
+{
+  "assemblyStates": {
+    "Studio.Generated.TypedDataTable1": {
+      "namespace": "System.Data",
+      "providerName": "TypedDataTable",
+      "key": {
+        "name": "Studio.Generated.TypedDataTable1",
+        "hash": "ReadRangeConnections\u00601_3|DataTable|pC4vrvcWvofvp3qYSyCO23bIPgFgN88TkTNAE8i0So",
+        "assemblyName": "Studio.Generated.TypedDataTable1"
+      }
+    },
+    "Studio.Generated.TypedDataTable0": {
+      "namespace": "System.Data",
+      "providerName": "TypedDataTable",
+      "key": {
+        "name": "Studio.Generated.TypedDataTable0",
+        "hash": "ReadRangeConnections\u00601_4|DataTable|pC4vrvcWvofvp3qYSyCO23bIPgFgN88TkTNAE8i0So",
+        "assemblyName": "Studio.Generated.TypedDataTable0"
+      }
+    },
+    "Studio.Generated.TypedDataTable2": {
+      "namespace": "System.Data",
+      "providerName": "TypedDataTable",
+      "key": {
+        "name": "Studio.Generated.TypedDataTable2",
+        "hash": "ReadRangeConnections\u00601_5|DataTable|zQHX4jFYfkMdLLSYhhv62mbZwqQ4JXjo1lgMpAC4",
+        "assemblyName": "Studio.Generated.TypedDataTable2"
+      }
+    },
+    "Studio.Generated.TypedDataTable3": {
+      "namespace": "System.Data",
+      "providerName": "TypedDataTable",
+      "key": {
+        "name": "Studio.Generated.TypedDataTable3",
+        "hash": "ReadRangeConnections\u00601_6|DataTable|Ykep4uK5gzbdQpZR6rSy2tYo0UjzZNPLFFC11h3g1c",
+        "assemblyName": "Studio.Generated.TypedDataTable3"
+      }
+    },
+    "Studio.Generated.TypedDataTable4": {
+      "namespace": "System.Data",
+      "providerName": "TypedDataTable",
+      "key": {
+        "name": "Studio.Generated.TypedDataTable4",
+        "hash": "ReadRangeConnections\u00601_6|DataTable|T1PNoYwrqgwDVLtfmj7L5e0Sq02OEbqHPC8RFhICuUU|kTpLYz4sNoey8Tk2EUQH8fS98LWuj9UMSbl2aNSKE4|dpA8m66ruZrdVrm6TDByraKP8l0W6FcqcvXEux5QU|6c163a62-c21b-49e8-84a6-46894dea206e",
+        "assemblyName": "Studio.Generated.TypedDataTable4"
+      }
+    },
+    "Studio.Generated.TypedDataTable5": {
+      "namespace": "System.Data",
+      "providerName": "TypedDataTable",
+      "key": {
+        "name": "Studio.Generated.TypedDataTable5",
+        "hash": "ReadRangeConnections\u00601_6|DataTable|Upe0KVXMmnzveBd9NJ4cuUWJfGjYdl2JgAYXtj8laI|kTpLYz4sNoey8Tk2EUQH8fS98LWuj9UMSbl2aNSKE4|dpA8m66ruZrdVrm6TDByraKP8l0W6FcqcvXEux5QU|97b0cc2e-4741-4059-846e-c3cee3b0b132",
+        "assemblyName": "Studio.Generated.TypedDataTable5"
+      }
+    }
+  }
+}

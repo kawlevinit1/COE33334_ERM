@@ -1,0 +1,31 @@
+{
+  "Workflows": [
+    {
+      "Path": null,
+      "SortBy": 0,
+      "VariablesSectionElementsOrder": [],
+      "ArgumentsSectionElementsOrder": null,
+      "ConstantsSectionElementsOrder": [],
+      "AddedNamespaces": null
+    },
+    {
+      "Path": "Main.xaml",
+      "SortBy": 0,
+      "VariablesSectionElementsOrder": [
+        "dt_PeerCompaniesdata&Sequence_1",
+        "PeerfilesOrFolders&Sequence_1",
+        "searchSummary&Sequence_1",
+        "CleanedUrl&Sequence_1",
+        "filesorfolder&Sequence_1",
+        "Config&Sequence_1",
+        "intRetryCount&Sequence_1",
+        "strSEMailtoList&Sequence_1"
+      ],
+      "ArgumentsSectionElementsOrder": [
+        "in_ExcelData"
+      ],
+      "ConstantsSectionElementsOrder": [],
+      "AddedNamespaces": null
+    }
+  ]
+}

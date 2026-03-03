@@ -1,0 +1,18 @@
+﻿{
+  "Version": "1.0",
+  "Metadata": [
+    {
+      "ApplicationType": "WindowsApplication",
+      "ExecutablePath": {
+        "Value": "powerpoint.exe",
+        "IsExpression": false
+      },
+      "Url": null,
+      "Arguments": {
+        "Value": "path.Combine(in_FolderPath,in_Config(\"PPTTemplateFileName\"))",
+        "IsExpression": true
+      },
+      "Version": null
+    }
+  ]
+}

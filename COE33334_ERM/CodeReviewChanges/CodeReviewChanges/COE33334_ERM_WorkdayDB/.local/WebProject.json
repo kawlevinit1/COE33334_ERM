@@ -1,0 +1,348 @@
+{
+  "Snapshot": {
+    "Id": "02d83282-af11-468b-988c-00e273102089",
+    "ExpressionLanguage": "VisualBasic",
+    "ProjectType": "Process",
+    "Name": "COE33334_ERM_WorkdayDB",
+    "Description": "COE33334_ERM_WorkdayDB",
+    "LastModifiedTime": "2026-02-27T09:56:31.1349989Z",
+    "CreationTime": "2025-12-18T06:59:04.3163161Z",
+    "UserId": "85dae797-fe7d-4817-8992-993a1bc92d09",
+    "RootFolder": {
+      "Name": "02d83282-af11-468b-988c-00e273102089",
+      "Folders": [
+        {
+          "Id": "f90a3606-0985-4801-91dc-8d0032aa017f",
+          "Name": ".tmh",
+          "Folders": [],
+          "Files": [
+            {
+              "Id": "ccc391ad-57b3-4288-bf3f-59d61b9ce3c7",
+              "Name": "config.json",
+              "IsMain": false
+            }
+          ]
+        },
+        {
+          "Id": "672aa3c4-72ef-4919-92e9-1cb22a566bb9",
+          "Name": ".entities",
+          "Folders": [],
+          "Files": [
+            {
+              "Id": "EntitiesBundle.11v6shyxblYfzXqZTs423d9zPyRbNiMBsbG6c5VsI.zip",
+              "Name": "EntitiesBundle.11v6shyxblYfzXqZTs423d9zPyRbNiMBsbG6c5VsI.zip",
+              "IsMain": false
+            },
+            {
+              "Id": "EntitiesBundle.aLVV6vdYOILtdet31JgRbHebE9LCuXEwf1EspLRxkTI.zip",
+              "Name": "EntitiesBundle.aLVV6vdYOILtdet31JgRbHebE9LCuXEwf1EspLRxkTI.zip",
+              "IsMain": false
+            }
+          ]
+        },
+        {
+          "Id": "0464c780-0848-4a53-aa55-9dfb3daa05a4",
+          "Name": ".objects",
+          "Folders": [],
+          "Files": [
+            {
+              "Id": "4116ab60-937c-437f-8229-d395da099e58",
+              "Name": ".type",
+              "IsMain": false
+            },
+            {
+              "Id": "1def09f6-eaad-449a-a9fb-0f8323f113b3",
+              "Name": ".metadata",
+              "IsMain": false
+            }
+          ]
+        },
+        {
+          "Id": "2cc92897-df8a-41ca-9853-b78d32f30b43",
+          "Name": ".project",
+          "Folders": [],
+          "Files": [
+            {
+              "Id": "d0daeae6-768a-426e-8e8e-bade11ce6870",
+              "Name": "JitCustomTypes.json",
+              "IsMain": false
+            },
+            {
+              "Id": "cc6e36c6-b9bf-48c2-91f1-37c16fd42f22",
+              "Name": "globalVariables.json",
+              "IsMain": false
+            },
+            {
+              "Id": "61262da4-b5ef-45d6-a15d-6b0a651e3924",
+              "Name": "design.json",
+              "IsMain": false
+            },
+            {
+              "Id": "056a44fe-88cd-4466-ab58-7b8d05ba78c2",
+              "Name": "PackageBindingsMetadata.json",
+              "IsMain": false
+            },
+            {
+              "Id": "6b481393-777b-4dd5-b58c-eaaa2db73aa6",
+              "Name": "CodedBindingsMetadata.json",
+              "IsMain": false
+            }
+          ]
+        },
+        {
+          "Id": "b164d774-05d9-4f5d-b545-90d49d3968f8",
+          "Name": ".codedworkflows",
+          "Folders": [],
+          "Files": [
+            {
+              "Id": "6785478e-9d4a-4436-8355-57e78162eddb",
+              "Name": "ConnectionsManager.cs",
+              "IsMain": false
+            },
+            {
+              "Id": "2b1023b0-eab4-4e2a-85f1-47bb955edcc4",
+              "Name": "ConnectionsFactory.cs",
+              "IsMain": false
+            }
+          ]
+        },
+        {
+          "Id": "17eb0c6d-531c-40c2-aab5-861c6173254b",
+          "Name": ".settings",
+          "Folders": [
+            {
+              "Id": "d25609ee-ad53-4c5d-91ca-8343190ff655",
+              "Name": "Debug",
+              "Folders": [],
+              "Files": [
+                {
+                  "Id": "a8ba8425-a869-4ec9-b2a7-7e9af8ade7b6",
+                  "Name": "settings-a1b2dac1.json",
+                  "IsMain": false
+                },
+                {
+                  "Id": "65e25d84-267f-4c7c-baf0-aa0fb67c6d72",
+                  "Name": "settings-51f48ab4.json",
+                  "IsMain": false
+                },
+                {
+                  "Id": "5f7d32b4-575b-49b5-9f87-da89cc43eaad",
+                  "Name": "settings-82ca306a.json",
+                  "IsMain": false
+                },
+                {
+                  "Id": "3d6d4784-2c33-4e66-b03b-9b4dc1bc2077",
+                  "Name": "settings-5190454b.json",
+                  "IsMain": false
+                }
+              ]
+            },
+            {
+              "Id": "0ada5fe7-dc23-48fb-a4ac-d452656640e9",
+              "Name": "Design",
+              "Folders": [],
+              "Files": [
+                {
+                  "Id": "5395eeb5-4d1e-43a6-97b0-a65b07ece671",
+                  "Name": "settings-a1b2dac1.json",
+                  "IsMain": false
+                }
+              ]
+            },
+            {
+              "Id": "6623e42d-f067-4e74-bb3d-48c87c632de8",
+              "Name": "Release",
+              "Folders": [],
+              "Files": [
+                {
+                  "Id": "7c2b4223-73a5-45c5-b58f-08a77286cf6b",
+                  "Name": "settings-a1b2dac1.json",
+                  "IsMain": false
+                },
+                {
+                  "Id": "6656b5f6-b9b8-4c98-8aa8-41e82458f4c1",
+                  "Name": "settings-51f48ab4.json",
+                  "IsMain": false
+                },
+                {
+                  "Id": "71fb3ec5-59c9-450f-9d36-71f0b6f376e9",
+                  "Name": "settings-82ca306a.json",
+                  "IsMain": false
+                },
+                {
+                  "Id": "a4a2a700-27d4-45c2-84bb-a8343612ab1b",
+                  "Name": "settings-5190454b.json",
+                  "IsMain": false
+                }
+              ]
+            }
+          ],
+          "Files": []
+        },
+        {
+          "Id": "4b82c25e-5c40-4dfa-be18-a907fa33c650",
+          "Name": ".local",
+          "Folders": [
+            {
+              "Id": "24b32628-83ff-4feb-885b-a2c76e992bbc",
+              "Name": "sw-import",
+              "Folders": [],
+              "Files": [
+                {
+                  "Id": "2ba5be06-6a2d-42cf-87e6-43c889e69833",
+                  "Name": "JitCustomTypesSchema.json",
+                  "IsMain": false
+                },
+                {
+                  "Id": "e468a392-e4bd-4e5a-83a0-55446e2e1d07",
+                  "Name": "EntitiesStore.json",
+                  "IsMain": false
+                }
+              ]
+            }
+          ],
+          "Files": []
+        }
+      ],
+      "Files": [
+        {
+          "Id": "78f7a361-e598-4405-ac14-f6f103f1b385",
+          "Name": "entry-points.json",
+          "IsMain": false
+        },
+        {
+          "Id": "4a36bf3b-6e2a-4fe6-8d7c-be077bb1851b",
+          "Name": "project.json",
+          "IsMain": false
+        },
+        {
+          "Id": "0ef6c06b-cca3-429a-9d3c-bd419679415b",
+          "Name": "Main.xaml",
+          "IsMain": true
+        },
+        {
+          "Id": "1c961305-5c60-4e8e-bdb2-0ae499a0f56d",
+          "Name": "SystemExceptionCatch.xaml",
+          "IsMain": false
+        },
+        {
+          "Id": "e6711838-6d08-4643-8367-cdf1c43ce7f4",
+          "Name": "project.uiproj",
+          "IsMain": false
+        }
+      ]
+    },
+    "Dependencies": [
+      {
+        "Name": "UiPath.Database.Activities",
+        "Version": "[2.0.0]"
+      },
+      {
+        "Name": "UiPath.DataService.Activities",
+        "Version": "25.9.2"
+      },
+      {
+        "Name": "UiPath.Excel.Activities",
+        "Version": "[3.3.1]"
+      },
+      {
+        "Name": "UiPath.MicrosoftOffice365.Activities",
+        "Version": "[3.5.10]"
+      },
+      {
+        "Name": "UiPath.Persistence.Activities",
+        "Version": "[1.7.2]"
+      },
+      {
+        "Name": "UiPath.System.Activities",
+        "Version": "[25.10.2]"
+      },
+      {
+        "Name": "UiPath.Testing.Activities",
+        "Version": "[25.10.0]"
+      },
+      {
+        "Name": "UiPath.UIAutomation.Activities",
+        "Version": "[25.10.16]"
+      },
+      {
+        "Name": "UiPath.WebAPI.Activities",
+        "Version": "[2.3.2]"
+      }
+    ],
+    "HasTrigger": false,
+    "DisableAutoUpdate": false
+  },
+  "OriginalFilesHash": {
+    "Main.xaml": "tvd1qnF1JmDCmQVaQSzU5bK/3Zi3ossSEZuMLQAmgc4=",
+    ".entities/EntitiesBundle.aLVV6vdYOILtdet31JgRbHebE9LCuXEwf1EspLRxkTI.zip": "3X\u002BR8hYXJ7pg3dnHNa2Usi5cBJr09cZoW6/UYLT6g1g=",
+    ".project/PackageBindingsMetadata.json": "Z\u002BV/AFxu3SprxWsg9kIKzPY3Wu1HAxNFxBmWD6arzCk=",
+    ".codedworkflows/ConnectionsManager.cs": "P2\u002BObzJrz/oSmNuOk46kODnVWF98pgb0KzYXAQ3477k=",
+    ".tmh/config.json": "h46eoezYT8wW99FSCp0OgQA/hsoWiFWwsBjpoTDPcZg=",
+    "project.json": "YVqUwh/yLp4rrH7sM6HOoyMa1Ic25Y0b97euLRmEFWM=",
+    ".settings/Release/settings-82ca306a.json": "emYcBcvkaLsFz8\u002Bm15ds8bYGKlfo/rMpIXMZpgU/1zo=",
+    ".settings/Release/settings-a1b2dac1.json": "1rgsTK\u002B6NQ\u002BPwPuCA\u002BEBO5CRgU9Ll3GE6CFo9UZKctY=",
+    ".settings/Release/settings-5190454b.json": "6YbJEGlS4NdvIRWf2z\u002BSTwg5MX\u002BEyKszsd0Ex9SagVw=",
+    ".settings/Debug/settings-5190454b.json": "6YbJEGlS4NdvIRWf2z\u002BSTwg5MX\u002BEyKszsd0Ex9SagVw=",
+    ".project/CodedBindingsMetadata.json": "FWKDXidF3nYm3NOqaci1B/msq00zSQTfdPPnjnXEmIQ=",
+    "project.uiproj": "j5wRb3tRamFFoIIE/UuCXRX2/nuBRGYgqTZhJdQf4O8=",
+    ".settings/Design/settings-a1b2dac1.json": "o2EjraZK5Twwz6qRNj71lj\u002BZ0cVJJ\u002BB/Bp9VMpnDzFI=",
+    ".settings/Debug/settings-82ca306a.json": "emYcBcvkaLsFz8\u002Bm15ds8bYGKlfo/rMpIXMZpgU/1zo=",
+    ".project/JitCustomTypes.json": "FfGB\u002BHdurXOzbQFAAr8WT7tj9HobhZZIUq9F8PPo0CE=",
+    ".codedworkflows/ConnectionsFactory.cs": "Yhrg\u002BAuTk02YC0eZ3vGtQ29axfJn0e6\u002BwCj/GNUy\u002BLQ=",
+    ".project/JitCustomTypesSchema.json": "ymKEQG1Egv0XtyL7QbmaLU6Rmm0b87dFd\u002BKavDx412Y=",
+    ".settings/Debug/settings-51f48ab4.json": "\u002BKRs/PUEZO0CvP9dH74waWMzT/6Msz0hxTt7H/9DGSg=",
+    ".objects/.metadata": "hEl4jqa/mSEvkfYmmBbsAyt8lunr4K1L5MhGbwagXME=",
+    ".project/globalVariables.json": "\u002B4GCcqlcnHp\u002BbzKismRygfz9sL37jcwqNdTk4MC13jc=",
+    "entry-points.json": "tfMp5ns0MQDH/GF0I\u002BPIQELgZpqgIAymtPfh95QP4SU=",
+    ".settings/Debug/settings-a1b2dac1.json": "1rgsTK\u002B6NQ\u002BPwPuCA\u002BEBO5CRgU9Ll3GE6CFo9UZKctY=",
+    ".settings/Release/settings-51f48ab4.json": "\u002BKRs/PUEZO0CvP9dH74waWMzT/6Msz0hxTt7H/9DGSg=",
+    "SystemExceptionCatch.xaml": "/gE22GAe\u002BYv9F3NcrsGi3S0fjwRyUgLfsZLDwYajCE4=",
+    ".project/design.json": "D1f9H44ht\u002Bs2pCbXw5MEuq5cz60YKu8d7bi05HsrbK0=",
+    ".objects/.type": "3CCz1dLN34L60zKCHKXppO/c7eSic6oZPStJW9zJKCU=",
+    ".entities/EntitiesStore.json": "SAIizk3WTzJKq1FuRwLT9u9AeTxIPuUJ01aTtWaw1vM="
+  },
+  "OriginalFolders": [
+    ".analysis",
+    ".codedworkflows",
+    ".entities",
+    ".objects",
+    ".project",
+    ".settings",
+    ".settings/Debug",
+    ".settings/Design",
+    ".settings/Release",
+    ".templates",
+    ".tmh"
+  ],
+  "StudioWebFiles": [
+    "Main.xaml",
+    ".entities/EntitiesBundle.aLVV6vdYOILtdet31JgRbHebE9LCuXEwf1EspLRxkTI.zip",
+    ".project/PackageBindingsMetadata.json",
+    ".codedworkflows/ConnectionsManager.cs",
+    ".tmh/config.json",
+    "project.json",
+    ".settings/Release/settings-82ca306a.json",
+    ".settings/Release/settings-a1b2dac1.json",
+    ".settings/Release/settings-5190454b.json",
+    ".settings/Debug/settings-5190454b.json",
+    ".project/CodedBindingsMetadata.json",
+    "project.uiproj",
+    ".settings/Design/settings-a1b2dac1.json",
+    ".settings/Debug/settings-82ca306a.json",
+    ".project/JitCustomTypes.json",
+    ".codedworkflows/ConnectionsFactory.cs",
+    ".project/JitCustomTypesSchema.json",
+    ".settings/Debug/settings-51f48ab4.json",
+    ".objects/.metadata",
+    ".project/globalVariables.json",
+    "entry-points.json",
+    ".settings/Debug/settings-a1b2dac1.json",
+    ".settings/Release/settings-51f48ab4.json",
+    "SystemExceptionCatch.xaml",
+    ".project/design.json",
+    ".objects/.type",
+    ".entities/EntitiesStore.json"
+  ],
+  "StudioWebEmptyFolders": []
+}

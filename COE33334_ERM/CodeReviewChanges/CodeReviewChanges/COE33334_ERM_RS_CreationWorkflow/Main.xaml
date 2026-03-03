@@ -1,0 +1,696 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="Main" VisualBasic.Settings="{x:Null}" sap2010:WorkflowViewState.IdRef="ActivityBuilder_1" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:r="clr-namespace:RiskScoringCreation;assembly=DataService.RiskScoringCreation" xmlns:s="clr-namespace:System;assembly=System.Private.CoreLib" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:sd="clr-namespace:System.Data;assembly=System.Data.Common" xmlns:uasc="clr-namespace:UiPath.Activities.System.Collections;assembly=UiPath.System.Activities" xmlns:uda="clr-namespace:UiPath.DataService.Activities;assembly=UiPath.DataService.Activities.Core" xmlns:udam="clr-namespace:UiPath.DataService.Activities.Models;assembly=UiPath.DataService.Activities.Core" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:umam="clr-namespace:UiPath.MicrosoftOffice365.Activities.Mail;assembly=UiPath.MicrosoftOffice365.Activities" xmlns:umame="clr-namespace:UiPath.MicrosoftOffice365.Activities.Mail.Enums;assembly=UiPath.MicrosoftOffice365.Activities" xmlns:umamm="clr-namespace:UiPath.MicrosoftOffice365.Activities.Mail.Models;assembly=UiPath.MicrosoftOffice365.Activities" xmlns:upama="clr-namespace:UiPath.Persistence.Activities.Model.Apps;assembly=UiPath.Persistence.Activities" xmlns:upat="clr-namespace:UiPath.Persistence.Activities.Tasks;assembly=UiPath.Persistence.Activities" xmlns:upau="clr-namespace:UiPath.Persistence.Activities.UserAction;assembly=UiPath.Persistence.Activities" xmlns:usau="clr-namespace:UiPath.Shared.Activities.Utils;assembly=UiPath.MicrosoftOffice365.Activities" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <TextExpression.NamespacesForImplementation>
+    <sco:Collection x:TypeArguments="x:String">
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>Microsoft.VisualBasic.Activities</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Net.Mail</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>System.Windows.Markup</x:String>
+      <x:String>GlobalVariablesNamespace</x:String>
+      <x:String>GlobalConstantsNamespace</x:String>
+      <x:String>System.ComponentModel</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+      <x:String>System.Xml.Serialization</x:String>
+      <x:String>UiPath.Excel</x:String>
+      <x:String>UiPath.Platform.ResourceHandling</x:String>
+      <x:String>UiPath.Excel.Activities</x:String>
+      <x:String>UiPath.DataTableUtilities</x:String>
+      <x:String>System.Reflection</x:String>
+      <x:String>UiPath.Excel.Model</x:String>
+      <x:String>UiPath.Excel.Activities.Business</x:String>
+      <x:String>UiPath.Shared.Activities</x:String>
+      <x:String>UiPath.DataService.Activities</x:String>
+      <x:String>UiPath.DataService.Definition</x:String>
+      <x:String>RiskScoringCreation</x:String>
+      <x:String>UiPath.DataService.Activities.Models</x:String>
+      <x:String>System.Linq.Expressions</x:String>
+      <x:String>UiPath.Persistence.Activities.UserAction</x:String>
+      <x:String>UiPath.Persistence.Activities.Model.Task</x:String>
+      <x:String>UiPath.Persistence.Activities.Model.Apps</x:String>
+      <x:String>UiPath.Persistence.Activities.Tasks</x:String>
+      <x:String>UiPath.Mail</x:String>
+      <x:String>UiPath.Mail.Activities.Enums</x:String>
+      <x:String>UiPath.Shared.Activities.Utils</x:String>
+      <x:String>UiPath.Persistence.Activities.BaseTask</x:String>
+      <x:String>UiPath.Persistence.Activities</x:String>
+      <x:String>UiPath.Mail.Outlook.Activities</x:String>
+      <x:String>UiPath.Mail.Activities</x:String>
+      <x:String>System.Numerics</x:String>
+      <x:String>System.Activities.Runtime.Collections</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Files.Models</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Activities.Files.Models</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Activities.Files.Enums</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Activities.Files</x:String>
+      <x:String>UiPath.Shared.Activities.ConnectionService.Contracts</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Activities.Contracts</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Activities.Files.Contracts</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Activities</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Enums</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Activities.Files.Filters</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Activities.Sharepoint.Filters</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Activities.Sharepoint.Contracts</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Sharepoint.Models</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Sharepoint.Models.Filters</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Sharepoint.Contracts.Enums</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Activities.Filters</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Files.Enums</x:String>
+      <x:String>UiPath.MicrosoftOffice365</x:String>
+      <x:String>Microsoft.Graph</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Activities.Enums</x:String>
+      <x:String>System.Security</x:String>
+      <x:String>UiPath.Platform</x:String>
+      <x:String>UiPath.Core.Activities.Storage</x:String>
+      <x:String>UiPath.Core.Activities.Orchestrator</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Activities.Excel.Enums</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Excel.Models</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Activities.Excel</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Activities.Mail.Models</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Activities.Mail.Enums</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Activities.Mail</x:String>
+      <x:String>UiPath.Activities.System.Collections</x:String>
+      <x:String>UiPath</x:String>
+    </sco:Collection>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <sco:Collection x:TypeArguments="AssemblyReference">
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>mscorlib</AssemblyReference>
+      <AssemblyReference>PresentationCore</AssemblyReference>
+      <AssemblyReference>PresentationFramework</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System.Data.Common</AssemblyReference>
+      <AssemblyReference>System.Data.DataSetExtensions</AssemblyReference>
+      <AssemblyReference>System.Drawing</AssemblyReference>
+      <AssemblyReference>System.Drawing.Common</AssemblyReference>
+      <AssemblyReference>System.Drawing.Primitives</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.Net.Mail</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>WindowsBase</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.EventBasedAsync</AssemblyReference>
+      <AssemblyReference>System.ComponentModel</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.Primitives</AssemblyReference>
+      <AssemblyReference>System.Private.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
+      <AssemblyReference>System.Private.Xml</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities.Design</AssemblyReference>
+      <AssemblyReference>UiPath.Excel</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+      <AssemblyReference>System.Reflection.DispatchProxy</AssemblyReference>
+      <AssemblyReference>System.Reflection.TypeExtensions</AssemblyReference>
+      <AssemblyReference>System.Reflection.Metadata</AssemblyReference>
+      <AssemblyReference>System.Reflection.MetadataLoadContext</AssemblyReference>
+      <AssemblyReference>UiPath.Persistence.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.MicrosoftOffice365.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.DataService.Activities.Core</AssemblyReference>
+      <AssemblyReference>UiPath.Mail.Activities</AssemblyReference>
+      <AssemblyReference>netstandard</AssemblyReference>
+      <AssemblyReference>UiPath.DataService.Definition</AssemblyReference>
+      <AssemblyReference>DataService.RiskScoringCreation</AssemblyReference>
+      <AssemblyReference>System.Memory.Data</AssemblyReference>
+      <AssemblyReference>System.Console</AssemblyReference>
+      <AssemblyReference>System.Security.Permissions</AssemblyReference>
+      <AssemblyReference>System.Configuration.ConfigurationManager</AssemblyReference>
+      <AssemblyReference>System.Memory</AssemblyReference>
+      <AssemblyReference>System.Private.Uri</AssemblyReference>
+      <AssemblyReference>System.Data.SqlClient</AssemblyReference>
+      <AssemblyReference>NPOI.Core</AssemblyReference>
+      <AssemblyReference>System.Linq.Async</AssemblyReference>
+      <AssemblyReference>System.Collections</AssemblyReference>
+      <AssemblyReference>System.Collections.NonGeneric</AssemblyReference>
+      <AssemblyReference>System.Linq.Expressions</AssemblyReference>
+      <AssemblyReference>UiPath.Mail</AssemblyReference>
+      <AssemblyReference>UiPath.Mail.Activities.Design</AssemblyReference>
+      <AssemblyReference>System.Linq.Async.Queryable</AssemblyReference>
+      <AssemblyReference>System.Linq.Parallel</AssemblyReference>
+      <AssemblyReference>System.Collections.Immutable</AssemblyReference>
+      <AssemblyReference>System.Linq.Queryable</AssemblyReference>
+      <AssemblyReference>System.CodeDom</AssemblyReference>
+      <AssemblyReference>Microsoft.VisualBasic.Forms</AssemblyReference>
+      <AssemblyReference>Microsoft.VisualBasic.Core</AssemblyReference>
+      <AssemblyReference>System.Runtime.Numerics</AssemblyReference>
+      <AssemblyReference>UiPath.MicrosoftOffice365</AssemblyReference>
+      <AssemblyReference>Microsoft.Graph</AssemblyReference>
+      <AssemblyReference>Microsoft.Graph.Core</AssemblyReference>
+      <AssemblyReference>System.Runtime.InteropServices</AssemblyReference>
+      <AssemblyReference>UiPath.CodedWorkflows</AssemblyReference>
+      <AssemblyReference>System.IO.FileSystem.Watcher</AssemblyReference>
+      <AssemblyReference>System.IO.Packaging</AssemblyReference>
+      <AssemblyReference>System.IO.FileSystem.AccessControl</AssemblyReference>
+      <AssemblyReference>System.IO.FileSystem.DriveInfo</AssemblyReference>
+      <AssemblyReference>Studio.Generated.TypedDataTable1</AssemblyReference>
+      <AssemblyReference>Studio.Generated.TypedDataTable2</AssemblyReference>
+      <AssemblyReference>Studio.Generated.TypedDataTable1</AssemblyReference>
+      <AssemblyReference>UiPath.Workflow</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities.Api</AssemblyReference>
+      <AssemblyReference>CC30AFE2D18_COE33334.upsg44UpI7I1VIQiq211qq94</AssemblyReference>
+      <AssemblyReference>C2287CFAC69_COE33334.O2GbCABQPN1RLkQB2Rc4y23</AssemblyReference>
+    </sco:Collection>
+  </TextExpression.ReferencesForImplementation>
+  <Sequence DisplayName="Main Sequence" sap:VirtualizedContainerService.HintSize="1836,3273" sap2010:WorkflowViewState.IdRef="Sequence_1">
+    <Sequence.Variables>
+      <Variable x:TypeArguments="sd:DataTable" Name="dt_Data" />
+      <Variable x:TypeArguments="x:String" Name="strFileName" />
+      <Variable x:TypeArguments="sd:DataTable" Name="dt_ImpactData" />
+      <Variable x:TypeArguments="sd:DataTable" Name="dt_LikelihoodData" />
+      <Variable x:TypeArguments="sd:DataTable" Name="dt_RiskScoringData" />
+      <Variable x:TypeArguments="sd:DataTable" Name="dt_NewVelocity" />
+      <Variable x:TypeArguments="x:String" Name="strNewFolderPath" />
+      <Variable x:TypeArguments="upau:UserActionData" Name="Action" />
+      <Variable x:TypeArguments="scg:List(upat:TaskUserAssignment)" Default="[New List(of TaskUserAssignment)]" Name="UserAssignments" />
+      <Variable x:TypeArguments="scg:List(upat:TaskUserAssignment)" Name="AllUserAssignments" />
+      <Variable x:TypeArguments="scg:Dictionary(x:String, x:String)" Name="Config" />
+      <Variable x:TypeArguments="x:Int32" Name="intRetryCount" />
+      <Variable x:TypeArguments="x:String" Name="strUsername" />
+      <Variable x:TypeArguments="x:Boolean" Name="isSuccess" />
+    </Sequence.Variables>
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <ui:InvokeProcess ArgumentsVariable="{x:Null}" ContinueOnError="{x:Null}" DisplayName="Invoke process to read configuration file" FolderPath="New_Finance/Finance &amp; Accounting/COE-33334_ERM/COE33334_UNATT/COE33334_ERM_Solution" sap:VirtualizedContainerService.HintSize="709,343" sap2010:WorkflowViewState.IdRef="InvokeProcess_1" ProcessName="COE33334_ERM_ReadConfigFile" UsePackage="False">
+      <ui:InvokeProcess.Arguments>
+        <InArgument x:TypeArguments="s:String[]" x:Key="in_ConfigSheets">[New String(){"RiskScoring"}]</InArgument>
+        <OutArgument x:TypeArguments="scg:Dictionary(x:String, x:String)" x:Key="out_Config">[Config]</OutArgument>
+      </ui:InvokeProcess.Arguments>
+    </ui:InvokeProcess>
+    <Assign DisplayName="Assign 0 to RetryCount variable" sap:VirtualizedContainerService.HintSize="709,114" sap2010:WorkflowViewState.IdRef="Assign_29">
+      <Assign.To>
+        <OutArgument x:TypeArguments="x:Int32">[intRetryCount]</OutArgument>
+      </Assign.To>
+      <Assign.Value>
+        <InArgument x:TypeArguments="x:Int32">0</InArgument>
+      </Assign.Value>
+    </Assign>
+    <ui:LogMessage DisplayName="Log message indicating retry count is initialized" sap:VirtualizedContainerService.HintSize="709,173" sap2010:WorkflowViewState.IdRef="LogMessage_59" Level="Info" Message="[&quot;Initialized the Retry Count to 0&quot;]" />
+    <ui:RetryScope DisplayName="Retry Scope-Create risk scoring Excel, process data, and create tasks" sap:VirtualizedContainerService.HintSize="709,2620" sap2010:WorkflowViewState.IdRef="RetryScope_3" NumberOfRetries="[CInt(Config(&quot;RetryNumber&quot;))]" RetryInterval="00:00:05">
+      <ui:RetryScope.ActivityBody>
+        <ActivityAction>
+          <Sequence DisplayName="Action" sap:VirtualizedContainerService.HintSize="667,2308" sap2010:WorkflowViewState.IdRef="Sequence_42">
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+            <TryCatch DisplayName="Try Catch- Create risk scoring Excel, process data, and create tasks" sap:VirtualizedContainerService.HintSize="633,2248" sap2010:WorkflowViewState.IdRef="TryCatch_3">
+              <sap:WorkflowViewStateService.ViewState>
+                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                  <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                </scg:Dictionary>
+              </sap:WorkflowViewStateService.ViewState>
+              <TryCatch.Try>
+                <Sequence DisplayName="Create risk scoring Excel, process data, create tasks" sap:VirtualizedContainerService.HintSize="595,1996" sap2010:WorkflowViewState.IdRef="Sequence_2">
+                  <sap:WorkflowViewStateService.ViewState>
+                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                      <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                    </scg:Dictionary>
+                  </sap:WorkflowViewStateService.ViewState>
+                  <ui:LogMessage DisplayName="Logs the start of the Risk Scoring Creation process" sap:VirtualizedContainerService.HintSize="450,173" sap2010:WorkflowViewState.IdRef="LogMessage_43" Level="Info" Message="[&quot;Started Creation of RiskScoring&quot;]" />
+                  <ui:GetEnvironmentVariable DisplayName="Get environment variable- Username" sap:VirtualizedContainerService.HintSize="450,112" sap2010:WorkflowViewState.IdRef="GetEnvironmentVariable_1" Variable="[Config(&quot;EnviornmentUsername&quot;)]" VariableValue="[strUsername]">
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                        <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                  </ui:GetEnvironmentVariable>
+                  <Assign DisplayName="Assign new folder path" sap:VirtualizedContainerService.HintSize="450,114" sap2010:WorkflowViewState.IdRef="Assign_16">
+                    <Assign.To>
+                      <OutArgument x:TypeArguments="x:String">[strNewFolderPath]</OutArgument>
+                    </Assign.To>
+                    <Assign.Value>
+                      <InArgument x:TypeArguments="x:String">[Path.Combine(Config("ERM_RiskScoringFilePath").ToString,Config("LocalFolderName").ToString).Replace("{username}",strUsername)]</InArgument>
+                    </Assign.Value>
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                        <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                  </Assign>
+                  <ui:LogMessage DisplayName="Log the value of the NewFolderPath variable" sap:VirtualizedContainerService.HintSize="450,173" sap2010:WorkflowViewState.IdRef="LogMessage_33" Level="Info" Message="[strNewFolderPath]">
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                        <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                  </ui:LogMessage>
+                  <ui:InvokeWorkflowFile ArgumentsVariable="{x:Null}" ContinueOnError="{x:Null}" sap2010:Annotation.AnnotationText="Downloading the Files from Sharepoint and reading the data necessary for processing further is Done in this workflow." DisplayName="Reading_ExcelData - Invoke Workflow File (Workflows\Reading_ExcelData.xaml)" sap:VirtualizedContainerService.HintSize="450,234" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_12" UnSafe="False" WorkflowFileName="Workflows\Reading_ExcelData.xaml">
+                    <ui:InvokeWorkflowFile.Arguments>
+                      <InArgument x:TypeArguments="x:String" x:Key="in_NewFolderPath">[strNewFolderPath]</InArgument>
+                      <OutArgument x:TypeArguments="sd:DataTable" x:Key="out_dt_Data">[dt_Data]</OutArgument>
+                      <OutArgument x:TypeArguments="sd:DataTable" x:Key="out_dt_ImpactData">[dt_ImpactData]</OutArgument>
+                      <OutArgument x:TypeArguments="sd:DataTable" x:Key="out_dt_LikelihoodData">[dt_LikelihoodData]</OutArgument>
+                      <OutArgument x:TypeArguments="sd:DataTable" x:Key="out_dt_NewVelocity">[dt_NewVelocity]</OutArgument>
+                      <OutArgument x:TypeArguments="sd:DataTable" x:Key="out_dt_RiskScoringData">[dt_RiskScoringData]</OutArgument>
+                      <OutArgument x:TypeArguments="x:String" x:Key="out_FileName">[strFileName]</OutArgument>
+                      <InArgument x:TypeArguments="scg:Dictionary(x:String, x:String)" x:Key="in_Config">[Config]</InArgument>
+                    </ui:InvokeWorkflowFile.Arguments>
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsAnnotationDocked">True</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                  </ui:InvokeWorkflowFile>
+                  <ui:InvokeWorkflowFile ArgumentsVariable="{x:Null}" ContinueOnError="{x:Null}" sap2010:Annotation.AnnotationText="Writing the Agenda Items for Interview Data into ERM FY{CurrentYear} Survey File " DisplayName="WritingData_Excel - Invoke Workflow File (Workflows\WritingData_Excel.xaml)" sap:VirtualizedContainerService.HintSize="450,219" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_15" UnSafe="False" WorkflowFileName="Workflows\WritingData_Excel.xaml">
+                    <ui:InvokeWorkflowFile.Arguments>
+                      <InArgument x:TypeArguments="x:String" x:Key="in_FileName">[strFileName]</InArgument>
+                      <InArgument x:TypeArguments="x:String" x:Key="in_NewFolderPath">[strNewFolderPath]</InArgument>
+                      <InArgument x:TypeArguments="sd:DataTable" x:Key="in_dt_RiskScoringData">[dt_RiskScoringData]</InArgument>
+                      <InArgument x:TypeArguments="scg:Dictionary(x:String, x:String)" x:Key="in_Config">[Config]</InArgument>
+                    </ui:InvokeWorkflowFile.Arguments>
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsAnnotationDocked">True</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                  </ui:InvokeWorkflowFile>
+                  <ui:InvokeWorkflowFile ArgumentsVariable="{x:Null}" ContinueOnError="{x:Null}" sap2010:Annotation.AnnotationText="Creating a ERMRiskScoring Entity to store the C-Suite User email Id with each datarow of dt_RiskScoringData" DisplayName="DataFabric_EntityCreation - Invoke Workflow File (Workflows\DataFabric_EntityCreation.xaml)" sap:VirtualizedContainerService.HintSize="450,219" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_16" UnSafe="False" WorkflowFileName="Workflows\DataFabric_EntityCreation.xaml">
+                    <ui:InvokeWorkflowFile.Arguments>
+                      <InArgument x:TypeArguments="sd:DataTable" x:Key="in_dt_RiskScoringData">[dt_RiskScoringData]</InArgument>
+                      <InArgument x:TypeArguments="sd:DataTable" x:Key="in_dt_UserData">[dt_Data]</InArgument>
+                      <InArgument x:TypeArguments="scg:Dictionary(x:String, x:String)" x:Key="in_Config">[Config]</InArgument>
+                      <InArgument x:TypeArguments="x:String" x:Key="in_Folderpath">[strNewFolderPath]</InArgument>
+                    </ui:InvokeWorkflowFile.Arguments>
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsAnnotationDocked">True</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                  </ui:InvokeWorkflowFile>
+                  <Sequence sap2010:Annotation.AnnotationText="Creating and Action app Named ERM Survey to showcase the Instructions and risk Scoring data to User by assigning it to specific C-Suite Member and its executive for Filling up the details, sending it through an mail for easy access and also Storing the State of Process Execution " DisplayName="Create and manage risk scoring tasks" sap:VirtualizedContainerService.HintSize="450,129" sap2010:WorkflowViewState.IdRef="Sequence_61">
+                    <Sequence.Variables>
+                      <Variable x:TypeArguments="x:String" Name="ActionTaken" />
+                      <Variable x:TypeArguments="scg:IList(r:RiskScoringAppTaskRecords)" Name="AppTaskRecords" />
+                      <Variable x:TypeArguments="x:Int32" Name="intindex" />
+                    </Sequence.Variables>
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                        <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                        <x:Boolean x:Key="IsAnnotationDocked">True</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                    <ui:LogMessage DisplayName="Log the start of action task creation for users" sap:VirtualizedContainerService.HintSize="526,173" sap2010:WorkflowViewState.IdRef="LogMessage_38" Level="Info" Message="[&quot;Started Creating Action Task for Users&quot;]" />
+                    <uda:QueryEntityRecords x:TypeArguments="r:RiskScoringAppTaskRecords" FilterArguments="{x:Null}" FilterValues="{x:Null}" TotalRecords="{x:Null}" ContinueOnError="False" DisplayName="Query Entity Records" EntityId="e2ef88d2-3fe6-f011-8196-00224882fdd3" ExpansionDepth="2" sap:VirtualizedContainerService.HintSize="526,172" sap2010:WorkflowViewState.IdRef="QueryEntityRecords`1_2" OutputRecords="[AppTaskRecords]" QueriedEntityId="e2ef88d2-3fe6-f011-8196-00224882fdd3" Skip="0" SortAscending="True" SortByField="Id" TimeoutInMs="30000" Top="100" />
+                    <If sap2010:Annotation.AnnotationText="Checking if the AppTaskRecords entity has the records and If so deleteing it for Easily accessing new records." Condition="[AppTaskRecords IsNot Nothing AndAlso AppTaskRecords.Any()]" DisplayName="If- Delete existing Risk Scoring entities" sap:VirtualizedContainerService.HintSize="526,832" sap2010:WorkflowViewState.IdRef="If_3">
+                      <sap:WorkflowViewStateService.ViewState>
+                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                          <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                          <x:Boolean x:Key="IsAnnotationDocked">True</x:Boolean>
+                        </scg:Dictionary>
+                      </sap:WorkflowViewStateService.ViewState>
+                      <If.Then>
+                        <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="416,396" sap2010:WorkflowViewState.IdRef="Sequence_48">
+                          <sap:WorkflowViewStateService.ViewState>
+                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                            </scg:Dictionary>
+                          </sap:WorkflowViewStateService.ViewState>
+                          <uda:DeleteMultipleEntityRecords x:TypeArguments="r:RiskScoringAppTaskRecords" FailedRecords="{x:Null}" ContinueBatchOnFailure="True" ContinueOnError="False" DisplayName="Delete multiple entity records" EntityId="e2ef88d2-3fe6-f011-8196-00224882fdd3" sap:VirtualizedContainerService.HintSize="382,172" sap2010:WorkflowViewState.IdRef="DeleteMultipleEntityRecords`1_1" InputRecords="[AppTaskRecords.Select(Function(x) x.Id).tolist()]" TimeoutInMs="30000" />
+                          <ui:LogMessage DisplayName="Log successful deletion of risk scoring entity records" sap:VirtualizedContainerService.HintSize="382,164" sap2010:WorkflowViewState.IdRef="LogMessage_45" Level="Info" Message="[&quot;Risk Scoring Entity Records are deleted Successfully&quot;]" />
+                        </Sequence>
+                      </If.Then>
+                      <If.Else>
+                        <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="416,224" sap2010:WorkflowViewState.IdRef="Sequence_49">
+                          <sap:WorkflowViewStateService.ViewState>
+                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                            </scg:Dictionary>
+                          </sap:WorkflowViewStateService.ViewState>
+                          <ui:LogMessage DisplayName="Log a message about risk scoring entities creation" sap:VirtualizedContainerService.HintSize="382,164" sap2010:WorkflowViewState.IdRef="LogMessage_46" Level="Info" Message="[&quot;Risk Scoring Entities is yet to be created&quot;]" />
+                        </Sequence>
+                      </If.Else>
+                    </If>
+                    <ui:ForEach x:TypeArguments="sd:DataRow" sap2010:Annotation.AnnotationText="Iterating over each C-Suite Member for creating an app and  then assigning it to that user and sending the Action Url through mail to the C-Suite Member for easy access of Action app." CurrentIndex="[intindex]" DisplayName="For Each currentDataRow" sap:VirtualizedContainerService.HintSize="526,3850" sap2010:WorkflowViewState.IdRef="ForEach`1_2" Values="[dt_Data.Rows]">
+                      <ui:ForEach.Body>
+                        <ActivityAction x:TypeArguments="sd:DataRow">
+                          <ActivityAction.Argument>
+                            <DelegateInArgument x:TypeArguments="sd:DataRow" Name="currentDataRow" />
+                          </ActivityAction.Argument>
+                          <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="492,3647" sap2010:WorkflowViewState.IdRef="Sequence_45">
+                            <Sequence.Variables>
+                              <Variable x:TypeArguments="x:String" Name="ReferenceKey" />
+                            </Sequence.Variables>
+                            <sap:WorkflowViewStateService.ViewState>
+                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                              </scg:Dictionary>
+                            </sap:WorkflowViewStateService.ViewState>
+                            <Assign DisplayName="Assign a unique reference key" sap:VirtualizedContainerService.HintSize="458,114" sap2010:WorkflowViewState.IdRef="Assign_21">
+                              <Assign.To>
+                                <OutArgument x:TypeArguments="x:String">[ReferenceKey]</OutArgument>
+                              </Assign.To>
+                              <Assign.Value>
+                                <InArgument x:TypeArguments="x:String">["Task-"+(intindex+1).ToString +"_"+ Now.ToString("yyyyMMddHHmmssff")]</InArgument>
+                              </Assign.Value>
+                            </Assign>
+                            <upau:CreateUserAction ExternalTag="{x:Null}" Labels="{x:Null}" PrimaryActionableOutcome="{x:Null}" PrimaryButtonLabel="{x:Null}" SecondaryActionableOutcome="{x:Null}" SecondaryButtonLabel="{x:Null}" TaskCatalog="{x:Null}" TaskFieldsForDesktop="{x:Null}" TaskFieldsForWeb="{x:Null}" TimeoutMs="{x:Null}" ActionableNotification="False" DisplayName="Create an app task for risk scoring" EnforcePropertyRefresh="False" FolderPath="New_Finance/Finance &amp; Accounting/COE-33334_ERM/COE33334_UNATT/COE33334_ERM_Solution" sap:VirtualizedContainerService.HintSize="458,575" sap2010:WorkflowViewState.IdRef="CreateUserAction_2" SolutionApp="COE33334_ERM_RS_C-SuiteActionApp" SolutionTaskCatalog="[Nothing]" TaskOutput="[Action]" TaskPriority="Medium" TaskTitle="[Config(&quot;ActionAppTitle&quot;)]">
+                              <upau:CreateUserAction.AppActionData>
+                                <InArgument x:TypeArguments="sd:DataTable" x:Key="in_ImpactData">[dt_ImpactData]</InArgument>
+                                <InArgument x:TypeArguments="sd:DataTable" x:Key="in_LikelihoodData">[dt_LikelihoodData]</InArgument>
+                                <InArgument x:TypeArguments="sd:DataTable" x:Key="in_VelocityData">[dt_NewVelocity]</InArgument>
+                                <InArgument x:TypeArguments="x:String" x:Key="ReferenceKey">[ReferenceKey]</InArgument>
+                              </upau:CreateUserAction.AppActionData>
+                              <upau:CreateUserAction.AppActionPropertiesMetadata>
+                                <upama:SchemaPropertiesMetadata x:Key="in_ImpactData" Format="DataTable" />
+                                <upama:SchemaPropertiesMetadata x:Key="in_LikelihoodData" Format="DataTable" />
+                                <upama:SchemaPropertiesMetadata x:Key="in_VelocityData" Format="DataTable" />
+                                <upama:SchemaPropertiesMetadata Format="{x:Null}" x:Key="ReferenceKey" />
+                              </upau:CreateUserAction.AppActionPropertiesMetadata>
+                              <upau:CreateUserAction.CurrentAppTaskState>
+                                <upama:AppTaskState CodeBehindProcessKey="{x:Null}" CodeBehindRuntimeType="{x:Null}" AppId="ID51afe059fd834f49a7581406d808f4dc" AppName="COE33334_ERM_RS_C-SuiteActionApp" AppVersion="4" FolderKey="57a108ea-d891-42aa-aabb-e21fe638a0a0" />
+                              </upau:CreateUserAction.CurrentAppTaskState>
+                              <upau:CreateUserAction.SolutionAppResources>
+                                <scg:Dictionary x:TypeArguments="x:String, x:String" />
+                              </upau:CreateUserAction.SolutionAppResources>
+                              <upau:CreateUserAction.State>
+                                <upama:RecordDynamicActionPropertiesState>
+                                  <upama:RecordDynamicActionPropertiesState.AllowedActions>
+                                    <scg:List x:TypeArguments="x:String" Capacity="1">
+                                      <x:String>Approve</x:String>
+                                    </scg:List>
+                                  </upama:RecordDynamicActionPropertiesState.AllowedActions>
+                                  <upama:RecordDynamicActionPropertiesState.SelectedFields>
+                                    <scg:List x:TypeArguments="upama:DynamicActionDefinitionSchemaField" Capacity="4">
+                                      <upama:DynamicActionDefinitionSchemaField Direction="In" IsRequired="False" Name="in_ImpactData" PropertyFormat="DataTable" PropertyType="System.Data.DataTable">
+                                        <upama:DynamicActionDefinitionSchemaField.ArgumentValue>
+                                          <InArgument x:TypeArguments="sd:DataTable">[dt_ImpactData]</InArgument>
+                                        </upama:DynamicActionDefinitionSchemaField.ArgumentValue>
+                                      </upama:DynamicActionDefinitionSchemaField>
+                                      <upama:DynamicActionDefinitionSchemaField Direction="In" IsRequired="False" Name="in_LikelihoodData" PropertyFormat="DataTable" PropertyType="System.Data.DataTable">
+                                        <upama:DynamicActionDefinitionSchemaField.ArgumentValue>
+                                          <InArgument x:TypeArguments="sd:DataTable">[dt_LikelihoodData]</InArgument>
+                                        </upama:DynamicActionDefinitionSchemaField.ArgumentValue>
+                                      </upama:DynamicActionDefinitionSchemaField>
+                                      <upama:DynamicActionDefinitionSchemaField Direction="In" IsRequired="False" Name="in_VelocityData" PropertyFormat="DataTable" PropertyType="System.Data.DataTable">
+                                        <upama:DynamicActionDefinitionSchemaField.ArgumentValue>
+                                          <InArgument x:TypeArguments="sd:DataTable">[dt_NewVelocity]</InArgument>
+                                        </upama:DynamicActionDefinitionSchemaField.ArgumentValue>
+                                      </upama:DynamicActionDefinitionSchemaField>
+                                      <upama:DynamicActionDefinitionSchemaField PropertyFormat="{x:Null}" Direction="In" IsRequired="False" Name="ReferenceKey" PropertyType="System.String">
+                                        <upama:DynamicActionDefinitionSchemaField.ArgumentValue>
+                                          <InArgument x:TypeArguments="x:String">[ReferenceKey]</InArgument>
+                                        </upama:DynamicActionDefinitionSchemaField.ArgumentValue>
+                                      </upama:DynamicActionDefinitionSchemaField>
+                                    </scg:List>
+                                  </upama:RecordDynamicActionPropertiesState.SelectedFields>
+                                </upama:RecordDynamicActionPropertiesState>
+                              </upau:CreateUserAction.State>
+                            </upau:CreateUserAction>
+                            <ui:LogMessage DisplayName="Logs a message when an action is created" sap:VirtualizedContainerService.HintSize="458,173" sap2010:WorkflowViewState.IdRef="LogMessage_39" Level="Info" Message="[&quot;Action is Created for For Task ID- &quot;+Action.Id.Value.ToString]">
+                              <sap:WorkflowViewStateService.ViewState>
+                                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                  <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                </scg:Dictionary>
+                              </sap:WorkflowViewStateService.ViewState>
+                            </ui:LogMessage>
+                            <If Condition="[String.IsNullOrWhiteSpace(currentDataRow(Config(&quot;C_SuiteExecutiveMailIdColName&quot;)).ToString) _&#xA;    OrElse currentDataRow(Config(&quot;C_SuiteExecutiveMailIdColName&quot;)).ToString.Trim.ToUpper = &quot;NA&quot;]" DisplayName="If- Append items to collection" sap:VirtualizedContainerService.HintSize="458,964" sap2010:WorkflowViewState.IdRef="If_6">
+                              <If.Then>
+                                <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="416,397" sap2010:WorkflowViewState.IdRef="Sequence_70">
+                                  <sap:WorkflowViewStateService.ViewState>
+                                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                    </scg:Dictionary>
+                                  </sap:WorkflowViewStateService.ViewState>
+                                  <uasc:AppendItemToCollection x:TypeArguments="upat:TaskUserAssignment" Collection="[UserAssignments]" DisplayName="Append Items to Collection" sap:VirtualizedContainerService.HintSize="382,173" sap2010:WorkflowViewState.IdRef="AppendItemToCollection`1_3" Result="[AllUserAssignments]">
+                                    <uasc:AppendItemToCollection.Items>
+                                      <scg:List x:TypeArguments="InArgument(upat:TaskUserAssignment)" Capacity="4">
+                                        <InArgument x:TypeArguments="upat:TaskUserAssignment">[New TaskUserAssignment(Action.Id.Value,currentDataRow("C-SuiteMemberEmail").ToString)]</InArgument>
+                                      </scg:List>
+                                    </uasc:AppendItemToCollection.Items>
+                                  </uasc:AppendItemToCollection>
+                                  <ui:LogMessage DisplayName="Log the email of the C-Suite member without Executive Assistant" sap:VirtualizedContainerService.HintSize="382,164" sap2010:WorkflowViewState.IdRef="LogMessage_60" Level="Info" Message="[&quot;Assigned only C-Suite Named: &quot;+currentDataRow(&quot;C-SuiteMemberEmail&quot;).ToString+&quot; as Excecutive is Not There&quot;]" />
+                                </Sequence>
+                              </If.Then>
+                              <If.Else>
+                                <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="416,397" sap2010:WorkflowViewState.IdRef="Sequence_71">
+                                  <sap:WorkflowViewStateService.ViewState>
+                                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                    </scg:Dictionary>
+                                  </sap:WorkflowViewStateService.ViewState>
+                                  <uasc:AppendItemToCollection x:TypeArguments="upat:TaskUserAssignment" Collection="[UserAssignments]" DisplayName="Append task user assignments to a collection" sap:VirtualizedContainerService.HintSize="382,173" sap2010:WorkflowViewState.IdRef="AppendItemToCollection`1_2" Result="[AllUserAssignments]">
+                                    <uasc:AppendItemToCollection.Items>
+                                      <scg:List x:TypeArguments="InArgument(upat:TaskUserAssignment)" Capacity="4">
+                                        <InArgument x:TypeArguments="upat:TaskUserAssignment">[New TaskUserAssignment(Action.Id.Value,currentDataRow("C-SuiteMemberEmail").ToString)]</InArgument>
+                                        <InArgument x:TypeArguments="upat:TaskUserAssignment">[New TaskUserAssignment(Action.Id.Value,currentDataRow(Config("C_SuiteExecutiveMailIdColName")).ToString)]</InArgument>
+                                      </scg:List>
+                                    </uasc:AppendItemToCollection.Items>
+                                  </uasc:AppendItemToCollection>
+                                  <ui:LogMessage DisplayName="Log the email of the C-Suite member" sap:VirtualizedContainerService.HintSize="382,164" sap2010:WorkflowViewState.IdRef="LogMessage_61" Level="Info" Message="[&quot;Assigned Task to C-Suite Named: &quot;+currentDataRow(&quot;C-SuiteMemberEmail&quot;).ToString+&quot;and &quot;+currentDataRow(Config(&quot;C_SuiteExecutiveMailIdColName&quot;)).ToString]" />
+                                </Sequence>
+                              </If.Else>
+                            </If>
+                            <upat:AssignTasks FailedTaskAssignments="{x:Null}" TimeoutMs="{x:Null}" DisplayName="Assign tasks based on email" EnableMultipleAssignments="True" FolderPath="New_Finance/Finance &amp; Accounting/COE-33334_ERM" Group="[String.Join(&quot;, &quot;, {&quot;akanksha.lohar@uipath.com&quot;, &quot;aryan.shrivastava@uipath.com&quot;})]" sap:VirtualizedContainerService.HintSize="458,320" sap2010:WorkflowViewState.IdRef="AssignTasks_1" MigrateV144="False" TaskAssignmentType="Assign" TaskId="[Action.Id.Value]" TaskUserAssignments="[AllUserAssignments]" UserNameOrEmail="[currentDataRow(&quot;C-SuiteMemberEmail&quot;).ToString]">
+                              <upat:AssignTasks.AssignmentCriteria>
+                                <upat:Criteria Description="SingleUserDescription" Id="SingleUser" Name="Activity_AssignTasks_AssignmentCriteria_SingleUserName" />
+                              </upat:AssignTasks.AssignmentCriteria>
+                            </upat:AssignTasks>
+                            <ui:LogMessage DisplayName="Log task assignment information" sap:VirtualizedContainerService.HintSize="458,173" sap2010:WorkflowViewState.IdRef="LogMessage_40" Level="Info" Message="[&quot;Task is Assigned to User: &quot;+currentDataRow(&quot;C-SuiteMemberEmail&quot;).ToString]" />
+                            <uda:CreateEntityRecord x:TypeArguments="r:RiskScoringAppTaskRecords" InputEntity="{x:Null}" IsInRecordView="{x:Null}" OutputEntity="{x:Null}" VisibleDynamicPropertiesInfo="{x:Null}" ContinueOnError="False" DisplayName="Create RiskScoringAppTaskRecords entity record." EntityId="e2ef88d2-3fe6-f011-8196-00224882fdd3" ExpansionDepth="2" sap:VirtualizedContainerService.HintSize="458,409" sap2010:WorkflowViewState.IdRef="CreateEntityRecord`1_1" InputEntityInFieldView="[new RiskScoringCreation.RiskScoringAppTaskRecords() With {  .ActionUrl = Action.ActionUrl,  .CSuiteMail = currentDataRow(&quot;C-SuiteMemberEmail&quot;).ToString,  .ExecutiveMail = currentDataRow(Config(&quot;C_SuiteExecutiveNameColName&quot;)).ToString,  .ReferenceKey = ReferenceKey,  .TaskID = Action.Id.Value.ToString }]" TimeoutInMs="30000">
+                              <uda:CreateEntityRecord.State>
+                                <udam:RecordState>
+                                  <udam:RecordState.SelectedFields>
+                                    <scg:List x:TypeArguments="udam:DynamicEntityField" Capacity="5">
+                                      <udam:DynamicEntityField Id="7e8a3101-9beb-f011-8196-00224882fdd3" Name="ActionUrl">
+                                        <udam:DynamicEntityField.ArgumentValue>
+                                          <InArgument x:TypeArguments="x:String">[Action.ActionUrl]</InArgument>
+                                        </udam:DynamicEntityField.ArgumentValue>
+                                      </udam:DynamicEntityField>
+                                      <udam:DynamicEntityField Id="ecef88d2-3fe6-f011-8196-00224882fdd3" Name="CSuiteMail">
+                                        <udam:DynamicEntityField.ArgumentValue>
+                                          <InArgument x:TypeArguments="x:String">[currentDataRow("C-SuiteMemberEmail").ToString]</InArgument>
+                                        </udam:DynamicEntityField.ArgumentValue>
+                                      </udam:DynamicEntityField>
+                                      <udam:DynamicEntityField Id="7d8a3101-9beb-f011-8196-00224882fdd3" Name="ExecutiveMail">
+                                        <udam:DynamicEntityField.ArgumentValue>
+                                          <InArgument x:TypeArguments="x:String">[currentDataRow(Config("C_SuiteExecutiveNameColName")).ToString]</InArgument>
+                                        </udam:DynamicEntityField.ArgumentValue>
+                                      </udam:DynamicEntityField>
+                                      <udam:DynamicEntityField Id="eeef88d2-3fe6-f011-8196-00224882fdd3" Name="ReferenceKey">
+                                        <udam:DynamicEntityField.ArgumentValue>
+                                          <InArgument x:TypeArguments="x:String">[ReferenceKey]</InArgument>
+                                        </udam:DynamicEntityField.ArgumentValue>
+                                      </udam:DynamicEntityField>
+                                      <udam:DynamicEntityField Id="edef88d2-3fe6-f011-8196-00224882fdd3" Name="TaskID">
+                                        <udam:DynamicEntityField.ArgumentValue>
+                                          <InArgument x:TypeArguments="x:String">[Action.Id.Value.ToString]</InArgument>
+                                        </udam:DynamicEntityField.ArgumentValue>
+                                      </udam:DynamicEntityField>
+                                    </scg:List>
+                                  </udam:RecordState.SelectedFields>
+                                </udam:RecordState>
+                              </uda:CreateEntityRecord.State>
+                            </uda:CreateEntityRecord>
+                            <ui:RetryScope DisplayName="Retry sending email with action URL" sap:VirtualizedContainerService.HintSize="458,692" sap2010:WorkflowViewState.IdRef="RetryScope_4" NumberOfRetries="[CInt(Config(&quot;RetryNumber&quot;))]" RetryInterval="00:00:05">
+                              <ui:RetryScope.ActivityBody>
+                                <ActivityAction>
+                                  <Sequence DisplayName="Action" sap:VirtualizedContainerService.HintSize="416,485" sap2010:WorkflowViewState.IdRef="Sequence_46">
+                                    <sap:WorkflowViewStateService.ViewState>
+                                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                      </scg:Dictionary>
+                                    </sap:WorkflowViewStateService.ViewState>
+                                    <umam:SendMailConnections ArgumentAttachmentPaths="{x:Null}" AttachmentList="{x:Null}" AttachmentPaths="{x:Null}" Attachments="{x:Null}" Bcc="{x:Null}" ConnectionAccountName="{x:Null}" ContinueOnError="{x:Null}" Mailbox="{x:Null}" MailboxBackup="{x:Reference __ReferenceID0}" ReplyTo="{x:Null}" TextBody="{x:Null}" AttachmentInputMode="Existing" AuthScopesInvalid="False" Body="[Config(&quot;EmailBodyActionAppC-Suite&quot;).Replace(&quot;{username}&quot;,currentDataRow(Config(&quot;C-SuiteNamesColName&quot;)).ToString).Replace(&quot;{ActionUrl}&quot;,Action.ActionUrl)]" Cc="[New String(){currentDataRow(Config(&quot;C_SuiteExecutiveMailIdColName&quot;)).ToString}]" ConnectionId="96e75136-ae3a-4958-a4a0-d26e2f151925" DisplayName="Send email with risk scoring information" sap:VirtualizedContainerService.HintSize="382,425" sap2010:WorkflowViewState.IdRef="SendMailConnections_1" Importance="Normal" InputType="HTML" SaveAsDraft="False" Subject="[Config(&quot;EmailSubject_C-Suite&quot;)]" To="[New List(Of String) From {currentDataRow(&quot;C-SuiteMemberEmail&quot;).ToString()}]" UseConnectionService="True" UseSharedMailbox="False">
+                                      <umam:SendMailConnections.AttachmentsBackup>
+                                        <usau:BackupSlot x:TypeArguments="umame:AttachmentInputMode" StoredValue="Existing">
+                                          <usau:BackupSlot.BackupValues>
+                                            <scg:Dictionary x:TypeArguments="umame:AttachmentInputMode, scg:List(x:Object)" />
+                                          </usau:BackupSlot.BackupValues>
+                                        </usau:BackupSlot>
+                                      </umam:SendMailConnections.AttachmentsBackup>
+                                      <umam:SendMailConnections.InputTypeBackup>
+                                        <usau:BackupSlot x:TypeArguments="umame:BodyInputType" StoredValue="HTML">
+                                          <usau:BackupSlot.BackupValues>
+                                            <scg:List x:TypeArguments="x:Object" x:Key="HTML" Capacity="1">
+                                              <InArgument x:TypeArguments="x:String">[in_MailBody.Replace("{username}",currentDataRow("Name").ToString).Replace("{ActionUrl}",Action.ActionUrl)]</InArgument>
+                                            </scg:List>
+                                            <scg:List x:TypeArguments="x:Object" x:Key="TEXT" Capacity="1">
+                                              <InArgument x:TypeArguments="x:String">[MailTemplate.Replace("{username}",currentDataRow("Name").ToString).Replace("{ActionUrl}",Action.ActionUrl)]</InArgument>
+                                            </scg:List>
+                                          </usau:BackupSlot.BackupValues>
+                                        </usau:BackupSlot>
+                                      </umam:SendMailConnections.InputTypeBackup>
+                                      <umam:SendMailConnections.MailboxArg>
+                                        <umamm:MailboxArgument SharedMailbox="{x:Null}" UseSharedMailbox="False">
+                                          <umamm:MailboxArgument.Backup>
+                                            <usau:BackupSlot x:TypeArguments="umame:MailboxSelectionMode" x:Name="__ReferenceID0" StoredValue="NoMailbox">
+                                              <usau:BackupSlot.BackupValues>
+                                                <scg:Dictionary x:TypeArguments="umame:MailboxSelectionMode, scg:List(x:Object)" />
+                                              </usau:BackupSlot.BackupValues>
+                                            </usau:BackupSlot>
+                                          </umamm:MailboxArgument.Backup>
+                                        </umamm:MailboxArgument>
+                                      </umam:SendMailConnections.MailboxArg>
+                                    </umam:SendMailConnections>
+                                  </Sequence>
+                                </ActivityAction>
+                              </ui:RetryScope.ActivityBody>
+                              <ui:RetryScope.Condition>
+                                <ActivityFunc x:TypeArguments="x:Boolean" />
+                              </ui:RetryScope.Condition>
+                              <sap:WorkflowViewStateService.ViewState>
+                                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                  <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                </scg:Dictionary>
+                              </sap:WorkflowViewStateService.ViewState>
+                            </ui:RetryScope>
+                            <ui:LogMessage DisplayName="Log the information about the sent mail." sap:VirtualizedContainerService.HintSize="458,167.33333333333334" sap2010:WorkflowViewState.IdRef="LogMessage_41" Level="Info" Message="[&quot;Mail is sent to : &quot;+currentDataRow(Config(&quot;C-SuiteNamesColName&quot;)).ToString]" />
+                          </Sequence>
+                        </ActivityAction>
+                      </ui:ForEach.Body>
+                      <sap:WorkflowViewStateService.ViewState>
+                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                          <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                          <x:Boolean x:Key="IsAnnotationDocked">True</x:Boolean>
+                        </scg:Dictionary>
+                      </sap:WorkflowViewStateService.ViewState>
+                    </ui:ForEach>
+                    <ui:InvokeWorkflowFile ArgumentsVariable="{x:Null}" ContinueOnError="{x:Null}" DisplayName="SurveySent_C-suite - Invoke Workflow File (Workflows\SurveySent_C-suite.xaml)" sap:VirtualizedContainerService.HintSize="526,177.33333333333334" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_4" UnSafe="False" WorkflowFileName="Workflows\SurveySent_C-suite.xaml">
+                      <ui:InvokeWorkflowFile.Arguments>
+                        <InArgument x:TypeArguments="scg:Dictionary(x:String, x:String)" x:Key="in_Config">[Config]</InArgument>
+                      </ui:InvokeWorkflowFile.Arguments>
+                    </ui:InvokeWorkflowFile>
+                    <ui:LogMessage DisplayName="Log the current state of the action" sap:VirtualizedContainerService.HintSize="526,167.33333333333334" sap2010:WorkflowViewState.IdRef="LogMessage_42" Level="Info" Message="[&quot;Action is in State: &quot;+ActionTaken]" />
+                  </Sequence>
+                  <ui:DeleteFolderX DisplayName="Delete a specified folder" sap:VirtualizedContainerService.HintSize="450,112" sap2010:WorkflowViewState.IdRef="DeleteFolderX_1" Path="[strNewFolderPath]" Recursive="True" />
+                  <ui:LogMessage DisplayName="Log an informational message about folder deletion" sap:VirtualizedContainerService.HintSize="450,173" sap2010:WorkflowViewState.IdRef="LogMessage_62" Level="Info" Message="[strNewFolderPath+&quot; Folder is Deleted&quot;]" />
+                  <Assign DisplayName="Assign isSuccess value to True" sap:VirtualizedContainerService.HintSize="450,114" sap2010:WorkflowViewState.IdRef="Assign_30">
+                    <Assign.To>
+                      <OutArgument x:TypeArguments="x:Boolean">[isSuccess]</OutArgument>
+                    </Assign.To>
+                    <Assign.Value>
+                      <InArgument x:TypeArguments="x:Boolean">True</InArgument>
+                    </Assign.Value>
+                  </Assign>
+                  <ui:LogMessage DisplayName="Log successful risk scoring survey creation" sap:VirtualizedContainerService.HintSize="450,164" sap2010:WorkflowViewState.IdRef="LogMessage_44" Level="Info" Message="[&quot;Successfully Created Risk Scoring Survey&quot;]" />
+                </Sequence>
+              </TryCatch.Try>
+              <TryCatch.Catches>
+                <Catch x:TypeArguments="s:Exception" sap:VirtualizedContainerService.HintSize="598.6666666666666,23.333333333333332" sap2010:WorkflowViewState.IdRef="Catch`1_4">
+                  <sap:WorkflowViewStateService.ViewState>
+                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                      <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                      <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                    </scg:Dictionary>
+                  </sap:WorkflowViewStateService.ViewState>
+                  <ActivityAction x:TypeArguments="s:Exception">
+                    <ActivityAction.Argument>
+                      <DelegateInArgument x:TypeArguments="s:Exception" Name="exception" />
+                    </ActivityAction.Argument>
+                    <Sequence sap:VirtualizedContainerService.HintSize="484,1451" sap2010:WorkflowViewState.IdRef="Sequence_66">
+                      <sap:WorkflowViewStateService.ViewState>
+                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                          <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                        </scg:Dictionary>
+                      </sap:WorkflowViewStateService.ViewState>
+                      <ui:LogMessage DisplayName="Log error message during risk scoring creation" sap:VirtualizedContainerService.HintSize="450,173" sap2010:WorkflowViewState.IdRef="LogMessage_53" Level="Info" Message="[&quot;Exception Occurred is &quot;+exception.Message+&quot; and its Source is &quot;+exception.Source]" />
+                      <ui:LogMessage DisplayName="Log message indicating the process is retrying" sap:VirtualizedContainerService.HintSize="450,173" sap2010:WorkflowViewState.IdRef="LogMessage_54" Level="Info" Message="[&quot;Current Retry Count is: &quot;+intRetryCount.ToString]" />
+                      <Assign DisplayName="Increment the retry count" sap:VirtualizedContainerService.HintSize="450,114" sap2010:WorkflowViewState.IdRef="Assign_28">
+                        <Assign.To>
+                          <OutArgument x:TypeArguments="x:Int32">[intRetryCount]</OutArgument>
+                        </Assign.To>
+                        <Assign.Value>
+                          <InArgument x:TypeArguments="x:Int32">[intRetryCount+1]</InArgument>
+                        </Assign.Value>
+                      </Assign>
+                      <ui:LogMessage DisplayName="Log the retry count" sap:VirtualizedContainerService.HintSize="450,173" sap2010:WorkflowViewState.IdRef="LogMessage_55" Level="Info" Message="[&quot;Retried the Process for = &quot;+intRetryCount.ToString]" />
+                      <If Condition="[intRetryCount = CInt(Config(&quot;RetryNumber&quot;))]" DisplayName="If RetryCount = Retry Number in Config, invoke screenshot process" sap:VirtualizedContainerService.HintSize="450,653" sap2010:WorkflowViewState.IdRef="If_5">
+                        <sap:WorkflowViewStateService.ViewState>
+                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                            <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                            <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                          </scg:Dictionary>
+                        </sap:WorkflowViewStateService.ViewState>
+                        <If.Then>
+                          <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="416,394" sap2010:WorkflowViewState.IdRef="Sequence_65">
+                            <sap:WorkflowViewStateService.ViewState>
+                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                              </scg:Dictionary>
+                            </sap:WorkflowViewStateService.ViewState>
+                            <ui:InvokeProcess ArgumentsVariable="{x:Null}" ContinueOnError="{x:Null}" DisplayName="Invoke COE-33334_ERM_TakeScreenshot process" FolderPath="New_Finance/Finance &amp; Accounting/COE-33334_ERM/COE33334_UNATT/COE33334_ERM_Solution" sap:VirtualizedContainerService.HintSize="382,334" sap2010:WorkflowViewState.IdRef="InvokeProcess_4" ProcessName="COE33334_ERM_TakeScreenshot" UsePackage="False">
+                              <ui:InvokeProcess.Arguments>
+                                <InArgument x:TypeArguments="x:String" x:Key="in_in_SEMailSubject">[exception.GetType().ToString+" Exception Occured"]</InArgument>
+                                <InArgument x:TypeArguments="x:String" x:Key="in_ProcessName">COE33334_ERM_RS_Creation</InArgument>
+                                <InArgument x:TypeArguments="x:String" x:Key="in_ExceptionSource">[exception.Source]</InArgument>
+                                <InArgument x:TypeArguments="x:String" x:Key="in_ExceptionMessage">[exception.Message]</InArgument>
+                              </ui:InvokeProcess.Arguments>
+                            </ui:InvokeProcess>
+                          </Sequence>
+                        </If.Then>
+                        <If.Else>
+                          <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="416,89" sap2010:WorkflowViewState.IdRef="Sequence_67">
+                            <sap:WorkflowViewStateService.ViewState>
+                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                              </scg:Dictionary>
+                            </sap:WorkflowViewStateService.ViewState>
+                          </Sequence>
+                        </If.Else>
+                      </If>
+                      <Assign DisplayName="Assign isSuccess value to False" sap:VirtualizedContainerService.HintSize="450,105" sap2010:WorkflowViewState.IdRef="Assign_31">
+                        <Assign.To>
+                          <OutArgument x:TypeArguments="x:Boolean">[isSuccess]</OutArgument>
+                        </Assign.To>
+                        <Assign.Value>
+                          <InArgument x:TypeArguments="x:Boolean">False</InArgument>
+                        </Assign.Value>
+                      </Assign>
+                    </Sequence>
+                  </ActivityAction>
+                </Catch>
+              </TryCatch.Catches>
+            </TryCatch>
+          </Sequence>
+        </ActivityAction>
+      </ui:RetryScope.ActivityBody>
+      <ui:RetryScope.Condition>
+        <ActivityFunc x:TypeArguments="x:Boolean">
+          <ui:CheckTrue ErrorMessage="{x:Null}" DisplayName="Check if a variable is true." Expression="[isSuccess = True]" sap:VirtualizedContainerService.HintSize="558,129" sap2010:WorkflowViewState.IdRef="CheckTrue_1" />
+        </ActivityFunc>
+      </ui:RetryScope.Condition>
+    </ui:RetryScope>
+  </Sequence>
+</Activity>

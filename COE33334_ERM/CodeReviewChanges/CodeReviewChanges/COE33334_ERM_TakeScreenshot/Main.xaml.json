@@ -1,0 +1,57 @@
+{
+  "DisplayName": "Main",
+  "Tooltip": null,
+  "HelpLink": null,
+  "Color": null,
+  "OriginalIconFileName": null,
+  "Arguments": [
+    {
+      "Name": "in_in_SEMailSubject",
+      "DisplayName": "in_in_SEMailSubject",
+      "Category": null,
+      "Tooltip": null,
+      "Placeholder": "Test Exception",
+      "Widget": null,
+      "IsRequired": false,
+      "IsPrincipal": true,
+      "ArgumentType": 0,
+      "DataSourceItems": null
+    },
+    {
+      "Name": "in_ProcessName",
+      "DisplayName": "in_ProcessName",
+      "Category": null,
+      "Tooltip": null,
+      "Placeholder": "ERM Agent",
+      "Widget": null,
+      "IsRequired": false,
+      "IsPrincipal": true,
+      "ArgumentType": 0,
+      "DataSourceItems": null
+    },
+    {
+      "Name": "in_ExceptionSource",
+      "DisplayName": "in_ExceptionSource",
+      "Category": null,
+      "Tooltip": null,
+      "Placeholder": "x.mal",
+      "Widget": null,
+      "IsRequired": false,
+      "IsPrincipal": true,
+      "ArgumentType": 0,
+      "DataSourceItems": null
+    },
+    {
+      "Name": "in_ExceptionMessage",
+      "DisplayName": "in_ExceptionMessage",
+      "Category": null,
+      "Tooltip": null,
+      "Placeholder": "This is the test mail we are getting",
+      "Widget": null,
+      "IsRequired": false,
+      "IsPrincipal": true,
+      "ArgumentType": 0,
+      "DataSourceItems": null
+    }
+  ]
+}

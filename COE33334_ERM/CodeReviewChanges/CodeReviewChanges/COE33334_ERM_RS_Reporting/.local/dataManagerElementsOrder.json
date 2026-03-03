@@ -1,0 +1,208 @@
+{
+  "Workflows": [
+    {
+      "Path": null,
+      "SortBy": 0,
+      "VariablesSectionElementsOrder": [],
+      "ArgumentsSectionElementsOrder": null,
+      "ConstantsSectionElementsOrder": [],
+      "AddedNamespaces": null
+    },
+    {
+      "Path": "Workflows/FollowUpC-Suite.xaml",
+      "SortBy": 0,
+      "VariablesSectionElementsOrder": [
+        "strEscalationMailTabledata&Sequence_32",
+        "Survey_Sent_Date&Sequence_1",
+        "First_Follow_Up&Sequence_1",
+        "Second_Follow_Up&Sequence_1",
+        "Escalation_Date&Sequence_1",
+        "FollowUpCSuiteRecords&Sequence_17",
+        "dt_EscalationMailData&Sequence_17",
+        "CSuiteEmail&Sequence_19"
+      ],
+      "ArgumentsSectionElementsOrder": [
+        "in_Config"
+      ],
+      "ConstantsSectionElementsOrder": [],
+      "AddedNamespaces": null
+    },
+    {
+      "Path": "Main.xaml",
+      "SortBy": 0,
+      "VariablesSectionElementsOrder": [
+        "isSuccess&Sequence_1",
+        "Config&Sequence_1",
+        "EntityRecords&Sequence_1",
+        "intRetryCount&Sequence_1",
+        "strFolderpath&Sequence_1",
+        "NewFolderpath&Sequence_1"
+      ],
+      "ArgumentsSectionElementsOrder": [
+        "in_TaskName",
+        "out_PendingUsers",
+        "out_TaskOutcome"
+      ],
+      "ConstantsSectionElementsOrder": [],
+      "AddedNamespaces": null
+    },
+    {
+      "Path": "SurveySent_CSuite.xaml",
+      "SortBy": 0,
+      "VariablesSectionElementsOrder": [
+        "bool_ReportFileExists&Sequence_1",
+        "dt_ReportData&Sequence_4",
+        "riskowners&Sequence_4",
+        "TaskLookup&Sequence_4",
+        "LatestDate&Sequence_11"
+      ],
+      "ArgumentsSectionElementsOrder": [
+        "in_Folderpath",
+        "in_TaskName"
+      ],
+      "ConstantsSectionElementsOrder": [],
+      "AddedNamespaces": null
+    },
+    {
+      "Path": "RiskScoring Response Captured(C-Suite).xaml",
+      "SortBy": 0,
+      "VariablesSectionElementsOrder": [
+        "TotalCount&Sequence_2",
+        "CountYes&Sequence_2",
+        "boolFileExists&Sequence_1",
+        "dt_ReportData&Sequence_2",
+        "CurrentUser&Sequence_6",
+        "ResponseLookup&Sequence_8",
+        "LookupCurrentUser&Sequence_8"
+      ],
+      "ArgumentsSectionElementsOrder": [
+        "out_PendingUsers",
+        "in_Folderpath",
+        "in_taskName"
+      ],
+      "ConstantsSectionElementsOrder": [],
+      "AddedNamespaces": null
+    },
+    {
+      "Path": "Workflows/RiskScoring Response Captured(C-Suite).xaml",
+      "SortBy": 0,
+      "VariablesSectionElementsOrder": [
+        "CSuiteCountEntity&Sequence_21",
+        "ResponseFolder&Sequence_1",
+        "EntityRecords&Sequence_1",
+        "TotalCount&Sequence_1",
+        "CountYes&Sequence_1",
+        "CurrentUser&Sequence_30"
+      ],
+      "ArgumentsSectionElementsOrder": [
+        "in_Config",
+        "in_Folderpath",
+        "out_PendingUsers"
+      ],
+      "ConstantsSectionElementsOrder": [],
+      "AddedNamespaces": null
+    },
+    {
+      "Path": "Workflows/FollowUpSurveySME.xaml",
+      "SortBy": 0,
+      "VariablesSectionElementsOrder": [
+        "FollowUpSME&Sequence_1",
+        "Second_Follow_Up&Sequence_1",
+        "First_Follow_Up&Sequence_1",
+        "Survey_Sent_Date&Sequence_1",
+        "Escalation_Date&Sequence_1",
+        "Email&Sequence_22"
+      ],
+      "ArgumentsSectionElementsOrder": [
+        "in_Config"
+      ],
+      "ConstantsSectionElementsOrder": [],
+      "AddedNamespaces": null
+    },
+    {
+      "Path": "Workflows/ResponseCapturedSME.xaml",
+      "SortBy": 0,
+      "VariablesSectionElementsOrder": [
+        "EntityRecordsSME&Sequence_16"
+      ],
+      "ArgumentsSectionElementsOrder": [
+        "in_Config"
+      ],
+      "ConstantsSectionElementsOrder": [],
+      "AddedNamespaces": null
+    },
+    {
+      "Path": "Workflows/SurveyCreation.xaml",
+      "SortBy": 0,
+      "VariablesSectionElementsOrder": [
+        "bool_ReportFileExists&Sequence_1",
+        "dt_ReportData&Sequence_4",
+        "riskowners&Sequence_4",
+        "TaskLookup&Sequence_4",
+        "LatestDate&Sequence_11"
+      ],
+      "ArgumentsSectionElementsOrder": [
+        "in_Config",
+        "in_TaskName",
+        "in_Folderpath"
+      ],
+      "ConstantsSectionElementsOrder": [],
+      "AddedNamespaces": null
+    },
+    {
+      "Path": "Workflows/UpdateTrackingFile.xaml",
+      "SortBy": 0,
+      "VariablesSectionElementsOrder": [
+        "bool_fileExists&Sequence_1",
+        "riskOwner&Sequence_2",
+        "meetInviteSentCol&Sequence_2",
+        "meetDateTimeCol&Sequence_2"
+      ],
+      "ArgumentsSectionElementsOrder": [
+        "in_meetingDateTime",
+        "in_userMail",
+        "in_Folderpath"
+      ],
+      "ConstantsSectionElementsOrder": [],
+      "AddedNamespaces": null
+    },
+    {
+      "Path": "Workflows/ProcessCompleted.xaml",
+      "SortBy": 0,
+      "VariablesSectionElementsOrder": [],
+      "ArgumentsSectionElementsOrder": [
+        "in_Folderpath",
+        "in_Config"
+      ],
+      "ConstantsSectionElementsOrder": [],
+      "AddedNamespaces": null
+    },
+    {
+      "Path": "Test.xaml",
+      "SortBy": 0,
+      "VariablesSectionElementsOrder": [
+        "systemfolder&Sequence_1",
+        "strUsername&Sequence_1"
+      ],
+      "ArgumentsSectionElementsOrder": [],
+      "ConstantsSectionElementsOrder": [],
+      "AddedNamespaces": null
+    },
+    {
+      "Path": "Workflows/DataTableToHtmlText.xaml",
+      "SortBy": 0,
+      "VariablesSectionElementsOrder": [
+        "intIndex&Sequence_3",
+        "strHeaderTagth&Sequence_3",
+        "strTdTag&Sequence_3",
+        "strTableTagtd&Sequence_3"
+      ],
+      "ArgumentsSectionElementsOrder": [
+        "out_strHtmlText",
+        "in_dt_InputDatatable"
+      ],
+      "ConstantsSectionElementsOrder": [],
+      "AddedNamespaces": null
+    }
+  ]
+}

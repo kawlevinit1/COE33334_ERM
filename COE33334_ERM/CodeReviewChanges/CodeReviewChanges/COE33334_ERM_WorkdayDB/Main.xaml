@@ -1,0 +1,1409 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="Main" sap2010:WorkflowViewState.IdRef="ActivityBuilder_1" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:de="clr-namespace:DataService.Entities;assembly=DataService.DataService.Entities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:s="clr-namespace:System;assembly=System.Private.CoreLib" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sd="clr-namespace:System.Data;assembly=System.Data.Common" xmlns:sd1="clr-namespace:System.Data;assembly=Studio.Generated.TypedDataTable0" xmlns:uda="clr-namespace:UiPath.DataService.Activities;assembly=UiPath.DataService.Activities.Core" xmlns:udam="clr-namespace:UiPath.DataService.Activities.Models;assembly=UiPath.DataService.Activities.Core" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:umae="clr-namespace:UiPath.MicrosoftOffice365.Activities.Excel;assembly=UiPath.MicrosoftOffice365.Activities" xmlns:umaee="clr-namespace:UiPath.MicrosoftOffice365.Activities.Excel.Enums;assembly=UiPath.MicrosoftOffice365.Activities" xmlns:umafe="clr-namespace:UiPath.MicrosoftOffice365.Activities.Files.Enums;assembly=UiPath.MicrosoftOffice365.Activities" xmlns:umafm="clr-namespace:UiPath.MicrosoftOffice365.Activities.Files.Models;assembly=UiPath.MicrosoftOffice365.Activities" xmlns:umam="clr-namespace:UiPath.MicrosoftOffice365.Activities.Mail;assembly=UiPath.MicrosoftOffice365.Activities" xmlns:umame="clr-namespace:UiPath.MicrosoftOffice365.Activities.Mail.Enums;assembly=UiPath.MicrosoftOffice365.Activities" xmlns:umamm="clr-namespace:UiPath.MicrosoftOffice365.Activities.Mail.Models;assembly=UiPath.MicrosoftOffice365.Activities" xmlns:umas="clr-namespace:UiPath.MicrosoftOffice365.Activities.Sharepoint;assembly=UiPath.MicrosoftOffice365.Activities" xmlns:umec="clr-namespace:UiPath.MicrosoftOffice365.Excel.Contracts;assembly=UiPath.MicrosoftOffice365" xmlns:umem="clr-namespace:UiPath.MicrosoftOffice365.Excel.Models;assembly=UiPath.MicrosoftOffice365" xmlns:upama="clr-namespace:UiPath.Persistence.Activities.Model.Apps;assembly=UiPath.Persistence.Activities" xmlns:upat="clr-namespace:UiPath.Persistence.Activities.Tasks;assembly=UiPath.Persistence.Activities" xmlns:upau="clr-namespace:UiPath.Persistence.Activities.UserAction;assembly=UiPath.Persistence.Activities" xmlns:usau="clr-namespace:UiPath.Shared.Activities.Utils;assembly=UiPath.MicrosoftOffice365.Activities" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <TextExpression.NamespacesForImplementation>
+    <scg:List x:TypeArguments="x:String" Capacity="132">
+      <x:String>System</x:String>
+      <x:String>UiPath.DataService.Activities</x:String>
+      <x:String>UiPath.DataService.Definition</x:String>
+      <x:String>UiPath.DataService.Activities.Models</x:String>
+      <x:String>UiPath.Shared.Activities</x:String>
+      <x:String>System.Activities</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>UiPath.ConnectionClient.Contracts</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>Microsoft.VisualBasic.Activities</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Net.Mail</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>System.Windows.Markup</x:String>
+      <x:String>System.Security</x:String>
+      <x:String>UiPath.Database</x:String>
+      <x:String>UiPath.Database.Activities</x:String>
+      <x:String>System.Reflection</x:String>
+      <x:String>System.Linq.Expressions</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+      <x:String>System.ComponentModel</x:String>
+      <x:String>System.Xml.Serialization</x:String>
+      <x:String>UiPath.Excel</x:String>
+      <x:String>UiPath.Platform.ResourceHandling</x:String>
+      <x:String>UiPath.Excel.Activities</x:String>
+      <x:String>UiPath.DataTableUtilities</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Activities.Excel.Enums</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Enums</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Excel.Models</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Activities.Files.Models</x:String>
+      <x:String>UiPath.Shared.Activities.Utils</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Activities.Files.Enums</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Files.Models</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Activities.Excel</x:String>
+      <x:String>UiPath.Shared.Activities.ConnectionService.Contracts</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Activities.Contracts</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Activities.Files.Contracts</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Activities</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Excel.Contracts</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Activities.Sharepoint</x:String>
+      <x:String>System.Numerics</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Models</x:String>
+      <x:String>UiPath.Shared.Services.Graph.Mail.Models</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Activities.Mail.Models</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Activities.Mail.Enums</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Activities.Mail</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Excel</x:String>
+      <x:String>UiPath.MicrosoftOffice365</x:String>
+      <x:String>Newtonsoft.Json</x:String>
+      <x:String>Newtonsoft.Json.Linq</x:String>
+      <x:String>DataService.Entities</x:String>
+      <x:String>UiPath.Persistence.Activities.Model.Apps</x:String>
+      <x:String>UiPath.Persistence.Activities.Model.Task</x:String>
+      <x:String>UiPath.Persistence.Activities.UserAction</x:String>
+      <x:String>UiPath.Persistence.Activities.BaseTask</x:String>
+      <x:String>UiPath.Persistence.Activities</x:String>
+      <x:String>UiPath.Persistence.Activities.Tasks</x:String>
+      <x:String>GlobalVariablesNamespace</x:String>
+      <x:String>GlobalConstantsNamespace</x:String>
+      <x:String>UiPath.Core.Activities.Orchestrator</x:String>
+    </scg:List>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <scg:List x:TypeArguments="AssemblyReference" Capacity="128">
+      <AssemblyReference>DataService.DataService.Entities</AssemblyReference>
+      <AssemblyReference>Studio.Generated.TypedDataTable5</AssemblyReference>
+      <AssemblyReference>Studio.Generated.TypedDataTable4</AssemblyReference>
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>mscorlib</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>System.Collections</AssemblyReference>
+      <AssemblyReference>System.ComponentModel</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.EventBasedAsync</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.Primitives</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>System.Configuration.ConfigurationManager</AssemblyReference>
+      <AssemblyReference>System.Console</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System.Data.Common</AssemblyReference>
+      <AssemblyReference>System.Data.DataSetExtensions</AssemblyReference>
+      <AssemblyReference>System.Drawing</AssemblyReference>
+      <AssemblyReference>System.Drawing.Common</AssemblyReference>
+      <AssemblyReference>System.Drawing.Primitives</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.Linq.Expressions</AssemblyReference>
+      <AssemblyReference>System.Memory</AssemblyReference>
+      <AssemblyReference>System.Memory.Data</AssemblyReference>
+      <AssemblyReference>System.Net.Mail</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
+      <AssemblyReference>System.Private.Uri</AssemblyReference>
+      <AssemblyReference>System.Private.Xml</AssemblyReference>
+      <AssemblyReference>System.Reflection.DispatchProxy</AssemblyReference>
+      <AssemblyReference>System.Reflection.Metadata</AssemblyReference>
+      <AssemblyReference>System.Reflection.MetadataLoadContext</AssemblyReference>
+      <AssemblyReference>System.Reflection.TypeExtensions</AssemblyReference>
+      <AssemblyReference>System.Runtime.InteropServices</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
+      <AssemblyReference>System.Security.Permissions</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>UiPath.Database</AssemblyReference>
+      <AssemblyReference>UiPath.Database.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Workflow</AssemblyReference>
+      <AssemblyReference>WindowsBase</AssemblyReference>
+      <AssemblyReference>System.Linq.Async</AssemblyReference>
+      <AssemblyReference>System.Collections.NonGeneric</AssemblyReference>
+      <AssemblyReference>UiPath.Excel</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities</AssemblyReference>
+      <AssemblyReference>NPOI.Core</AssemblyReference>
+      <AssemblyReference>UiPath.MicrosoftOffice365.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.MicrosoftOffice365</AssemblyReference>
+      <AssemblyReference>UiPath.Testing.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Web.Activities</AssemblyReference>
+      <AssemblyReference>Studio.Generated.TypedDataTable0</AssemblyReference>
+      <AssemblyReference>System.Runtime.Numerics</AssemblyReference>
+      <AssemblyReference>System.Linq.Async.Queryable</AssemblyReference>
+      <AssemblyReference>System.Collections.Immutable</AssemblyReference>
+      <AssemblyReference>System.Linq.Parallel</AssemblyReference>
+      <AssemblyReference>System.Linq.Queryable</AssemblyReference>
+      <AssemblyReference>netstandard</AssemblyReference>
+      <AssemblyReference>UiPath.DataService.Activities.Core</AssemblyReference>
+      <AssemblyReference>UiPath.DataService.Definition</AssemblyReference>
+      <AssemblyReference>Studio.Generated.TypedDataTable1</AssemblyReference>
+      <AssemblyReference>Studio.Generated.TypedDataTable2</AssemblyReference>
+      <AssemblyReference>Studio.Generated.TypedDataTable3</AssemblyReference>
+      <AssemblyReference>Newtonsoft.Json</AssemblyReference>
+      <AssemblyReference>ConnectionClient</AssemblyReference>
+      <AssemblyReference>UiPath.DataService.Core</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.Annotations</AssemblyReference>
+      <AssemblyReference>UiPath.Persistence.Activities</AssemblyReference>
+      <AssemblyReference>System.CodeDom</AssemblyReference>
+      <AssemblyReference>Microsoft.VisualBasic.Core</AssemblyReference>
+      <AssemblyReference>Microsoft.VisualBasic.Forms</AssemblyReference>
+    </scg:List>
+  </TextExpression.ReferencesForImplementation>
+  <Sequence DisplayName="Main Sequence" sap:VirtualizedContainerService.HintSize="772,2722" sap2010:WorkflowViewState.IdRef="Sequence_1">
+    <Sequence.Variables>
+      <Variable x:TypeArguments="sd:DataTable" Name="dt_WorkdayInfo" />
+      <Variable x:TypeArguments="ui:DatabaseConnection" Name="DbConnection" />
+      <Variable x:TypeArguments="x:String" Name="Csuite" />
+      <Variable x:TypeArguments="sd:DataTable" Name="dt_Info" />
+      <Variable x:TypeArguments="x:Int32" Name="rowIndex" />
+      <Variable x:TypeArguments="x:String" Name="Trtag" />
+      <Variable x:TypeArguments="sd:DataTable" Name="dt_CsuiteInfo" />
+      <Variable x:TypeArguments="umem:RangeInformation" Name="RangeDetail" />
+      <Variable x:TypeArguments="scg:IList(de:COE33334ERMCSuiteInfo)" Name="outputRecordsEntity">
+        <sap:WorkflowViewStateService.ViewState>
+          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+            <x:String x:Key="SourceIdRef">QueryEntityRecords`1_2</x:String>
+            <x:String x:Key="SourcePropertyName">OutputRecords</x:String>
+          </scg:Dictionary>
+        </sap:WorkflowViewStateService.ViewState>
+      </Variable>
+      <Variable x:TypeArguments="upau:UserActionData" Name="TaskCreated" />
+      <Variable x:TypeArguments="scg:IList(de:COE33334ERMCSuiteInfo)" Name="UpdatedQueryRecords" />
+      <Variable x:TypeArguments="sd:DataTable" Name="dt_CsuiteEmpty" />
+      <Variable x:TypeArguments="sd:DataRow" Name="dtEmptyCsuiteInfoFirstRow" />
+      <Variable x:TypeArguments="x:String" Name="strFollowUpSentDate" />
+      <Variable x:TypeArguments="x:String" Name="strMailBody" />
+      <Variable x:TypeArguments="scg:Dictionary(x:String, x:String)" Name="Config" />
+      <Variable x:TypeArguments="x:Int32" Name="intNumberofRetries" />
+    </Sequence.Variables>
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <ui:ManualTrigger Result="{x:Null}" DisplayName="Manual Trigger" sap:VirtualizedContainerService.HintSize="600,68" sap2010:WorkflowViewState.IdRef="ManualTrigger_1">
+      <sap:WorkflowViewStateService.ViewState>
+        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+          <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+        </scg:Dictionary>
+      </sap:WorkflowViewStateService.ViewState>
+    </ui:ManualTrigger>
+    <ui:InvokeProcess ArgumentsVariable="{x:Null}" ContinueOnError="{x:Null}" OutputArguments="{x:Null}" DisplayName="Invoke process to read configuration file" FolderPath="New_Finance/Finance &amp; Accounting/COE-33334_ERM/COE33334_UNATT/COE33334_ERM_Solution" sap:VirtualizedContainerService.HintSize="600,48" sap2010:WorkflowViewState.IdRef="InvokeProcess_2" ProcessName="COE33334_ERM_ReadConfigFile" UsePackage="False">
+      <ui:InvokeProcess.Arguments>
+        <InArgument x:TypeArguments="s:String[]" x:Key="in_ConfigSheets">[{"ExternalBenchMarking"}]</InArgument>
+        <OutArgument x:TypeArguments="scg:Dictionary(x:String, x:String)" x:Key="out_Config">[Config]</OutArgument>
+      </ui:InvokeProcess.Arguments>
+      <sap:WorkflowViewStateService.ViewState>
+        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+          <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+        </scg:Dictionary>
+      </sap:WorkflowViewStateService.ViewState>
+    </ui:InvokeProcess>
+    <Assign DisplayName="Assign number of retries from configuration" sap:VirtualizedContainerService.HintSize="600,48" sap2010:WorkflowViewState.IdRef="Assign_53">
+      <Assign.To>
+        <OutArgument x:TypeArguments="x:Int32">[intNumberofRetries]</OutArgument>
+      </Assign.To>
+      <Assign.Value>
+        <InArgument x:TypeArguments="x:Int32">[Cint(Config("NumberofRetries").ToString)]</InArgument>
+      </Assign.Value>
+      <sap:WorkflowViewStateService.ViewState>
+        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+          <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+        </scg:Dictionary>
+      </sap:WorkflowViewStateService.ViewState>
+    </Assign>
+    <ui:RetryScope LogRetriedExceptions="{x:Null}" RetriedExceptionsLogLevel="{x:Null}" DisplayName="Update C-Suite information from Workday and send emails" sap:VirtualizedContainerService.HintSize="600,2486" sap2010:WorkflowViewState.IdRef="RetryScope_1" NumberOfRetries="[Cint(Config(&quot;MaxRetries&quot;).ToString)]">
+      <ui:RetryScope.ActivityBody>
+        <ActivityAction>
+          <Sequence DisplayName="Action" sap:VirtualizedContainerService.HintSize="600,2318" sap2010:WorkflowViewState.IdRef="Sequence_42">
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+            <TryCatch DisplayName="Try Catch" sap:VirtualizedContainerService.HintSize="570,2270" sap2010:WorkflowViewState.IdRef="TryCatch_1">
+              <sap:WorkflowViewStateService.ViewState>
+                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                  <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                </scg:Dictionary>
+              </sap:WorkflowViewStateService.ViewState>
+              <TryCatch.Try>
+                <Sequence DisplayName="Try" sap:VirtualizedContainerService.HintSize="570,2016" sap2010:WorkflowViewState.IdRef="Sequence_39">
+                  <sap:WorkflowViewStateService.ViewState>
+                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                    </scg:Dictionary>
+                  </sap:WorkflowViewStateService.ViewState>
+                  <ui:DatabaseConnect DisplayName="Connect to Workday database." sap:VirtualizedContainerService.HintSize="540,48" sap2010:WorkflowViewState.IdRef="DatabaseConnect_3" ProviderName="Microsoft.Data.SqlClient" ConnectionString="[String.Format(Config(&quot;WDDBConnectionString&quot;).ToString)]" DatabaseConnection="[DbConnection]">
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                  </ui:DatabaseConnect>
+                  <umae:ReadRangeConnections x:TypeArguments="sd:DataTable" BrowserParentItemId="{x:Null}" ConnectionAccountName="{x:Null}" ContinueOnError="{x:Null}" ItemIdBackup="{x:Reference __ReferenceID0}" ManualEntryDriveName="{x:Null}" ManualEntryItemFullPath="{x:Null}" ManualEntryItemId="{x:Null}" ManualEntryItemRelativePath="{x:Null}" ManualEntryItemUrl="{x:Null}" ManualEntrySiteUrl="{x:Null}" RangeInformation="{x:Null}" WorkbookSample="{x:Null}" AuthScopesInvalid="False" BrowserDriveId="b!U1NykG_UHkKELp1ASq_MawilVdwR1btJqM2JxcoD2INw149iQyFnSJLv4VEuNcHP" BrowserDriveName="Documents" BrowserItemFriendlyName="COE33334_CSuiteInformation.xlsx" BrowserItemId="013CB3LHCKBARNPAW3URAKZ5XQFEI22TUM" BrowserSiteUrl="https://uipath.sharepoint.com/sites/EnterpriseRiskManagement/_layouts/15/Doc.aspx?sourcedoc=%7BD722084A-DB82-40A4-ACF6-F02911AD4E8C%7D&amp;file=COE33334_CSuiteInformation.xlsx&amp;action=default&amp;mobileredirect=true" ConnectionId="4abb85b4-4108-46ce-8152-695e8dc15f2d" DisplayName="Read C-Suite information from Excel Main" HasHeaders="True" sap:VirtualizedContainerService.HintSize="540,48" sap2010:WorkflowViewState.IdRef="ReadRangeConnections`1_7" ItemSelectionMode="Browse" Range="'C-SuiteInfo'" RangeMode="Sheet" ReadAs="Values" Result="[dt_CsuiteInfo]" TemplateBrowserDriveId="b!U1NykG_UHkKELp1ASq_MawilVdwR1btJqM2JxcoD2INw149iQyFnSJLv4VEuNcHP" TemplateBrowserDriveName="Documents" TemplateBrowserItemFriendlyName="C-Suite_Info.xlsx" TemplateBrowserItemId="013CB3LHBTMTERHTQF7BAJ62TOGJXQG5AN" TemplateBrowserSiteUrl="https://uipath.sharepoint.com/sites/EnterpriseRiskManagement/_layouts/15/Doc.aspx?sourcedoc=%7B13C96433-05CE-40F8-9F6A-6E326F03740D%7D&amp;file=C-Suite_Info.xlsx&amp;action=default&amp;mobileredirect=true" UseConnectionService="True" WorkingWithTemplateWorkbook="False">
+                    <umae:ReadRangeConnections.ColumnNames>
+                      <x:Array Type="x:String">
+                        <x:String>CsuiteMemberNames</x:String>
+                        <x:String>Roles</x:String>
+                        <x:String>C-SuiteMemberEmail</x:String>
+                        <x:String xml:space="preserve">ExecutivceAssistantName </x:String>
+                        <x:String>ExecutivceAssistantEmail</x:String>
+                        <x:String>SeniorExecutiveAssistantName</x:String>
+                        <x:String>SeniorExecutiveAssistantMail</x:String>
+                        <x:String>FollowUpSent</x:String>
+                      </x:Array>
+                    </umae:ReadRangeConnections.ColumnNames>
+                    <umae:ReadRangeConnections.DriveItemArgument>
+                      <umafm:DriveItemArgument BrowserParentDriveId="{x:Null}" BrowserParentDriveName="{x:Null}" BrowserParentItemFriendlyName="{x:Null}" BrowserParentItemId="{x:Null}" BrowserParentPath="{x:Null}" ConnectionDescriptor="{x:Null}" Item="{x:Null}" ManualEntryDriveName="{x:Null}" ManualEntryItemFullPath="{x:Null}" ManualEntryItemId="{x:Null}" ManualEntryItemRelativePath="{x:Null}" ManualEntryItemUrl="{x:Null}" ManualEntrySiteUrl="{x:Null}" ReferenceId="{x:Null}" BrowserDriveId="b!U1NykG_UHkKELp1ASq_MawilVdwR1btJqM2JxcoD2INw149iQyFnSJLv4VEuNcHP" BrowserDriveName="Documents" BrowserItemFriendlyName="COE33334_CSuiteInformation.xlsx" BrowserItemId="013CB3LHCKBARNPAW3URAKZ5XQFEI22TUM" BrowserSiteUrl="https://uipath.sharepoint.com/sites/EnterpriseRiskManagement/_layouts/15/Doc.aspx?sourcedoc=%7BD722084A-DB82-40A4-ACF6-F02911AD4E8C%7D&amp;file=COE33334_CSuiteInformation.xlsx&amp;action=default&amp;mobileredirect=true" BrowserSpecificUrl="https://uipath.sharepoint.com/sites/EnterpriseRiskManagement/_layouts/15/Doc.aspx?sourcedoc=%7BD722084A-DB82-40A4-ACF6-F02911AD4E8C%7D&amp;file=COE33334_CSuiteInformation.xlsx&amp;action=default&amp;mobileredirect=true" ConnectionKey="4abb85b4-4108-46ce-8152-695e8dc15f2d" FullPathHint="One Drive/Accelirate ERM Automation/UAT/BusinessTeamFolder/COE33334_CSuiteInformation.xlsx" ItemSelectionMode="Browse" ParentFullPathHint="">
+                        <umafm:DriveItemArgument.ItemIdBackup>
+                          <usau:BackupSlot x:TypeArguments="umafe:EDriveItemMode" x:Name="__ReferenceID0" StoredValue="Browse">
+                            <usau:BackupSlot.BackupValues>
+                              <scg:Dictionary x:TypeArguments="umafe:EDriveItemMode, scg:List(x:Object)" />
+                            </usau:BackupSlot.BackupValues>
+                          </usau:BackupSlot>
+                        </umafm:DriveItemArgument.ItemIdBackup>
+                      </umafm:DriveItemArgument>
+                    </umae:ReadRangeConnections.DriveItemArgument>
+                    <umae:ReadRangeConnections.RangeMetadata>
+                      <umem:RangeMetadataSlim ColumnStart="1" RangeType="Sheet" />
+                    </umae:ReadRangeConnections.RangeMetadata>
+                    <umae:ReadRangeConnections.TemplateArgument>
+                      <umafm:DriveItemArgument BrowserParentDriveId="{x:Null}" BrowserParentDriveName="{x:Null}" BrowserParentItemFriendlyName="{x:Null}" BrowserParentItemId="{x:Null}" BrowserParentPath="{x:Null}" ConnectionDescriptor="{x:Null}" ConnectionKey="{x:Null}" Item="{x:Null}" ManualEntryDriveName="{x:Null}" ManualEntryItemFullPath="{x:Null}" ManualEntryItemId="{x:Null}" ManualEntryItemRelativePath="{x:Null}" ManualEntryItemUrl="{x:Null}" ManualEntrySiteUrl="{x:Null}" ReferenceId="{x:Null}" BrowserDriveId="b!U1NykG_UHkKELp1ASq_MawilVdwR1btJqM2JxcoD2INw149iQyFnSJLv4VEuNcHP" BrowserDriveName="Documents" BrowserItemFriendlyName="C-Suite_Info.xlsx" BrowserItemId="013CB3LHBTMTERHTQF7BAJ62TOGJXQG5AN" BrowserSiteUrl="https://uipath.sharepoint.com/sites/EnterpriseRiskManagement/_layouts/15/Doc.aspx?sourcedoc=%7B13C96433-05CE-40F8-9F6A-6E326F03740D%7D&amp;file=C-Suite_Info.xlsx&amp;action=default&amp;mobileredirect=true" BrowserSpecificUrl="https://uipath.sharepoint.com/sites/EnterpriseRiskManagement/_layouts/15/Doc.aspx?sourcedoc=%7B13C96433-05CE-40F8-9F6A-6E326F03740D%7D&amp;file=C-Suite_Info.xlsx&amp;action=default&amp;mobileredirect=true" FullPathHint="Shared/Accelirate ERM Automation/Business Team Folder/C-Suite_Info.xlsx" ItemSelectionMode="Browse" ParentFullPathHint="">
+                        <umafm:DriveItemArgument.ItemIdBackup>
+                          <usau:BackupSlot x:TypeArguments="umafe:EDriveItemMode" StoredValue="Browse">
+                            <usau:BackupSlot.BackupValues>
+                              <scg:Dictionary x:TypeArguments="umafe:EDriveItemMode, scg:List(x:Object)" />
+                            </usau:BackupSlot.BackupValues>
+                          </usau:BackupSlot>
+                        </umafm:DriveItemArgument.ItemIdBackup>
+                      </umafm:DriveItemArgument>
+                    </umae:ReadRangeConnections.TemplateArgument>
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                        <x:String x:Key="bbbffa17-1024-47ac-a79a-41b860f664d0">Share</x:String>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                  </umae:ReadRangeConnections>
+                  <ui:FilterDataTable SelectColumns="{x:Null}" DataTable="[dt_CsuiteInfo]" DisplayName="Filter data table based on 'SeniorExecutiveAssistantMail' column" FilterRowsMode="[UiPath.Core.Activities.SelectMode.Keep]" sap:VirtualizedContainerService.HintSize="540,48" sap2010:WorkflowViewState.IdRef="FilterDataTable_2" OutputDataTable="[dt_CsuiteEmpty]" OutputFirstRow="[dtEmptyCsuiteInfoFirstRow]" SelectColumnsMode="Remove">
+                    <ui:FilterDataTable.Filters>
+                      <scg:List x:TypeArguments="ui:FilterOperationArgument" Capacity="4">
+                        <ui:FilterOperationArgument BooleanOperator="Or" Operator="EQ">
+                          <ui:FilterOperationArgument.Column>
+                            <InArgument x:TypeArguments="x:String">["SeniorExecutiveAssistantMail"]</InArgument>
+                          </ui:FilterOperationArgument.Column>
+                          <ui:FilterOperationArgument.Operand>
+                            <InArgument x:TypeArguments="x:String">["NA"]</InArgument>
+                          </ui:FilterOperationArgument.Operand>
+                        </ui:FilterOperationArgument>
+                      </scg:List>
+                    </ui:FilterDataTable.Filters>
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                  </ui:FilterDataTable>
+                  <If Condition="[dt_CsuiteEmpty.Rows.Count = 0]" DisplayName="Update C-Suite executive assistant information from Workday." sap:VirtualizedContainerService.HintSize="540,1776" sap2010:WorkflowViewState.IdRef="If_2">
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                        <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                    <If.Then>
+                      <Sequence DisplayName="Log successful executive assistant information retrieval" sap:VirtualizedContainerService.HintSize="480,96" sap2010:WorkflowViewState.IdRef="Sequence_13">
+                        <sap:WorkflowViewStateService.ViewState>
+                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                            <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                            <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                          </scg:Dictionary>
+                        </sap:WorkflowViewStateService.ViewState>
+                        <ui:LogMessage DisplayName="Log successful executive assistant information retrieval" sap:VirtualizedContainerService.HintSize="450,48" sap2010:WorkflowViewState.IdRef="LogMessage_3" Message="[&quot;C-Suite Executive Assitant Information Retrieved Succesfully&quot;]">
+                          <sap:WorkflowViewStateService.ViewState>
+                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                              <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                            </scg:Dictionary>
+                          </sap:WorkflowViewStateService.ViewState>
+                        </ui:LogMessage>
+                      </Sequence>
+                    </If.Then>
+                    <If.Else>
+                      <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="540,1608" sap2010:WorkflowViewState.IdRef="Sequence_14">
+                        <sap:WorkflowViewStateService.ViewState>
+                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                            <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                            <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                          </scg:Dictionary>
+                        </sap:WorkflowViewStateService.ViewState>
+                        <uda:QueryEntityRecords x:TypeArguments="de:COE33334ERMCSuiteInfo" TotalRecords="{x:Null}" ContinueOnError="False" DisplayName="Query records with empty Senior Executive Assistant Mail." EntityId="cd1bcc6a-20db-f011-8196-00224882fdd3" ExpansionDepth="2" sap:VirtualizedContainerService.HintSize="510,48" sap2010:WorkflowViewState.IdRef="QueryEntityRecords`1_5" OutputRecords="[UpdatedQueryRecords]" QueriedEntityId="cd1bcc6a-20db-f011-8196-00224882fdd3" Skip="0" SortAscending="True" SortByField="Id" TimeoutInMs="30000" Top="100">
+                          <uda:QueryEntityRecords.FilterArguments>
+                            <uda:FilterArgument FilterActivityType="{x:Null}">
+                              <uda:FilterArgument.Filter>
+                                <uda:GroupFilter Index="0" Operator="AND">
+                                  <uda:GroupFilter.Filters>
+                                    <scg:List x:TypeArguments="uda:SimpleFilter" Capacity="4">
+                                      <uda:SimpleFilter ExpressionValue="{x:Null}" FieldName="SeniorExecutiveAssistantMail" FieldType="UiPath.DataService.Core.Models.EntityField" Operator="is empty" ValueIndex="0" />
+                                    </scg:List>
+                                  </uda:GroupFilter.Filters>
+                                  <uda:GroupFilter.Groups>
+                                    <scg:List x:TypeArguments="uda:GroupFilter" Capacity="0" />
+                                  </uda:GroupFilter.Groups>
+                                </uda:GroupFilter>
+                              </uda:FilterArgument.Filter>
+                            </uda:FilterArgument>
+                          </uda:QueryEntityRecords.FilterArguments>
+                          <uda:QueryEntityRecords.FilterValues>
+                            <scg:List x:TypeArguments="InArgument" Capacity="4">
+                              <x:Null />
+                            </scg:List>
+                          </uda:QueryEntityRecords.FilterValues>
+                          <sap:WorkflowViewStateService.ViewState>
+                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                              <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                            </scg:Dictionary>
+                          </sap:WorkflowViewStateService.ViewState>
+                        </uda:QueryEntityRecords>
+                        <ui:ForEach x:TypeArguments="de:COE33334ERMCSuiteInfo" CurrentIndex="[rowIndex]" DisplayName="Clear executive assistant information in records" sap:VirtualizedContainerService.HintSize="510,168" sap2010:WorkflowViewState.IdRef="ForEach`1_2" Values="[UpdatedQueryRecords]">
+                          <ui:ForEach.Body>
+                            <ActivityAction x:TypeArguments="de:COE33334ERMCSuiteInfo">
+                              <ActivityAction.Argument>
+                                <DelegateInArgument x:TypeArguments="de:COE33334ERMCSuiteInfo" Name="currentCOE33334ERMCSuiteInfo" />
+                              </ActivityAction.Argument>
+                              <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="480,96" sap2010:WorkflowViewState.IdRef="Sequence_15">
+                                <sap:WorkflowViewStateService.ViewState>
+                                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                    <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                  </scg:Dictionary>
+                                </sap:WorkflowViewStateService.ViewState>
+                                <uda:UpdateEntityRecord x:TypeArguments="de:COE33334ERMCSuiteInfo" InputEntity="{x:Null}" IsInRecordView="{x:Null}" OutputEntity="{x:Null}" VisibleDynamicPropertiesInfo="{x:Null}" ContinueOnError="False" DisplayName="Clear executive assistant details in entity record." EntityId="cd1bcc6a-20db-f011-8196-00224882fdd3" ExpansionDepth="2" sap:VirtualizedContainerService.HintSize="450,48" sap2010:WorkflowViewState.IdRef="UpdateEntityRecord`1_2" InputEntityInFieldView="[new DataService.Entities.COE33334ERMCSuiteInfo() With {  .ExecutivceAssistantEmail = String.Empty,  .ExecutivceAssistantName = String.Empty,  .SeniorExecutiveAssistantMail = String.Empty,  .SeniorExecutiveAssistantName = String.Empty, .Id = currentCOE33334ERMCSuiteInfo.Id }]" RecordId="[currentCOE33334ERMCSuiteInfo.Id]" TimeoutInMs="30000">
+                                  <uda:UpdateEntityRecord.State>
+                                    <udam:RecordState>
+                                      <udam:RecordState.SelectedFields>
+                                        <scg:List x:TypeArguments="udam:DynamicEntityField" Capacity="4">
+                                          <udam:DynamicEntityField Id="db1bcc6a-20db-f011-8196-00224882fdd3" Name="ExecutivceAssistantEmail">
+                                            <udam:DynamicEntityField.ArgumentValue>
+                                              <InArgument x:TypeArguments="x:String">[String.Empty]</InArgument>
+                                            </udam:DynamicEntityField.ArgumentValue>
+                                          </udam:DynamicEntityField>
+                                          <udam:DynamicEntityField Id="da1bcc6a-20db-f011-8196-00224882fdd3" Name="ExecutivceAssistantName">
+                                            <udam:DynamicEntityField.ArgumentValue>
+                                              <InArgument x:TypeArguments="x:String">[String.Empty]</InArgument>
+                                            </udam:DynamicEntityField.ArgumentValue>
+                                          </udam:DynamicEntityField>
+                                          <udam:DynamicEntityField Id="dd1bcc6a-20db-f011-8196-00224882fdd3" Name="SeniorExecutiveAssistantMail">
+                                            <udam:DynamicEntityField.ArgumentValue>
+                                              <InArgument x:TypeArguments="x:String">[String.Empty]</InArgument>
+                                            </udam:DynamicEntityField.ArgumentValue>
+                                          </udam:DynamicEntityField>
+                                          <udam:DynamicEntityField Id="dc1bcc6a-20db-f011-8196-00224882fdd3" Name="SeniorExecutiveAssistantName">
+                                            <udam:DynamicEntityField.ArgumentValue>
+                                              <InArgument x:TypeArguments="x:String">[String.Empty]</InArgument>
+                                            </udam:DynamicEntityField.ArgumentValue>
+                                          </udam:DynamicEntityField>
+                                        </scg:List>
+                                      </udam:RecordState.SelectedFields>
+                                    </udam:RecordState>
+                                  </uda:UpdateEntityRecord.State>
+                                  <sap:WorkflowViewStateService.ViewState>
+                                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                      <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                    </scg:Dictionary>
+                                  </sap:WorkflowViewStateService.ViewState>
+                                </uda:UpdateEntityRecord>
+                              </Sequence>
+                            </ActivityAction>
+                          </ui:ForEach.Body>
+                          <sap:WorkflowViewStateService.ViewState>
+                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                              <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                            </scg:Dictionary>
+                          </sap:WorkflowViewStateService.ViewState>
+                        </ui:ForEach>
+                        <ui:ForEachRow ColumnNames="{x:Null}" CurrentIndex="[rowIndex]" DataTable="[dt_CsuiteEmpty]" DisplayName="Process Csuite member data from Workday and update records" sap:VirtualizedContainerService.HintSize="510,96" sap2010:WorkflowViewState.IdRef="ForEachRow_4">
+                          <ui:ForEachRow.Body>
+                            <ActivityAction x:TypeArguments="sd:DataRow">
+                              <ActivityAction.Argument>
+                                <DelegateInArgument x:TypeArguments="sd:DataRow" Name="CurrentRow" />
+                              </ActivityAction.Argument>
+                              <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="450,24" sap2010:WorkflowViewState.IdRef="Sequence_2">
+                                <sap:WorkflowViewStateService.ViewState>
+                                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                    <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                    <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                  </scg:Dictionary>
+                                </sap:WorkflowViewStateService.ViewState>
+                                <Assign DisplayName="Assign Csuite member name" sap:VirtualizedContainerService.HintSize="450,48" sap2010:WorkflowViewState.IdRef="Assign_1">
+                                  <Assign.To>
+                                    <OutArgument x:TypeArguments="x:String">[Csuite]</OutArgument>
+                                  </Assign.To>
+                                  <Assign.Value>
+                                    <InArgument x:TypeArguments="x:String">[CurrentRow.Item("CsuiteMemberNames").ToString]</InArgument>
+                                  </Assign.Value>
+                                  <sap:WorkflowViewStateService.ViewState>
+                                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                      <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                    </scg:Dictionary>
+                                  </sap:WorkflowViewStateService.ViewState>
+                                </Assign>
+                                <ui:ExecuteQuery ContinueOnError="{x:Null}" TimeoutMS="{x:Null}" DataTable="[dt_WorkdayInfo]" DisplayName="Retrieve executive assistant details from database." ExistingDbConnection="[DbConnection]" sap:VirtualizedContainerService.HintSize="450,48" sap2010:WorkflowViewState.IdRef="ExecuteQuery_1" Sql="[&quot;SELECT&#xA;    Preferred_Full_Name AS ExecutiveAssistantName,&#xA;    Manager_Name AS ManagerName,&#xA;    Worker_Email_Address AS EmailAddress,&#xA;    Job_Title AS JobTitle,&#xA;    Manager_Email AS ManagerEmail&#xA;FROM ActiveUsers&#xA;WHERE (Job_Title = 'Executive Assistant' OR Job_Title = 'Senior Executive Assistant') AND Manager_Name = '&quot; +CurrentRow.Item(&quot;CsuiteMemberNames&quot;).ToString+ &quot;'&quot;]">
+                                  <ui:ExecuteQuery.Parameters>
+                                    <scg:Dictionary x:TypeArguments="x:String, Argument" />
+                                  </ui:ExecuteQuery.Parameters>
+                                  <sap:WorkflowViewStateService.ViewState>
+                                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                      <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                    </scg:Dictionary>
+                                  </sap:WorkflowViewStateService.ViewState>
+                                </ui:ExecuteQuery>
+                                <If Condition="[dt_WorkdayInfo.Rows.Count = 0]" DisplayName="Updates Workday data in Data Service and Excel." sap:VirtualizedContainerService.HintSize="480,432" sap2010:WorkflowViewState.IdRef="If_1">
+                                  <sap:WorkflowViewStateService.ViewState>
+                                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                      <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                      <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                    </scg:Dictionary>
+                                  </sap:WorkflowViewStateService.ViewState>
+                                  <If.Then>
+                                    <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="480,192" sap2010:WorkflowViewState.IdRef="Sequence_5">
+                                      <sap:WorkflowViewStateService.ViewState>
+                                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                        </scg:Dictionary>
+                                      </sap:WorkflowViewStateService.ViewState>
+                                      <umae:WriteRowConnections AllFields="{x:Array Type=umec:IRangeField}" ArrayRow="{x:Null}" BrowserParentItemId="{x:Null}" ConnectionAccountName="{x:Null}" ContinueOnError="{x:Null}" DataRow="{x:Null}" ItemIdBackup="{x:Reference __ReferenceID1}" ManualEntryDriveName="{x:Null}" ManualEntryItemFullPath="{x:Null}" ManualEntryItemId="{x:Null}" ManualEntryItemRelativePath="{x:Null}" ManualEntryItemUrl="{x:Null}" ManualEntrySiteUrl="{x:Null}" WorkbookSample="{x:Null}" AuthScopesInvalid="False" BrowserDriveId="b!U1NykG_UHkKELp1ASq_MawilVdwR1btJqM2JxcoD2INw149iQyFnSJLv4VEuNcHP" BrowserDriveName="Documents" BrowserItemFriendlyName="C-Suite_Info.xlsx" BrowserItemId="013CB3LHBTMTERHTQF7BAJ62TOGJXQG5AN" BrowserSiteUrl="https://uipath.sharepoint.com/sites/EnterpriseRiskManagement/_layouts/15/Doc.aspx?sourcedoc=%7B13C96433-05CE-40F8-9F6A-6E326F03740D%7D&amp;file=C-Suite_Info.xlsx&amp;action=default&amp;mobileredirect=true" ConnectionId="4626c47f-84c8-4993-88aa-9e9da5196bc1" DataType="IndividualFields" DisplayName="Overwrite a row in C-Suite_Info Excel file on SharePoint." HasHeaders="True" sap:VirtualizedContainerService.HintSize="450,48" sap2010:WorkflowViewState.IdRef="WriteRowConnections_4" ItemSelectionMode="Browse" Range="'C-SuiteInfo'" RangeMode="Sheet" RowPosition="[rowIndex]" TemplateBrowserDriveId="b!U1NykG_UHkKELp1ASq_MawilVdwR1btJqM2JxcoD2INw149iQyFnSJLv4VEuNcHP" TemplateBrowserDriveName="Documents" TemplateBrowserItemFriendlyName="C-Suite_Info.xlsx" TemplateBrowserItemId="013CB3LHBTMTERHTQF7BAJ62TOGJXQG5AN" TemplateBrowserSiteUrl="https://uipath.sharepoint.com/sites/EnterpriseRiskManagement/_layouts/15/Doc.aspx?sourcedoc=%7B13C96433-05CE-40F8-9F6A-6E326F03740D%7D&amp;file=C-Suite_Info.xlsx&amp;action=default&amp;mobileredirect=true" UseConnectionService="True" WorkingWithTemplateWorkbook="False" WriteMode="Overwrite">
+                                        <umae:WriteRowConnections.DriveItemArgument>
+                                          <umafm:DriveItemArgument BrowserParentDriveId="{x:Null}" BrowserParentDriveName="{x:Null}" BrowserParentItemFriendlyName="{x:Null}" BrowserParentItemId="{x:Null}" BrowserParentPath="{x:Null}" ConnectionDescriptor="{x:Null}" Item="{x:Null}" ManualEntryDriveName="{x:Null}" ManualEntryItemFullPath="{x:Null}" ManualEntryItemId="{x:Null}" ManualEntryItemRelativePath="{x:Null}" ManualEntryItemUrl="{x:Null}" ManualEntrySiteUrl="{x:Null}" ReferenceId="{x:Null}" BrowserDriveId="b!U1NykG_UHkKELp1ASq_MawilVdwR1btJqM2JxcoD2INw149iQyFnSJLv4VEuNcHP" BrowserDriveName="Documents" BrowserItemFriendlyName="C-Suite_Info.xlsx" BrowserItemId="013CB3LHBTMTERHTQF7BAJ62TOGJXQG5AN" BrowserSiteUrl="https://uipath.sharepoint.com/sites/EnterpriseRiskManagement/_layouts/15/Doc.aspx?sourcedoc=%7B13C96433-05CE-40F8-9F6A-6E326F03740D%7D&amp;file=C-Suite_Info.xlsx&amp;action=default&amp;mobileredirect=true" BrowserSpecificUrl="https://uipath.sharepoint.com/sites/EnterpriseRiskManagement/_layouts/15/Doc.aspx?sourcedoc=%7B13C96433-05CE-40F8-9F6A-6E326F03740D%7D&amp;file=C-Suite_Info.xlsx&amp;action=default&amp;mobileredirect=true" ConnectionKey="4626c47f-84c8-4993-88aa-9e9da5196bc1" FullPathHint="One Drive/Accelirate ERM Automation/Business Team Folder/C-Suite_Info.xlsx" ItemSelectionMode="Browse" ParentFullPathHint="">
+                                            <umafm:DriveItemArgument.ItemIdBackup>
+                                              <usau:BackupSlot x:TypeArguments="umafe:EDriveItemMode" x:Name="__ReferenceID1" StoredValue="Browse">
+                                                <usau:BackupSlot.BackupValues>
+                                                  <scg:Dictionary x:TypeArguments="umafe:EDriveItemMode, scg:List(x:Object)" />
+                                                </usau:BackupSlot.BackupValues>
+                                              </usau:BackupSlot>
+                                            </umafm:DriveItemArgument.ItemIdBackup>
+                                          </umafm:DriveItemArgument>
+                                        </umae:WriteRowConnections.DriveItemArgument>
+                                        <umae:WriteRowConnections.InputDataTypeBackup>
+                                          <usau:BackupSlot x:TypeArguments="umaee:InputDataType" StoredValue="IndividualFields">
+                                            <usau:BackupSlot.BackupValues>
+                                              <scg:List x:TypeArguments="x:Object" x:Key="DataRow" Capacity="1">
+                                                <x:Null />
+                                              </scg:List>
+                                            </usau:BackupSlot.BackupValues>
+                                          </usau:BackupSlot>
+                                        </umae:WriteRowConnections.InputDataTypeBackup>
+                                        <umae:WriteRowConnections.RangeWriteModeBackup>
+                                          <usau:BackupSlot x:TypeArguments="umaee:RangeWriteMode" StoredValue="Overwrite">
+                                            <usau:BackupSlot.BackupValues>
+                                              <scg:List x:TypeArguments="x:Object" x:Key="Append" Capacity="1">
+                                                <x:String></x:String>
+                                              </scg:List>
+                                            </usau:BackupSlot.BackupValues>
+                                          </usau:BackupSlot>
+                                        </umae:WriteRowConnections.RangeWriteModeBackup>
+                                        <umae:WriteRowConnections.State>
+                                          <umas:ActivityState />
+                                        </umae:WriteRowConnections.State>
+                                        <umae:WriteRowConnections.TemplateArgument>
+                                          <umafm:DriveItemArgument BrowserParentDriveId="{x:Null}" BrowserParentDriveName="{x:Null}" BrowserParentItemFriendlyName="{x:Null}" BrowserParentItemId="{x:Null}" BrowserParentPath="{x:Null}" ConnectionDescriptor="{x:Null}" ConnectionKey="{x:Null}" Item="{x:Null}" ManualEntryDriveName="{x:Null}" ManualEntryItemFullPath="{x:Null}" ManualEntryItemId="{x:Null}" ManualEntryItemRelativePath="{x:Null}" ManualEntryItemUrl="{x:Null}" ManualEntrySiteUrl="{x:Null}" ReferenceId="{x:Null}" BrowserDriveId="b!U1NykG_UHkKELp1ASq_MawilVdwR1btJqM2JxcoD2INw149iQyFnSJLv4VEuNcHP" BrowserDriveName="Documents" BrowserItemFriendlyName="C-Suite_Info.xlsx" BrowserItemId="013CB3LHBTMTERHTQF7BAJ62TOGJXQG5AN" BrowserSiteUrl="https://uipath.sharepoint.com/sites/EnterpriseRiskManagement/_layouts/15/Doc.aspx?sourcedoc=%7B13C96433-05CE-40F8-9F6A-6E326F03740D%7D&amp;file=C-Suite_Info.xlsx&amp;action=default&amp;mobileredirect=true" BrowserSpecificUrl="https://uipath.sharepoint.com/sites/EnterpriseRiskManagement/_layouts/15/Doc.aspx?sourcedoc=%7B13C96433-05CE-40F8-9F6A-6E326F03740D%7D&amp;file=C-Suite_Info.xlsx&amp;action=default&amp;mobileredirect=true" FullPathHint="Shared/Accelirate ERM Automation/Business Team Folder/C-Suite_Info.xlsx" ItemSelectionMode="Browse" ParentFullPathHint="">
+                                            <umafm:DriveItemArgument.ItemIdBackup>
+                                              <usau:BackupSlot x:TypeArguments="umafe:EDriveItemMode" StoredValue="Browse">
+                                                <usau:BackupSlot.BackupValues>
+                                                  <scg:Dictionary x:TypeArguments="umafe:EDriveItemMode, scg:List(x:Object)" />
+                                                </usau:BackupSlot.BackupValues>
+                                              </usau:BackupSlot>
+                                            </umafm:DriveItemArgument.ItemIdBackup>
+                                          </umafm:DriveItemArgument>
+                                        </umae:WriteRowConnections.TemplateArgument>
+                                        <sap:WorkflowViewStateService.ViewState>
+                                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                            <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                          </scg:Dictionary>
+                                        </sap:WorkflowViewStateService.ViewState>
+                                      </umae:WriteRowConnections>
+                                      <uda:QueryEntityRecords x:TypeArguments="de:COE33334ERMCSuiteInfo" TotalRecords="{x:Null}" ContinueOnError="False" DisplayName="Query CsuiteInfo entity records based on member names" EntityId="cd1bcc6a-20db-f011-8196-00224882fdd3" ExpansionDepth="2" sap:VirtualizedContainerService.HintSize="450,48" sap2010:WorkflowViewState.IdRef="QueryEntityRecords`1_7" OutputRecords="[outputRecordsEntity]" QueriedEntityId="cd1bcc6a-20db-f011-8196-00224882fdd3" Skip="0" SortAscending="True" SortByField="Id" TimeoutInMs="30000" Top="100">
+                                        <uda:QueryEntityRecords.FilterArguments>
+                                          <uda:FilterArgument FilterActivityType="{x:Null}">
+                                            <uda:FilterArgument.Filter>
+                                              <uda:GroupFilter Index="0" Operator="AND">
+                                                <uda:GroupFilter.Filters>
+                                                  <scg:List x:TypeArguments="uda:SimpleFilter" Capacity="4">
+                                                    <uda:SimpleFilter ExpressionValue="{x:Null}" FieldName="CsuiteMemberNames" FieldType="UiPath.DataService.Core.Models.EntityField" Operator="contains" ValueIndex="0" />
+                                                  </scg:List>
+                                                </uda:GroupFilter.Filters>
+                                                <uda:GroupFilter.Groups>
+                                                  <scg:List x:TypeArguments="uda:GroupFilter" Capacity="0" />
+                                                </uda:GroupFilter.Groups>
+                                              </uda:GroupFilter>
+                                            </uda:FilterArgument.Filter>
+                                          </uda:FilterArgument>
+                                        </uda:QueryEntityRecords.FilterArguments>
+                                        <uda:QueryEntityRecords.FilterValues>
+                                          <scg:List x:TypeArguments="InArgument" Capacity="4">
+                                            <InArgument x:TypeArguments="x:String">[Csuite]</InArgument>
+                                          </scg:List>
+                                        </uda:QueryEntityRecords.FilterValues>
+                                        <sap:WorkflowViewStateService.ViewState>
+                                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                            <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                          </scg:Dictionary>
+                                        </sap:WorkflowViewStateService.ViewState>
+                                      </uda:QueryEntityRecords>
+                                      <uda:UpdateEntityRecord x:TypeArguments="de:COE33334ERMCSuiteInfo" InputEntity="{x:Null}" IsInRecordView="{x:Null}" OutputEntity="{x:Null}" VisibleDynamicPropertiesInfo="{x:Null}" ContinueOnError="False" DisplayName="Update CSuiteInfo record in Data Service" EntityId="cd1bcc6a-20db-f011-8196-00224882fdd3" ExpansionDepth="2" sap:VirtualizedContainerService.HintSize="450,48" sap2010:WorkflowViewState.IdRef="UpdateEntityRecord`1_3" InputEntityInFieldView="[new DataService.Entities.COE33334ERMCSuiteInfo() With {  .SeniorExecutiveAssistantMail = &quot;NA&quot;, .Id = outputRecordsEntity(0).Id }]" RecordId="[outputRecordsEntity(0).Id]" TimeoutInMs="30000">
+                                        <uda:UpdateEntityRecord.State>
+                                          <udam:RecordState>
+                                            <udam:RecordState.SelectedFields>
+                                              <scg:List x:TypeArguments="udam:DynamicEntityField" Capacity="4">
+                                                <udam:DynamicEntityField Id="d91bcc6a-20db-f011-8196-00224882fdd3" Name="CSuiteMemberEmail">
+                                                  <udam:DynamicEntityField.ArgumentValue>
+                                                    <InArgument x:TypeArguments="x:String" />
+                                                  </udam:DynamicEntityField.ArgumentValue>
+                                                </udam:DynamicEntityField>
+                                                <udam:DynamicEntityField Id="db1bcc6a-20db-f011-8196-00224882fdd3" Name="ExecutivceAssistantEmail">
+                                                  <udam:DynamicEntityField.ArgumentValue>
+                                                    <InArgument x:TypeArguments="x:String" />
+                                                  </udam:DynamicEntityField.ArgumentValue>
+                                                </udam:DynamicEntityField>
+                                                <udam:DynamicEntityField Id="dd1bcc6a-20db-f011-8196-00224882fdd3" Name="SeniorExecutiveAssistantMail">
+                                                  <udam:DynamicEntityField.ArgumentValue>
+                                                    <InArgument x:TypeArguments="x:String">NA</InArgument>
+                                                  </udam:DynamicEntityField.ArgumentValue>
+                                                </udam:DynamicEntityField>
+                                                <udam:DynamicEntityField Id="dc1bcc6a-20db-f011-8196-00224882fdd3" Name="SeniorExecutiveAssistantName">
+                                                  <udam:DynamicEntityField.ArgumentValue>
+                                                    <InArgument x:TypeArguments="x:String" />
+                                                  </udam:DynamicEntityField.ArgumentValue>
+                                                </udam:DynamicEntityField>
+                                              </scg:List>
+                                            </udam:RecordState.SelectedFields>
+                                          </udam:RecordState>
+                                        </uda:UpdateEntityRecord.State>
+                                        <sap:WorkflowViewStateService.ViewState>
+                                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                            <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                          </scg:Dictionary>
+                                        </sap:WorkflowViewStateService.ViewState>
+                                      </uda:UpdateEntityRecord>
+                                    </Sequence>
+                                  </If.Then>
+                                  <If.Else>
+                                    <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="480,192" sap2010:WorkflowViewState.IdRef="Sequence_6">
+                                      <sap:WorkflowViewStateService.ViewState>
+                                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                        </scg:Dictionary>
+                                      </sap:WorkflowViewStateService.ViewState>
+                                      <uda:QueryEntityRecords x:TypeArguments="de:COE33334ERMCSuiteInfo" TotalRecords="{x:Null}" ContinueOnError="False" DisplayName="Query Csuite member records" EntityId="cd1bcc6a-20db-f011-8196-00224882fdd3" ExpansionDepth="2" sap:VirtualizedContainerService.HintSize="450,48" sap2010:WorkflowViewState.IdRef="QueryEntityRecords`1_2" OutputRecords="[outputRecordsEntity]" QueriedEntityId="cd1bcc6a-20db-f011-8196-00224882fdd3" Skip="0" SortAscending="True" SortByField="Id" TimeoutInMs="30000" Top="100">
+                                        <uda:QueryEntityRecords.FilterArguments>
+                                          <uda:FilterArgument FilterActivityType="{x:Null}">
+                                            <uda:FilterArgument.Filter>
+                                              <uda:GroupFilter Index="0" Operator="AND">
+                                                <uda:GroupFilter.Filters>
+                                                  <scg:List x:TypeArguments="uda:SimpleFilter" Capacity="4">
+                                                    <uda:SimpleFilter ExpressionValue="{x:Null}" FieldName="CsuiteMemberNames" FieldType="UiPath.DataService.Core.Models.EntityField" Operator="contains" ValueIndex="0" />
+                                                  </scg:List>
+                                                </uda:GroupFilter.Filters>
+                                                <uda:GroupFilter.Groups>
+                                                  <scg:List x:TypeArguments="uda:GroupFilter" Capacity="0" />
+                                                </uda:GroupFilter.Groups>
+                                              </uda:GroupFilter>
+                                            </uda:FilterArgument.Filter>
+                                          </uda:FilterArgument>
+                                        </uda:QueryEntityRecords.FilterArguments>
+                                        <uda:QueryEntityRecords.FilterValues>
+                                          <scg:List x:TypeArguments="InArgument" Capacity="4">
+                                            <InArgument x:TypeArguments="x:String">[Csuite]</InArgument>
+                                          </scg:List>
+                                        </uda:QueryEntityRecords.FilterValues>
+                                        <sap:WorkflowViewStateService.ViewState>
+                                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                            <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                          </scg:Dictionary>
+                                        </sap:WorkflowViewStateService.ViewState>
+                                      </uda:QueryEntityRecords>
+                                      <uda:UpdateEntityRecord x:TypeArguments="de:COE33334ERMCSuiteInfo" InputEntity="{x:Null}" IsInRecordView="{x:Null}" OutputEntity="{x:Null}" VisibleDynamicPropertiesInfo="{x:Null}" ContinueOnError="False" DisplayName="Update CSuite info entity record from Workday" EntityId="cd1bcc6a-20db-f011-8196-00224882fdd3" ExpansionDepth="2" sap:VirtualizedContainerService.HintSize="450,48" sap2010:WorkflowViewState.IdRef="UpdateEntityRecord`1_1" InputEntityInFieldView="[new DataService.Entities.COE33334ERMCSuiteInfo() With {  .CSuiteMemberEmail = dt_WorkdayInfo.Rows.Item(0).ItemArray(4).ToString,  .SeniorExecutiveAssistantMail = dt_WorkdayInfo.Rows.Item(0).ItemArray(2).ToString,  .SeniorExecutiveAssistantName = dt_WorkdayInfo.Rows.Item(0).ItemArray(2).ToString().Split(&quot;@&quot;)(0).ToString().Split(&quot;.&quot;)(0).ToString() +&quot; &quot;+dt_WorkdayInfo.Rows.Item(0).ItemArray(2).ToString().Split(&quot;@&quot;)(0).ToString().Split(&quot;.&quot;)(1).ToString(), .Id = outputRecordsEntity(0).Id }]" RecordId="[outputRecordsEntity(0).Id]" TimeoutInMs="30000">
+                                        <uda:UpdateEntityRecord.State>
+                                          <udam:RecordState>
+                                            <udam:RecordState.SelectedFields>
+                                              <scg:List x:TypeArguments="udam:DynamicEntityField" Capacity="4">
+                                                <udam:DynamicEntityField Id="d91bcc6a-20db-f011-8196-00224882fdd3" Name="CSuiteMemberEmail">
+                                                  <udam:DynamicEntityField.ArgumentValue>
+                                                    <InArgument x:TypeArguments="x:String">[dtWorkdayInfo.Rows.Item(0).ItemArray(4).ToString]</InArgument>
+                                                  </udam:DynamicEntityField.ArgumentValue>
+                                                </udam:DynamicEntityField>
+                                                <udam:DynamicEntityField Id="db1bcc6a-20db-f011-8196-00224882fdd3" Name="ExecutivceAssistantEmail">
+                                                  <udam:DynamicEntityField.ArgumentValue>
+                                                    <InArgument x:TypeArguments="x:String" />
+                                                  </udam:DynamicEntityField.ArgumentValue>
+                                                </udam:DynamicEntityField>
+                                                <udam:DynamicEntityField Id="dd1bcc6a-20db-f011-8196-00224882fdd3" Name="SeniorExecutiveAssistantMail">
+                                                  <udam:DynamicEntityField.ArgumentValue>
+                                                    <InArgument x:TypeArguments="x:String">[dtWorkdayInfo.Rows.Item(0).ItemArray(2).ToString]</InArgument>
+                                                  </udam:DynamicEntityField.ArgumentValue>
+                                                </udam:DynamicEntityField>
+                                                <udam:DynamicEntityField Id="dc1bcc6a-20db-f011-8196-00224882fdd3" Name="SeniorExecutiveAssistantName">
+                                                  <udam:DynamicEntityField.ArgumentValue>
+                                                    <InArgument x:TypeArguments="x:String">[dtWorkdayInfo.Rows.Item(0).ItemArray(2).ToString().Split("@")(0).ToString().Split(".")(0).ToString() +" "+dtWorkdayInfo.Rows.Item(0).ItemArray(2).ToString().Split("@")(0).ToString().Split(".")(1).ToString()]</InArgument>
+                                                  </udam:DynamicEntityField.ArgumentValue>
+                                                </udam:DynamicEntityField>
+                                              </scg:List>
+                                            </udam:RecordState.SelectedFields>
+                                          </udam:RecordState>
+                                        </uda:UpdateEntityRecord.State>
+                                        <sap:WorkflowViewStateService.ViewState>
+                                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                            <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                          </scg:Dictionary>
+                                        </sap:WorkflowViewStateService.ViewState>
+                                      </uda:UpdateEntityRecord>
+                                      <umae:WriteRowConnections ArrayRow="{x:Null}" BrowserParentItemId="{x:Null}" ConnectionAccountName="{x:Null}" ContinueOnError="{x:Null}" DataRow="{x:Null}" ItemIdBackup="{x:Reference __ReferenceID2}" ManualEntryDriveName="{x:Null}" ManualEntryItemFullPath="{x:Null}" ManualEntryItemId="{x:Null}" ManualEntryItemRelativePath="{x:Null}" ManualEntryItemUrl="{x:Null}" ManualEntrySiteUrl="{x:Null}" WorkbookSample="{x:Null}" AuthScopesInvalid="False" BrowserDriveId="b!U1NykG_UHkKELp1ASq_MawilVdwR1btJqM2JxcoD2INw149iQyFnSJLv4VEuNcHP" BrowserDriveName="Documents" BrowserItemFriendlyName="C-Suite_Info.xlsx" BrowserItemId="013CB3LHBTMTERHTQF7BAJ62TOGJXQG5AN" BrowserSiteUrl="https://uipath.sharepoint.com/sites/EnterpriseRiskManagement/_layouts/15/Doc.aspx?sourcedoc=%7B13C96433-05CE-40F8-9F6A-6E326F03740D%7D&amp;file=C-Suite_Info.xlsx&amp;action=default&amp;mobileredirect=true" ConnectionId="4626c47f-84c8-4993-88aa-9e9da5196bc1" DataType="IndividualFields" DisplayName="Update C-Suite information in Excel from Workday data" HasHeaders="True" sap:VirtualizedContainerService.HintSize="450,24" sap2010:WorkflowViewState.IdRef="WriteRowConnections_3" ItemSelectionMode="Browse" Range="'C-SuiteInfo'" RangeMode="Sheet" RowPosition="[rowIndex]" TemplateBrowserDriveId="b!U1NykG_UHkKELp1ASq_MawilVdwR1btJqM2JxcoD2INw149iQyFnSJLv4VEuNcHP" TemplateBrowserDriveName="Documents" TemplateBrowserItemFriendlyName="C-Suite_Info.xlsx" TemplateBrowserItemId="013CB3LHBTMTERHTQF7BAJ62TOGJXQG5AN" TemplateBrowserSiteUrl="https://uipath.sharepoint.com/sites/EnterpriseRiskManagement/_layouts/15/Doc.aspx?sourcedoc=%7B13C96433-05CE-40F8-9F6A-6E326F03740D%7D&amp;file=C-Suite_Info.xlsx&amp;action=default&amp;mobileredirect=true" UseConnectionService="True" WorkingWithTemplateWorkbook="False" WriteMode="Overwrite">
+                                        <umae:WriteRowConnections.AllFields>
+                                          <x:Array Type="umem:RangeColumn">
+                                            <umem:RangeColumn DisplayName="CsuiteMemberNames" Guid="fca78b7f-f738-420a-a0bb-c39a85f7546e" Index="0" Name="CsuiteMemberNames">
+                                              <umem:RangeColumn.Sample>
+                                                <umem:CellDetail TypeFormat="{x:Null}" Type="Object" Value="Daniel Dines" />
+                                              </umem:RangeColumn.Sample>
+                                            </umem:RangeColumn>
+                                            <umem:RangeColumn DisplayName="Roles" Guid="72f2c4ff-029a-432e-b4d7-564800653a8c" Index="1" Name="Roles">
+                                              <umem:RangeColumn.Sample>
+                                                <umem:CellDetail TypeFormat="{x:Null}" Type="Object" Value="Chief Audit Executive" />
+                                              </umem:RangeColumn.Sample>
+                                            </umem:RangeColumn>
+                                            <umem:RangeColumn DisplayName="C-SuiteMemberEmail" Guid="3f5dd5d6-9f71-4050-9f65-eddb6c307709" Index="2" Name="C-SuiteMemberEmail">
+                                              <umem:RangeColumn.Sample>
+                                                <umem:CellDetail TypeFormat="{x:Null}" Type="Object" Value="" />
+                                              </umem:RangeColumn.Sample>
+                                            </umem:RangeColumn>
+                                            <umem:RangeColumn DisplayName="ExecutivceAssistantName " Guid="ff386fce-7ddc-4dfa-9419-8e5b21d97fe4" Index="3" Name="ExecutivceAssistantName ">
+                                              <umem:RangeColumn.Sample>
+                                                <umem:CellDetail TypeFormat="{x:Null}" Type="Object" Value="" />
+                                              </umem:RangeColumn.Sample>
+                                            </umem:RangeColumn>
+                                            <umem:RangeColumn DisplayName="ExecutivceAssistantEmail" Guid="2a607ff9-5a71-4b17-909d-25616123962c" Index="4" Name="ExecutivceAssistantEmail">
+                                              <umem:RangeColumn.Sample>
+                                                <umem:CellDetail TypeFormat="{x:Null}" Type="Object" Value="" />
+                                              </umem:RangeColumn.Sample>
+                                            </umem:RangeColumn>
+                                            <umem:RangeColumn DisplayName="SeniorExecutiveAssistantName" Guid="b986b76a-5eef-402a-ba88-69ed5a1df729" Index="5" Name="SeniorExecutiveAssistantName">
+                                              <umem:RangeColumn.Sample>
+                                                <umem:CellDetail TypeFormat="{x:Null}" Type="Object" Value="vinit" />
+                                              </umem:RangeColumn.Sample>
+                                            </umem:RangeColumn>
+                                            <umem:RangeColumn DisplayName="SeniorExecutiveAssistantMail" Guid="9fd45bf4-e7e5-403a-9cf2-897978d6f572" Index="6" Name="SeniorExecutiveAssistantMail">
+                                              <umem:RangeColumn.Sample>
+                                                <umem:CellDetail TypeFormat="{x:Null}" Type="Object" Value="vinit.kawle@uipath.com" />
+                                              </umem:RangeColumn.Sample>
+                                            </umem:RangeColumn>
+                                            <umem:RangeColumn DisplayName="FollowUpSent" Guid="9fa7379e-505f-4a16-9073-cd184befd543" Index="7" Name="FollowUpSent">
+                                              <umem:RangeColumn.Sample>
+                                                <umem:CellDetail TypeFormat="{x:Null}" Type="Object">
+                                                  <umem:CellDetail.Value>
+                                                    <x:Int64>46008</x:Int64>
+                                                  </umem:CellDetail.Value>
+                                                </umem:CellDetail>
+                                              </umem:RangeColumn.Sample>
+                                            </umem:RangeColumn>
+                                          </x:Array>
+                                        </umae:WriteRowConnections.AllFields>
+                                        <umae:WriteRowConnections.DriveItemArgument>
+                                          <umafm:DriveItemArgument BrowserParentDriveId="{x:Null}" BrowserParentDriveName="{x:Null}" BrowserParentItemFriendlyName="{x:Null}" BrowserParentItemId="{x:Null}" BrowserParentPath="{x:Null}" ConnectionDescriptor="{x:Null}" ConnectionKey="{x:Null}" Item="{x:Null}" ManualEntryDriveName="{x:Null}" ManualEntryItemFullPath="{x:Null}" ManualEntryItemId="{x:Null}" ManualEntryItemRelativePath="{x:Null}" ManualEntryItemUrl="{x:Null}" ManualEntrySiteUrl="{x:Null}" ReferenceId="{x:Null}" BrowserDriveId="b!U1NykG_UHkKELp1ASq_MawilVdwR1btJqM2JxcoD2INw149iQyFnSJLv4VEuNcHP" BrowserDriveName="Documents" BrowserItemFriendlyName="C-Suite_Info.xlsx" BrowserItemId="013CB3LHBTMTERHTQF7BAJ62TOGJXQG5AN" BrowserSiteUrl="https://uipath.sharepoint.com/sites/EnterpriseRiskManagement/_layouts/15/Doc.aspx?sourcedoc=%7B13C96433-05CE-40F8-9F6A-6E326F03740D%7D&amp;file=C-Suite_Info.xlsx&amp;action=default&amp;mobileredirect=true" BrowserSpecificUrl="https://uipath.sharepoint.com/sites/EnterpriseRiskManagement/_layouts/15/Doc.aspx?sourcedoc=%7B13C96433-05CE-40F8-9F6A-6E326F03740D%7D&amp;file=C-Suite_Info.xlsx&amp;action=default&amp;mobileredirect=true" FullPathHint="Shared/Accelirate ERM Automation/Business Team Folder/C-Suite_Info.xlsx" ItemSelectionMode="Browse" ParentFullPathHint="">
+                                            <umafm:DriveItemArgument.ItemIdBackup>
+                                              <usau:BackupSlot x:TypeArguments="umafe:EDriveItemMode" x:Name="__ReferenceID2" StoredValue="Browse">
+                                                <usau:BackupSlot.BackupValues>
+                                                  <scg:Dictionary x:TypeArguments="umafe:EDriveItemMode, scg:List(x:Object)" />
+                                                </usau:BackupSlot.BackupValues>
+                                              </usau:BackupSlot>
+                                            </umafm:DriveItemArgument.ItemIdBackup>
+                                          </umafm:DriveItemArgument>
+                                        </umae:WriteRowConnections.DriveItemArgument>
+                                        <umae:WriteRowConnections.InputDataTypeBackup>
+                                          <usau:BackupSlot x:TypeArguments="umaee:InputDataType" StoredValue="IndividualFields">
+                                            <usau:BackupSlot.BackupValues>
+                                              <scg:List x:TypeArguments="x:Object" x:Key="DataRow" Capacity="1">
+                                                <x:Null />
+                                              </scg:List>
+                                            </usau:BackupSlot.BackupValues>
+                                          </usau:BackupSlot>
+                                        </umae:WriteRowConnections.InputDataTypeBackup>
+                                        <umae:WriteRowConnections.RangeWriteModeBackup>
+                                          <usau:BackupSlot x:TypeArguments="umaee:RangeWriteMode" StoredValue="Overwrite">
+                                            <usau:BackupSlot.BackupValues>
+                                              <scg:List x:TypeArguments="x:Object" x:Key="Append" Capacity="1">
+                                                <x:String></x:String>
+                                              </scg:List>
+                                            </usau:BackupSlot.BackupValues>
+                                          </usau:BackupSlot>
+                                        </umae:WriteRowConnections.RangeWriteModeBackup>
+                                        <umae:WriteRowConnections.State>
+                                          <umas:ActivityState>
+                                            <umas:ActivityState.SelectedFields>
+                                              <scg:List x:TypeArguments="umas:DynamicField" Capacity="8">
+                                                <umas:DynamicField Id="fca78b7f-f738-420a-a0bb-c39a85f7546e" Name="dynamicField_AddRangeProperty_35">
+                                                  <umas:DynamicField.ArgumentValue>
+                                                    <InArgument x:TypeArguments="x:Object">[dt_WorkdayInfo.Rows.Item(0).ItemArray(1)]</InArgument>
+                                                  </umas:DynamicField.ArgumentValue>
+                                                </umas:DynamicField>
+                                                <umas:DynamicField Id="72f2c4ff-029a-432e-b4d7-564800653a8c" Name="dynamicField_AddRangeProperty_36">
+                                                  <umas:DynamicField.ArgumentValue>
+                                                    <InArgument x:TypeArguments="x:Object" />
+                                                  </umas:DynamicField.ArgumentValue>
+                                                </umas:DynamicField>
+                                                <umas:DynamicField Id="3f5dd5d6-9f71-4050-9f65-eddb6c307709" Name="dynamicField_AddRangeProperty_37">
+                                                  <umas:DynamicField.ArgumentValue>
+                                                    <InArgument x:TypeArguments="x:Object">[dt_WorkdayInfo.Rows.Item(0).ItemArray(4)]</InArgument>
+                                                  </umas:DynamicField.ArgumentValue>
+                                                </umas:DynamicField>
+                                                <umas:DynamicField Id="ff386fce-7ddc-4dfa-9419-8e5b21d97fe4" Name="dynamicField_AddRangeProperty_38">
+                                                  <umas:DynamicField.ArgumentValue>
+                                                    <InArgument x:TypeArguments="x:Object" />
+                                                  </umas:DynamicField.ArgumentValue>
+                                                </umas:DynamicField>
+                                                <umas:DynamicField Id="2a607ff9-5a71-4b17-909d-25616123962c" Name="dynamicField_AddRangeProperty_39">
+                                                  <umas:DynamicField.ArgumentValue>
+                                                    <InArgument x:TypeArguments="x:Object" />
+                                                  </umas:DynamicField.ArgumentValue>
+                                                </umas:DynamicField>
+                                                <umas:DynamicField Id="b986b76a-5eef-402a-ba88-69ed5a1df729" Name="dynamicField_AddRangeProperty_40">
+                                                  <umas:DynamicField.ArgumentValue>
+                                                    <InArgument x:TypeArguments="x:Object">[dt_WorkdayInfo.Rows.Item(0).ItemArray(2).ToString().Split("@")(0).ToString().Split(".")(0).ToString() +" "+ dt_WorkdayInfo.Rows.Item(0).ItemArray(2).ToString().Split("@")(0).ToString().Split(".")(1).ToString()]</InArgument>
+                                                  </umas:DynamicField.ArgumentValue>
+                                                </umas:DynamicField>
+                                                <umas:DynamicField Id="9fd45bf4-e7e5-403a-9cf2-897978d6f572" Name="dynamicField_AddRangeProperty_41">
+                                                  <umas:DynamicField.ArgumentValue>
+                                                    <InArgument x:TypeArguments="x:Object">[dt_WorkdayInfo.Rows.Item(0).ItemArray(2)]</InArgument>
+                                                  </umas:DynamicField.ArgumentValue>
+                                                </umas:DynamicField>
+                                                <umas:DynamicField Id="9fa7379e-505f-4a16-9073-cd184befd543" Name="dynamicField_AddRangeProperty_42">
+                                                  <umas:DynamicField.ArgumentValue>
+                                                    <InArgument x:TypeArguments="x:Object" />
+                                                  </umas:DynamicField.ArgumentValue>
+                                                </umas:DynamicField>
+                                              </scg:List>
+                                            </umas:ActivityState.SelectedFields>
+                                          </umas:ActivityState>
+                                        </umae:WriteRowConnections.State>
+                                        <umae:WriteRowConnections.TemplateArgument>
+                                          <umafm:DriveItemArgument BrowserParentDriveId="{x:Null}" BrowserParentDriveName="{x:Null}" BrowserParentItemFriendlyName="{x:Null}" BrowserParentItemId="{x:Null}" BrowserParentPath="{x:Null}" ConnectionDescriptor="{x:Null}" ConnectionKey="{x:Null}" Item="{x:Null}" ManualEntryDriveName="{x:Null}" ManualEntryItemFullPath="{x:Null}" ManualEntryItemId="{x:Null}" ManualEntryItemRelativePath="{x:Null}" ManualEntryItemUrl="{x:Null}" ManualEntrySiteUrl="{x:Null}" ReferenceId="{x:Null}" BrowserDriveId="b!U1NykG_UHkKELp1ASq_MawilVdwR1btJqM2JxcoD2INw149iQyFnSJLv4VEuNcHP" BrowserDriveName="Documents" BrowserItemFriendlyName="C-Suite_Info.xlsx" BrowserItemId="013CB3LHBTMTERHTQF7BAJ62TOGJXQG5AN" BrowserSiteUrl="https://uipath.sharepoint.com/sites/EnterpriseRiskManagement/_layouts/15/Doc.aspx?sourcedoc=%7B13C96433-05CE-40F8-9F6A-6E326F03740D%7D&amp;file=C-Suite_Info.xlsx&amp;action=default&amp;mobileredirect=true" BrowserSpecificUrl="https://uipath.sharepoint.com/sites/EnterpriseRiskManagement/_layouts/15/Doc.aspx?sourcedoc=%7B13C96433-05CE-40F8-9F6A-6E326F03740D%7D&amp;file=C-Suite_Info.xlsx&amp;action=default&amp;mobileredirect=true" FullPathHint="Shared/Accelirate ERM Automation/Business Team Folder/C-Suite_Info.xlsx" ItemSelectionMode="Browse" ParentFullPathHint="">
+                                            <umafm:DriveItemArgument.ItemIdBackup>
+                                              <usau:BackupSlot x:TypeArguments="umafe:EDriveItemMode" StoredValue="Browse">
+                                                <usau:BackupSlot.BackupValues>
+                                                  <scg:Dictionary x:TypeArguments="umafe:EDriveItemMode, scg:List(x:Object)" />
+                                                </usau:BackupSlot.BackupValues>
+                                              </usau:BackupSlot>
+                                            </umafm:DriveItemArgument.ItemIdBackup>
+                                          </umafm:DriveItemArgument>
+                                        </umae:WriteRowConnections.TemplateArgument>
+                                        <sap:WorkflowViewStateService.ViewState>
+                                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                            <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                          </scg:Dictionary>
+                                        </sap:WorkflowViewStateService.ViewState>
+                                      </umae:WriteRowConnections>
+                                    </Sequence>
+                                  </If.Else>
+                                </If>
+                                <ui:LogMessage DisplayName="Log data update for C-Suite member" sap:VirtualizedContainerService.HintSize="450,48" sap2010:WorkflowViewState.IdRef="LogMessage_2" Level="Info" Message="[&quot;Data Updated for C-Suite Member :&quot;+Csuite]">
+                                  <sap:WorkflowViewStateService.ViewState>
+                                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                      <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                    </scg:Dictionary>
+                                  </sap:WorkflowViewStateService.ViewState>
+                                </ui:LogMessage>
+                              </Sequence>
+                            </ActivityAction>
+                          </ui:ForEachRow.Body>
+                          <sap:WorkflowViewStateService.ViewState>
+                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                              <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                            </scg:Dictionary>
+                          </sap:WorkflowViewStateService.ViewState>
+                        </ui:ForEachRow>
+                        <umae:ReadRangeConnections x:TypeArguments="sd1:DataTable0" BrowserParentItemId="{x:Null}" ConnectionAccountName="{x:Null}" ContinueOnError="{x:Null}" ItemIdBackup="{x:Reference __ReferenceID3}" ManualEntryDriveName="{x:Null}" ManualEntryItemFullPath="{x:Null}" ManualEntryItemId="{x:Null}" ManualEntryItemRelativePath="{x:Null}" ManualEntryItemUrl="{x:Null}" ManualEntrySiteUrl="{x:Null}" WorkbookSample="{x:Null}" AuthScopesInvalid="False" BrowserDriveId="b!U1NykG_UHkKELp1ASq_MawilVdwR1btJqM2JxcoD2INw149iQyFnSJLv4VEuNcHP" BrowserDriveName="Documents" BrowserItemFriendlyName="COE33334_CSuiteInformation.xlsx" BrowserItemId="013CB3LHCKBARNPAW3URAKZ5XQFEI22TUM" BrowserSiteUrl="https://uipath.sharepoint.com/sites/EnterpriseRiskManagement/_layouts/15/Doc.aspx?sourcedoc=%7BD722084A-DB82-40A4-ACF6-F02911AD4E8C%7D&amp;file=COE33334_CSuiteInformation.xlsx&amp;action=default&amp;mobileredirect=true" ConnectionId="4abb85b4-4108-46ce-8152-695e8dc15f2d" DisplayName="Read C-Suite information from Excel" HasHeaders="False" sap:VirtualizedContainerService.HintSize="510,48" sap2010:WorkflowViewState.IdRef="ReadRangeConnections`1_8" ItemSelectionMode="Browse" Range="'C-SuiteInfo'" RangeInformation="[RangeDetail]" RangeMode="Sheet" ReadAs="[UiPath.MicrosoftOffice365.Enums.ValuesType.Text]" Result="[dt_CsuiteInfo]" TemplateBrowserDriveId="b!U1NykG_UHkKELp1ASq_MawilVdwR1btJqM2JxcoD2INw149iQyFnSJLv4VEuNcHP" TemplateBrowserDriveName="Documents" TemplateBrowserItemFriendlyName="C-Suite_Info.xlsx" TemplateBrowserItemId="013CB3LHBTMTERHTQF7BAJ62TOGJXQG5AN" TemplateBrowserSiteUrl="https://uipath.sharepoint.com/sites/EnterpriseRiskManagement/_layouts/15/Doc.aspx?sourcedoc=%7B13C96433-05CE-40F8-9F6A-6E326F03740D%7D&amp;file=C-Suite_Info.xlsx&amp;action=default&amp;mobileredirect=true" UseConnectionService="True" WorkingWithTemplateWorkbook="False">
+                          <umae:ReadRangeConnections.ColumnNames>
+                            <x:Array Type="x:String">
+                              <x:String>Column A</x:String>
+                              <x:String>Column B</x:String>
+                              <x:String>Column C</x:String>
+                              <x:String>Column D</x:String>
+                              <x:String>Column E</x:String>
+                              <x:String>Column F</x:String>
+                              <x:String>Column G</x:String>
+                              <x:String>Column H</x:String>
+                            </x:Array>
+                          </umae:ReadRangeConnections.ColumnNames>
+                          <umae:ReadRangeConnections.DriveItemArgument>
+                            <umafm:DriveItemArgument BrowserParentDriveId="{x:Null}" BrowserParentDriveName="{x:Null}" BrowserParentItemFriendlyName="{x:Null}" BrowserParentItemId="{x:Null}" BrowserParentPath="{x:Null}" ConnectionDescriptor="{x:Null}" Item="{x:Null}" ManualEntryDriveName="{x:Null}" ManualEntryItemFullPath="{x:Null}" ManualEntryItemId="{x:Null}" ManualEntryItemRelativePath="{x:Null}" ManualEntryItemUrl="{x:Null}" ManualEntrySiteUrl="{x:Null}" ReferenceId="{x:Null}" BrowserDriveId="b!U1NykG_UHkKELp1ASq_MawilVdwR1btJqM2JxcoD2INw149iQyFnSJLv4VEuNcHP" BrowserDriveName="Documents" BrowserItemFriendlyName="COE33334_CSuiteInformation.xlsx" BrowserItemId="013CB3LHCKBARNPAW3URAKZ5XQFEI22TUM" BrowserSiteUrl="https://uipath.sharepoint.com/sites/EnterpriseRiskManagement/_layouts/15/Doc.aspx?sourcedoc=%7BD722084A-DB82-40A4-ACF6-F02911AD4E8C%7D&amp;file=COE33334_CSuiteInformation.xlsx&amp;action=default&amp;mobileredirect=true" BrowserSpecificUrl="https://uipath.sharepoint.com/sites/EnterpriseRiskManagement/_layouts/15/Doc.aspx?sourcedoc=%7BD722084A-DB82-40A4-ACF6-F02911AD4E8C%7D&amp;file=COE33334_CSuiteInformation.xlsx&amp;action=default&amp;mobileredirect=true" ConnectionKey="4abb85b4-4108-46ce-8152-695e8dc15f2d" FullPathHint="One Drive/Accelirate ERM Automation/UAT/BusinessTeamFolder/COE33334_CSuiteInformation.xlsx" ItemSelectionMode="Browse" ParentFullPathHint="">
+                              <umafm:DriveItemArgument.ItemIdBackup>
+                                <usau:BackupSlot x:TypeArguments="umafe:EDriveItemMode" x:Name="__ReferenceID3" StoredValue="Browse">
+                                  <usau:BackupSlot.BackupValues>
+                                    <scg:Dictionary x:TypeArguments="umafe:EDriveItemMode, scg:List(x:Object)" />
+                                  </usau:BackupSlot.BackupValues>
+                                </usau:BackupSlot>
+                              </umafm:DriveItemArgument.ItemIdBackup>
+                            </umafm:DriveItemArgument>
+                          </umae:ReadRangeConnections.DriveItemArgument>
+                          <umae:ReadRangeConnections.RangeMetadata>
+                            <umem:RangeMetadataSlim ColumnStart="1" RangeType="Sheet" />
+                          </umae:ReadRangeConnections.RangeMetadata>
+                          <umae:ReadRangeConnections.TemplateArgument>
+                            <umafm:DriveItemArgument BrowserParentDriveId="{x:Null}" BrowserParentDriveName="{x:Null}" BrowserParentItemFriendlyName="{x:Null}" BrowserParentItemId="{x:Null}" BrowserParentPath="{x:Null}" ConnectionDescriptor="{x:Null}" ConnectionKey="{x:Null}" Item="{x:Null}" ManualEntryDriveName="{x:Null}" ManualEntryItemFullPath="{x:Null}" ManualEntryItemId="{x:Null}" ManualEntryItemRelativePath="{x:Null}" ManualEntryItemUrl="{x:Null}" ManualEntrySiteUrl="{x:Null}" ReferenceId="{x:Null}" BrowserDriveId="b!U1NykG_UHkKELp1ASq_MawilVdwR1btJqM2JxcoD2INw149iQyFnSJLv4VEuNcHP" BrowserDriveName="Documents" BrowserItemFriendlyName="C-Suite_Info.xlsx" BrowserItemId="013CB3LHBTMTERHTQF7BAJ62TOGJXQG5AN" BrowserSiteUrl="https://uipath.sharepoint.com/sites/EnterpriseRiskManagement/_layouts/15/Doc.aspx?sourcedoc=%7B13C96433-05CE-40F8-9F6A-6E326F03740D%7D&amp;file=C-Suite_Info.xlsx&amp;action=default&amp;mobileredirect=true" BrowserSpecificUrl="https://uipath.sharepoint.com/sites/EnterpriseRiskManagement/_layouts/15/Doc.aspx?sourcedoc=%7B13C96433-05CE-40F8-9F6A-6E326F03740D%7D&amp;file=C-Suite_Info.xlsx&amp;action=default&amp;mobileredirect=true" FullPathHint="Shared/Accelirate ERM Automation/Business Team Folder/C-Suite_Info.xlsx" ItemSelectionMode="Browse" ParentFullPathHint="">
+                              <umafm:DriveItemArgument.ItemIdBackup>
+                                <usau:BackupSlot x:TypeArguments="umafe:EDriveItemMode" StoredValue="Browse">
+                                  <usau:BackupSlot.BackupValues>
+                                    <scg:Dictionary x:TypeArguments="umafe:EDriveItemMode, scg:List(x:Object)" />
+                                  </usau:BackupSlot.BackupValues>
+                                </usau:BackupSlot>
+                              </umafm:DriveItemArgument.ItemIdBackup>
+                            </umafm:DriveItemArgument>
+                          </umae:ReadRangeConnections.TemplateArgument>
+                          <sap:WorkflowViewStateService.ViewState>
+                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                              <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                              <x:String x:Key="bbbffa17-1024-47ac-a79a-41b860f664d0">Share</x:String>
+                            </scg:Dictionary>
+                          </sap:WorkflowViewStateService.ViewState>
+                        </umae:ReadRangeConnections>
+                        <ui:LogMessage DisplayName="Log Workday information from dtWorkdayInfo" sap:VirtualizedContainerService.HintSize="510,48" sap2010:WorkflowViewState.IdRef="LogMessage_6" Message="[dt_WorkdayInfo]">
+                          <sap:WorkflowViewStateService.ViewState>
+                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                              <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                            </scg:Dictionary>
+                          </sap:WorkflowViewStateService.ViewState>
+                        </ui:LogMessage>
+                        <Assign DisplayName="Assign filtered data table" sap:VirtualizedContainerService.HintSize="510,48" sap2010:WorkflowViewState.IdRef="Assign_54">
+                          <Assign.To>
+                            <OutArgument x:TypeArguments="sd:DataTable">[dt_Info]</OutArgument>
+                          </Assign.To>
+                          <Assign.Value>
+                            <InArgument x:TypeArguments="sd:DataTable">[dt_CsuiteInfo.AsEnumerable().Where(Function(x) x(6).ToString().Equals("NA")).Select(Function(x) x).CopyToDataTable]</InArgument>
+                          </Assign.Value>
+                          <sap:WorkflowViewStateService.ViewState>
+                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                              <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                            </scg:Dictionary>
+                          </sap:WorkflowViewStateService.ViewState>
+                        </Assign>
+                        <ui:ForEachRow ColumnNames="{x:Null}" CurrentIndex="[rowIndex]" DataTable="[dt_Info]" DisplayName="Builds an HTML table string from data table rows" sap:VirtualizedContainerService.HintSize="510,48" sap2010:WorkflowViewState.IdRef="ForEachRow_5">
+                          <ui:ForEachRow.Body>
+                            <ActivityAction x:TypeArguments="sd:DataRow">
+                              <ActivityAction.Argument>
+                                <DelegateInArgument x:TypeArguments="sd:DataRow" Name="CurrentRow" />
+                              </ActivityAction.Argument>
+                              <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="450,24" sap2010:WorkflowViewState.IdRef="Sequence_22">
+                                <sap:WorkflowViewStateService.ViewState>
+                                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                    <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                    <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                  </scg:Dictionary>
+                                </sap:WorkflowViewStateService.ViewState>
+                                <Assign sap:VirtualizedContainerService.HintSize="450,48" sap2010:WorkflowViewState.IdRef="Assign_47">
+                                  <Assign.To>
+                                    <OutArgument x:TypeArguments="x:String">[Trtag]</OutArgument>
+                                  </Assign.To>
+                                  <Assign.Value>
+                                    <InArgument x:TypeArguments="x:String" xml:space="preserve">[Trtag+"&lt;tr&gt;&lt;td&gt;"+CurrentRow(0).ToString+"&lt;/td&gt;"+"&lt;td&gt;"+CurrentRow(1).ToString+"&lt;/td&gt;"+"&lt;td&gt;"+CurrentRow(2).ToString+"&lt;/td&gt;
+&lt;/tr&gt;"]</InArgument>
+                                  </Assign.Value>
+                                  <sap:WorkflowViewStateService.ViewState>
+                                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                      <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                    </scg:Dictionary>
+                                  </sap:WorkflowViewStateService.ViewState>
+                                </Assign>
+                              </Sequence>
+                            </ActivityAction>
+                          </ui:ForEachRow.Body>
+                          <sap:WorkflowViewStateService.ViewState>
+                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                              <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                              <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                            </scg:Dictionary>
+                          </sap:WorkflowViewStateService.ViewState>
+                        </ui:ForEachRow>
+                        <ui:GetRobotAsset TimeoutMS="{x:Null}" AssetName="COE-33334_ERM_WDFollowUpSent" CacheStrategy="None" DisplayName="Retrieve robot asset value" FolderPath="New_Finance/Finance &amp; Accounting/COE-33334_ERM" sap:VirtualizedContainerService.HintSize="510,48" sap2010:WorkflowViewState.IdRef="GetRobotAsset_1">
+                          <ui:GetRobotAsset.Value>
+                            <OutArgument x:TypeArguments="x:String">[strFollowUpSentDate]</OutArgument>
+                          </ui:GetRobotAsset.Value>
+                          <sap:WorkflowViewStateService.ViewState>
+                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                              <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                            </scg:Dictionary>
+                          </sap:WorkflowViewStateService.ViewState>
+                        </ui:GetRobotAsset>
+                        <If Condition="[CDate(strFollowUpSentDate).AddDays(2).ToString(&quot;yyyy-MM-dd&quot;).Equals(System.DateTime.Now.ToString(&quot;yyyy-MM-dd&quot;))]" DisplayName="Manages Workday C-Suite validation tasks, sending initial notifications or follow-ups." sap:VirtualizedContainerService.HintSize="510,1008" sap2010:WorkflowViewState.IdRef="If_6">
+                          <sap:WorkflowViewStateService.ViewState>
+                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                              <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                            </scg:Dictionary>
+                          </sap:WorkflowViewStateService.ViewState>
+                          <If.Then>
+                            <Sequence DisplayName="Automates sending Workday DB follow-up email and updates assets." sap:VirtualizedContainerService.HintSize="480,288" sap2010:WorkflowViewState.IdRef="Sequence_26">
+                              <Sequence.Variables>
+                                <Variable x:TypeArguments="x:String" Name="strActionTaskURL" />
+                              </Sequence.Variables>
+                              <sap:WorkflowViewStateService.ViewState>
+                                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                </scg:Dictionary>
+                              </sap:WorkflowViewStateService.ViewState>
+                              <ui:GetRobotAsset TimeoutMS="{x:Null}" AssetName="COE-33334_ERM_WDActionAppURL" CacheStrategy="None" DisplayName="Retrieve Workday Action App URL asset" FolderPath="New_Finance/Finance &amp; Accounting/COE-33334_ERM" sap:VirtualizedContainerService.HintSize="450,48" sap2010:WorkflowViewState.IdRef="GetRobotAsset_3">
+                                <ui:GetRobotAsset.Value>
+                                  <OutArgument x:TypeArguments="x:String">[strActionTaskURL]</OutArgument>
+                                </ui:GetRobotAsset.Value>
+                                <sap:WorkflowViewStateService.ViewState>
+                                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                    <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                  </scg:Dictionary>
+                                </sap:WorkflowViewStateService.ViewState>
+                              </ui:GetRobotAsset>
+                              <Assign DisplayName="Generate HTML email for C-Suite assistant details" sap:VirtualizedContainerService.HintSize="450,48" sap2010:WorkflowViewState.IdRef="Assign_52">
+                                <Assign.To>
+                                  <OutArgument x:TypeArguments="x:String">[strMailBody]</OutArgument>
+                                </Assign.To>
+                                <Assign.Value>
+                                  <InArgument x:TypeArguments="x:String" xml:space="preserve">["&lt;!DOCTYPE html&gt;" &amp; _
+"&lt;html&gt;&lt;head&gt;&lt;meta charset='UTF-8'&gt;&lt;/head&gt;" &amp; _
+"&lt;body style='margin:0;padding:0;background-color:#1f1f1f;font-family:Arial;color:#ffffff;'&gt;" &amp; _
+"&lt;div style='max-width:900px;margin:auto;background-color:#2b2b2b;padding:16px;'&gt;" &amp; _
+"&lt;div style='background-color:#c00000;color:#ffffff;text-align:center;font-weight:bold;padding:8px;'&gt;" &amp; _
+"CAUTION EXTERNAL EMAIL&lt;br&gt;" &amp; _
+"DO NOT open attachments or click on links from unknown senders or unexpected emails." &amp; _
+"&lt;/div&gt;" &amp; _
+"&lt;p&gt;Hello Team,&lt;/p&gt;" &amp; _
+"&lt;p&gt;Please follow the instructions below:&lt;/p&gt;" &amp; _
+"&lt;ul&gt;" &amp; _
+"&lt;li&gt;An &lt;b&gt;Action App URL&lt;/b&gt;: " &amp; _
+"&lt;a style='color:#66b3ff;' href='" &amp; If(TaskCreated IsNot Nothing AndAlso TaskCreated.ActionUrl IsNot Nothing, TaskCreated.ActionUrl, "") &amp; "'&gt;" &amp; _
+"" &amp; If(TaskCreated IsNot Nothing AndAlso TaskCreated.ActionUrl IsNot Nothing, TaskCreated.ActionUrl, "") &amp; "&lt;/a&gt; is included in this email.&lt;/li&gt;" &amp; _
+"&lt;li&gt;Click the link to open the app.&lt;/li&gt;" &amp; _
+"&lt;li&gt;Provide the Executive Assistant details for the listed C-Suite members.&lt;/li&gt;" &amp; _
+"&lt;li&gt;After completing all required information, click the &lt;b&gt;Submit&lt;/b&gt; button.&lt;/li&gt;" &amp; _
+"&lt;/ul&gt;" &amp; _
+"&lt;p&gt;&lt;b&gt;Please find the assistant details below:&lt;/b&gt;&lt;/p&gt;" &amp; _
+"&lt;table width='100%' cellpadding='8' cellspacing='0' style='border-collapse:collapse;'&gt;" &amp; _
+"&lt;tr style='background-color:#2f5597;color:#ffffff;'&gt;" &amp; _
+"&lt;th align='left'&gt;CsuiteMemberNames&lt;/th&gt;" &amp; _
+"&lt;th align='left'&gt;Roles&lt;/th&gt;" &amp; _
+"&lt;th align='left'&gt;C-SuiteMemberEmail&lt;/th&gt;" &amp; _
+"&lt;/tr&gt;" &amp; _
+Trtag &amp; _
+"&lt;/table&gt;" &amp; _
+"&lt;p&gt;Happy Automation,&lt;br&gt;&lt;b&gt;Agent Builder Team&lt;/b&gt;&lt;/p&gt;" &amp; _
+"&lt;hr style='border:1px solid #666666;'&gt;" &amp; _
+"&lt;p style='font-size:12px;color:#cccccc;'&gt;" &amp; _
+"This is a system-generated email, and the sender's email address is not monitored.&lt;br&gt;" &amp; _
+"Kindly do not reply." &amp; _
+"&lt;/p&gt;" &amp; _
+"&lt;/div&gt;&lt;/body&gt;&lt;/html&gt;"]</InArgument>
+                                </Assign.Value>
+                                <sap:WorkflowViewStateService.ViewState>
+                                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                    <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                  </scg:Dictionary>
+                                </sap:WorkflowViewStateService.ViewState>
+                              </Assign>
+                              <umam:SendMailConnections ArgumentAttachmentPaths="{x:Null}" AttachmentList="{x:Null}" AttachmentPaths="{x:Null}" Attachments="{x:Null}" Bcc="{x:Null}" ConnectionAccountName="{x:Null}" ContinueOnError="{x:Null}" Mailbox="{x:Null}" MailboxBackup="{x:Reference __ReferenceID4}" ReplyTo="{x:Null}" TextBody="{x:Null}" AttachmentInputMode="Existing" AuthScopesInvalid="False" Body="[strMailBody]" Cc="[New List(Of String) From {Config(&quot;WDEscalationMailCc&quot;).ToString}]" ConnectionId="7105e89e-f00b-4254-a543-d827fba1cdce" DisplayName="Send an email related to Workday DB Follow Up" sap:VirtualizedContainerService.HintSize="450,48" sap2010:WorkflowViewState.IdRef="SendMailConnections_2" Importance="Normal" InputType="HTML" SaveAsDraft="False" Subject="[Config(&quot;WDFollowUpMailSubject&quot;).ToString]" To="[New List(Of String) From {Config(&quot;WDEscalationMailTo&quot;).ToString}]" UseConnectionService="True" UseSharedMailbox="False">
+                                <umam:SendMailConnections.AttachmentsBackup>
+                                  <usau:BackupSlot x:TypeArguments="umame:AttachmentInputMode" StoredValue="Existing">
+                                    <usau:BackupSlot.BackupValues>
+                                      <scg:Dictionary x:TypeArguments="umame:AttachmentInputMode, scg:List(x:Object)" />
+                                    </usau:BackupSlot.BackupValues>
+                                  </usau:BackupSlot>
+                                </umam:SendMailConnections.AttachmentsBackup>
+                                <umam:SendMailConnections.InputTypeBackup>
+                                  <usau:BackupSlot x:TypeArguments="umame:BodyInputType" StoredValue="HTML">
+                                    <usau:BackupSlot.BackupValues>
+                                      <scg:List x:TypeArguments="x:Object" x:Key="HTML" Capacity="1">
+                                        <InArgument x:TypeArguments="x:String" xml:space="preserve">["
+
+   Hello Team,
+  Please find the assistant details below:" &amp;
+  " CsuiteMemberNamesRolesC-SuiteMemberEmailExecutivceAssistantNameExecutivceAssistantEmailSeniorExecutiveAssistantNameSeniorExecutiveAssistantMail" &amp; Trtag &amp; ""]</InArgument>
+                                      </scg:List>
+                                      <scg:List x:TypeArguments="x:Object" x:Key="TEXT" Capacity="1">
+                                        <x:Null />
+                                      </scg:List>
+                                    </usau:BackupSlot.BackupValues>
+                                  </usau:BackupSlot>
+                                </umam:SendMailConnections.InputTypeBackup>
+                                <umam:SendMailConnections.MailboxArg>
+                                  <umamm:MailboxArgument SharedMailbox="{x:Null}" UseSharedMailbox="False">
+                                    <umamm:MailboxArgument.Backup>
+                                      <usau:BackupSlot x:TypeArguments="umame:MailboxSelectionMode" x:Name="__ReferenceID4" StoredValue="NoMailbox">
+                                        <usau:BackupSlot.BackupValues>
+                                          <scg:Dictionary x:TypeArguments="umame:MailboxSelectionMode, scg:List(x:Object)" />
+                                        </usau:BackupSlot.BackupValues>
+                                      </usau:BackupSlot>
+                                    </umamm:MailboxArgument.Backup>
+                                  </umamm:MailboxArgument>
+                                </umam:SendMailConnections.MailboxArg>
+                                <sap:WorkflowViewStateService.ViewState>
+                                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                    <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                  </scg:Dictionary>
+                                </sap:WorkflowViewStateService.ViewState>
+                              </umam:SendMailConnections>
+                              <ui:SetAsset TimeoutMS="{x:Null}" AssetName="COE-33334_ERM_WDFirstRun" DisplayName="Set Workday first run asset to false" FolderPath="New_Finance/Finance &amp; Accounting/COE-33334_ERM" sap:VirtualizedContainerService.HintSize="450,48" sap2010:WorkflowViewState.IdRef="SetAsset_3" Value="[False]">
+                                <sap:WorkflowViewStateService.ViewState>
+                                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                    <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                  </scg:Dictionary>
+                                </sap:WorkflowViewStateService.ViewState>
+                              </ui:SetAsset>
+                              <ui:SetAsset TimeoutMS="{x:Null}" AssetName="COE-33334_ERM_WDFollowUpSent" DisplayName="Set ERM WD FollowUp Sent asset to current date" FolderPath="New_Finance/Finance &amp; Accounting/COE-33334_ERM" sap:VirtualizedContainerService.HintSize="450,48" sap2010:WorkflowViewState.IdRef="SetAsset_5" Value="[System.DateTime.Now.ToString(&quot;yyyy-MM-dd&quot;)]">
+                                <sap:WorkflowViewStateService.ViewState>
+                                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                    <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                  </scg:Dictionary>
+                                </sap:WorkflowViewStateService.ViewState>
+                              </ui:SetAsset>
+                            </Sequence>
+                          </If.Then>
+                          <If.Else>
+                            <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="510,648" sap2010:WorkflowViewState.IdRef="Sequence_27">
+                              <Sequence.Variables>
+                                <Variable x:TypeArguments="x:Boolean" Name="boolWDFirstRun" />
+                              </Sequence.Variables>
+                              <sap:WorkflowViewStateService.ViewState>
+                                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                </scg:Dictionary>
+                              </sap:WorkflowViewStateService.ViewState>
+                              <ui:GetRobotAsset TimeoutMS="{x:Null}" AssetName="COE-33334_ERM_WDFirstRun" CacheStrategy="None" DisplayName="Get Workday first run asset value" FolderPath="New_Finance/Finance &amp; Accounting/COE-33334_ERM" sap:VirtualizedContainerService.HintSize="480,48" sap2010:WorkflowViewState.IdRef="GetRobotAsset_2">
+                                <ui:GetRobotAsset.Value>
+                                  <OutArgument x:TypeArguments="x:Boolean">[boolWDFirstRun]</OutArgument>
+                                </ui:GetRobotAsset.Value>
+                                <sap:WorkflowViewStateService.ViewState>
+                                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                    <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                  </scg:Dictionary>
+                                </sap:WorkflowViewStateService.ViewState>
+                              </ui:GetRobotAsset>
+                              <If Condition="[boolWDFirstRun]" DisplayName="Automates C-Suite info validation task creation and notification." sap:VirtualizedContainerService.HintSize="480,552" sap2010:WorkflowViewState.IdRef="If_7">
+                                <If.Then>
+                                  <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="480,96" sap2010:WorkflowViewState.IdRef="Sequence_37">
+                                    <sap:WorkflowViewStateService.ViewState>
+                                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                      </scg:Dictionary>
+                                    </sap:WorkflowViewStateService.ViewState>
+                                  </Sequence>
+                                </If.Then>
+                                <If.Else>
+                                  <Sequence DisplayName="Automate C-Suite information validation task creation and notification" sap:VirtualizedContainerService.HintSize="480,384" sap2010:WorkflowViewState.IdRef="Sequence_38">
+                                    <sap:WorkflowViewStateService.ViewState>
+                                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                      </scg:Dictionary>
+                                    </sap:WorkflowViewStateService.ViewState>
+                                    <upau:CreateUserAction ExternalTag="{x:Null}" Labels="{x:Null}" PrimaryActionableOutcome="{x:Null}" PrimaryButtonLabel="{x:Null}" SecondaryActionableOutcome="{x:Null}" SecondaryButtonLabel="{x:Null}" TaskCatalog="{x:Null}" TaskFieldsForDesktop="{x:Null}" TaskFieldsForWeb="{x:Null}" TimeoutMs="{x:Null}" ActionableNotification="False" DisplayName="Create a user action task" EnforcePropertyRefresh="False" FolderPath="New_Finance/Finance &amp; Accounting/COE-33334_ERM" sap:VirtualizedContainerService.HintSize="450,48" sap2010:WorkflowViewState.IdRef="CreateUserAction_4" SolutionApp="COE-33334_ERM_CSuiteInfoValidation" SolutionTaskCatalog="[Nothing]" TaskOutput="[TaskCreated]" TaskPriority="[UiPath.Persistence.Activities.Model.Task.TaskPriority.Critical]" TaskTitle="[Config(&quot;WDEscalationAppTitle&quot;).ToString]">
+                                      <upau:CreateUserAction.AppActionData>
+                                        <InArgument x:TypeArguments="x:String" x:Key="sampleProperty" x:Name="__ReferenceID5" />
+                                      </upau:CreateUserAction.AppActionData>
+                                      <upau:CreateUserAction.AppActionPropertiesMetadata>
+                                        <upama:SchemaPropertiesMetadata Format="{x:Null}" x:Key="sampleProperty" />
+                                      </upau:CreateUserAction.AppActionPropertiesMetadata>
+                                      <upau:CreateUserAction.CurrentAppTaskState>
+                                        <upama:AppTaskState CodeBehindProcessKey="{x:Null}" CodeBehindRuntimeType="{x:Null}" AppId="IDe5ae3e227ae142e3acdb0087a38b95b2" AppName="COE-33334_ERM_CSuiteInfoValidation" AppVersion="3" FolderKey="57a108ea-d891-42aa-aabb-e21fe638a0a0" />
+                                      </upau:CreateUserAction.CurrentAppTaskState>
+                                      <upau:CreateUserAction.SolutionAppResources>
+                                        <scg:Dictionary x:TypeArguments="x:String, x:String" />
+                                      </upau:CreateUserAction.SolutionAppResources>
+                                      <upau:CreateUserAction.State>
+                                        <upama:RecordDynamicActionPropertiesState>
+                                          <upama:RecordDynamicActionPropertiesState.AllowedActions>
+                                            <scg:List x:TypeArguments="x:String" Capacity="1">
+                                              <x:String>Submit</x:String>
+                                            </scg:List>
+                                          </upama:RecordDynamicActionPropertiesState.AllowedActions>
+                                          <upama:RecordDynamicActionPropertiesState.SelectedFields>
+                                            <scg:List x:TypeArguments="upama:DynamicActionDefinitionSchemaField" Capacity="1">
+                                              <upama:DynamicActionDefinitionSchemaField ArgumentValue="{x:Reference __ReferenceID5}" PropertyFormat="{x:Null}" Direction="In" IsRequired="False" Name="sampleProperty" PropertyType="System.String" />
+                                            </scg:List>
+                                          </upama:RecordDynamicActionPropertiesState.SelectedFields>
+                                        </upama:RecordDynamicActionPropertiesState>
+                                      </upau:CreateUserAction.State>
+                                      <sap:WorkflowViewStateService.ViewState>
+                                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                          <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                        </scg:Dictionary>
+                                      </sap:WorkflowViewStateService.ViewState>
+                                    </upau:CreateUserAction>
+                                    <upat:AssignTasks FailedTaskAssignments="{x:Null}" Group="{x:Null}" TaskUserAssignments="{x:Null}" TimeoutMs="{x:Null}" DisplayName="Assign a task to a user" EnableMultipleAssignments="False" sap:VirtualizedContainerService.HintSize="450,48" sap2010:WorkflowViewState.IdRef="AssignTasks_3" MigrateV144="False" TaskAssignmentType="Assign" TaskId="[TaskCreated.Id.Value]" UserNameOrEmail="[Config(&quot;WDEscaltionActionAssignedToUser&quot;).ToString]">
+                                      <upat:AssignTasks.AssignmentCriteria>
+                                        <upat:Criteria Description="SingleUserDescription" Id="SingleUser" Name="Activity_AssignTasks_AssignmentCriteria_SingleUserName" />
+                                      </upat:AssignTasks.AssignmentCriteria>
+                                      <sap:WorkflowViewStateService.ViewState>
+                                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                          <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                        </scg:Dictionary>
+                                      </sap:WorkflowViewStateService.ViewState>
+                                    </upat:AssignTasks>
+                                    <Assign DisplayName="Generate HTML email for C-Suite member details and action app" sap:VirtualizedContainerService.HintSize="450,48" sap2010:WorkflowViewState.IdRef="Assign_51">
+                                      <Assign.To>
+                                        <OutArgument x:TypeArguments="x:String">[strMailBody]</OutArgument>
+                                      </Assign.To>
+                                      <Assign.Value>
+                                        <InArgument x:TypeArguments="x:String" xml:space="preserve">["&lt;!DOCTYPE html&gt;" &amp; _
+"&lt;html&gt;&lt;head&gt;&lt;meta charset='UTF-8'&gt;&lt;/head&gt;" &amp; _
+"&lt;body style='margin:0;padding:0;background-color:#1f1f1f;font-family:Arial;color:#ffffff;'&gt;" &amp; _
+"&lt;div style='max-width:900px;margin:auto;background-color:#2b2b2b;padding:16px;'&gt;" &amp; _
+"&lt;div style='background-color:#c00000;color:#ffffff;text-align:center;font-weight:bold;padding:8px;'&gt;" &amp; _
+"CAUTION EXTERNAL EMAIL&lt;br&gt;" &amp; _
+"DO NOT open attachments or click on links from unknown senders or unexpected emails." &amp; _
+"&lt;/div&gt;" &amp; _
+"&lt;p&gt;Hello Team,&lt;/p&gt;" &amp; _
+"&lt;p&gt;Please follow the instructions below:&lt;/p&gt;" &amp; _
+"&lt;ul&gt;" &amp; _
+"&lt;li&gt;An &lt;b&gt;Action App URL&lt;/b&gt;: " &amp; _
+"&lt;a style='color:#66b3ff;' href='" &amp; If(TaskCreated IsNot Nothing AndAlso TaskCreated.ActionUrl IsNot Nothing, TaskCreated.ActionUrl, "") &amp; "'&gt;" &amp; _
+"" &amp; If(TaskCreated IsNot Nothing AndAlso TaskCreated.ActionUrl IsNot Nothing, TaskCreated.ActionUrl, "") &amp; "&lt;/a&gt; is included in this email.&lt;/li&gt;" &amp; _
+"&lt;li&gt;Click the link to open the app.&lt;/li&gt;" &amp; _
+"&lt;li&gt;Provide the Executive Assistant details for the listed C-Suite members.&lt;/li&gt;" &amp; _
+"&lt;li&gt;After completing all required information, click the &lt;b&gt;Submit&lt;/b&gt; button.&lt;/li&gt;" &amp; _
+"&lt;/ul&gt;" &amp; _
+"&lt;p&gt;&lt;b&gt;Please find the assistant details below:&lt;/b&gt;&lt;/p&gt;" &amp; _
+"&lt;table width='100%' cellpadding='8' cellspacing='0' style='border-collapse:collapse;'&gt;" &amp; _
+"&lt;tr style='background-color:#2f5597;color:#ffffff;'&gt;" &amp; _
+"&lt;th align='left'&gt;CsuiteMemberNames&lt;/th&gt;" &amp; _
+"&lt;th align='left'&gt;Roles&lt;/th&gt;" &amp; _
+"&lt;th align='left'&gt;C-SuiteMemberEmail&lt;/th&gt;" &amp; _
+"&lt;/tr&gt;" &amp; _
+Trtag &amp; _
+"&lt;/table&gt;" &amp; _
+"&lt;p&gt;Happy Automation,&lt;br&gt;&lt;b&gt;Agent Builder Team&lt;/b&gt;&lt;/p&gt;" &amp; _
+"&lt;hr style='border:1px solid #666666;'&gt;" &amp; _
+"&lt;p style='font-size:12px;color:#cccccc;'&gt;" &amp; _
+"This is a system-generated email, and the sender's email address is not monitored.&lt;br&gt;" &amp; _
+"Kindly do not reply." &amp; _
+"&lt;/p&gt;" &amp; _
+"&lt;/div&gt;&lt;/body&gt;&lt;/html&gt;"]</InArgument>
+                                      </Assign.Value>
+                                      <sap:WorkflowViewStateService.ViewState>
+                                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                          <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                        </scg:Dictionary>
+                                      </sap:WorkflowViewStateService.ViewState>
+                                    </Assign>
+                                    <umam:SendMailConnections ArgumentAttachmentPaths="{x:Null}" AttachmentList="{x:Null}" AttachmentPaths="{x:Null}" Attachments="{x:Null}" Bcc="{x:Null}" ConnectionAccountName="{x:Null}" ContinueOnError="{x:Null}" Mailbox="{x:Null}" MailboxBackup="{x:Reference __ReferenceID6}" ReplyTo="{x:Null}" TextBody="{x:Null}" AttachmentInputMode="Existing" AuthScopesInvalid="False" Body="[strMailBody]" Cc="[New List(Of String) From {Config(&quot;WDEscalationMailCc&quot;).ToString}]" ConnectionId="7105e89e-f00b-4254-a543-d827fba1cdce" DisplayName="Send Workday escalation email to recipients" sap:VirtualizedContainerService.HintSize="450,48" sap2010:WorkflowViewState.IdRef="SendMailConnections_4" Importance="[UiPath.MicrosoftOffice365.Activities.Mail.Enums.Importance.Normal]" InputType="HTML" SaveAsDraft="False" Subject="[Config(&quot;WDEscalationMailSubject&quot;).ToString]" To="[New List(Of String) From {Config(&quot;WDEscalationMailTo&quot;).ToString}]" UseConnectionService="True" UseSharedMailbox="False">
+                                      <umam:SendMailConnections.AttachmentsBackup>
+                                        <usau:BackupSlot x:TypeArguments="umame:AttachmentInputMode" StoredValue="Existing">
+                                          <usau:BackupSlot.BackupValues>
+                                            <scg:Dictionary x:TypeArguments="umame:AttachmentInputMode, scg:List(x:Object)" />
+                                          </usau:BackupSlot.BackupValues>
+                                        </usau:BackupSlot>
+                                      </umam:SendMailConnections.AttachmentsBackup>
+                                      <umam:SendMailConnections.InputTypeBackup>
+                                        <usau:BackupSlot x:TypeArguments="umame:BodyInputType" StoredValue="HTML">
+                                          <usau:BackupSlot.BackupValues>
+                                            <scg:List x:TypeArguments="x:Object" x:Key="HTML" Capacity="1">
+                                              <InArgument x:TypeArguments="x:String" xml:space="preserve">[string.Format("&lt;P&gt;&lt;SPAN&gt;&lt;STRONG&gt;
+
+
+
+Action Required: Provide Executive Assistant Details
+
+
+ 
+
+
+
+ 
+      
+        Action Required: Provide Executive Assistant Details
+
+ 
+      
+Hello Team,
+ 
+        Please follow the instructions below:
+ 
+        
+
+            An Action App URL is included in this email.
+
+
+            Open Action App
+
+
+ 
+        
+          Click the link to open the app.
+          Provide the Executive Assistant details for the listed C-Suite members.
+          After completing all required information, click the Submit button to send your response.
+
+ 
+        Please find the assistant details below:
+ 
+        
+
+
+C-Suite Member Name
+Role
+C-Suite Member Email
+
+
+
+            {{Trtag}}
+
+
+ 
+        
+Happy Automation,
+Agent Builder Team
+
+ 
+        
+
+            This is a system-generated email, and the sender&amp;#39;s email address is not monitored.
+            Kindly do not reply.
+
+
+ 
+      
+
+
+
+&lt;/STRONG&gt;&lt;/SPAN&gt;&lt;/P&gt;")]</InArgument>
+                                            </scg:List>
+                                            <scg:List x:TypeArguments="x:Object" x:Key="TEXT" Capacity="1">
+                                              <x:Null />
+                                            </scg:List>
+                                          </usau:BackupSlot.BackupValues>
+                                        </usau:BackupSlot>
+                                      </umam:SendMailConnections.InputTypeBackup>
+                                      <umam:SendMailConnections.MailboxArg>
+                                        <umamm:MailboxArgument SharedMailbox="{x:Null}" UseSharedMailbox="False">
+                                          <umamm:MailboxArgument.Backup>
+                                            <usau:BackupSlot x:TypeArguments="umame:MailboxSelectionMode" x:Name="__ReferenceID6" StoredValue="NoMailbox">
+                                              <usau:BackupSlot.BackupValues>
+                                                <scg:Dictionary x:TypeArguments="umame:MailboxSelectionMode, scg:List(x:Object)" />
+                                              </usau:BackupSlot.BackupValues>
+                                            </usau:BackupSlot>
+                                          </umamm:MailboxArgument.Backup>
+                                        </umamm:MailboxArgument>
+                                      </umam:SendMailConnections.MailboxArg>
+                                      <sap:WorkflowViewStateService.ViewState>
+                                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                          <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                        </scg:Dictionary>
+                                      </sap:WorkflowViewStateService.ViewState>
+                                    </umam:SendMailConnections>
+                                    <ui:SetAsset TimeoutMS="{x:Null}" AssetName="COE-33334_ERM_WDActionAppURL" DisplayName="Set Workday Action App URL asset value" FolderPath="New_Finance/Finance &amp; Accounting/COE-33334_ERM" sap:VirtualizedContainerService.HintSize="450,48" sap2010:WorkflowViewState.IdRef="SetAsset_4" Value="[TaskCreated.ActionUrl]">
+                                      <sap:WorkflowViewStateService.ViewState>
+                                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                          <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                        </scg:Dictionary>
+                                      </sap:WorkflowViewStateService.ViewState>
+                                    </ui:SetAsset>
+                                    <ui:SetAsset TimeoutMS="{x:Null}" AssetName="COE-33334_ERM_WDFollowUpSent" DisplayName="Set Workday follow-up asset to current date" FolderPath="New_Finance/Finance &amp; Accounting/COE-33334_ERM" sap:VirtualizedContainerService.HintSize="450,48" sap2010:WorkflowViewState.IdRef="SetAsset_1" Value="[System.DateTime.Now.ToString(&quot;yyyy-MM-dd&quot;)]">
+                                      <sap:WorkflowViewStateService.ViewState>
+                                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                          <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                        </scg:Dictionary>
+                                      </sap:WorkflowViewStateService.ViewState>
+                                    </ui:SetAsset>
+                                    <ui:SetAsset TimeoutMS="{x:Null}" AssetName="COE-33334_ERM_WDFirstRun" DisplayName="Set WorkdayDB first run asset to True" FolderPath="New_Finance/Finance &amp; Accounting/COE-33334_ERM" sap:VirtualizedContainerService.HintSize="450,48" sap2010:WorkflowViewState.IdRef="SetAsset_2" Value="[True]">
+                                      <sap:WorkflowViewStateService.ViewState>
+                                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                          <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                        </scg:Dictionary>
+                                      </sap:WorkflowViewStateService.ViewState>
+                                    </ui:SetAsset>
+                                  </Sequence>
+                                </If.Else>
+                              </If>
+                            </Sequence>
+                          </If.Else>
+                        </If>
+                      </Sequence>
+                    </If.Else>
+                  </If>
+                  <ui:DatabaseDisconnect DatabaseConnection="[DbConnection]" DisplayName="Disconnect from the database." sap:VirtualizedContainerService.HintSize="540,48" sap2010:WorkflowViewState.IdRef="DatabaseDisconnect_1">
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                  </ui:DatabaseDisconnect>
+                </Sequence>
+              </TryCatch.Try>
+              <TryCatch.Catches>
+                <Catch x:TypeArguments="s:Exception" sap2010:WorkflowViewState.IdRef="Catch`1_1">
+                  <ActivityAction x:TypeArguments="s:Exception">
+                    <ActivityAction.Argument>
+                      <DelegateInArgument x:TypeArguments="s:Exception" Name="exception" />
+                    </ActivityAction.Argument>
+                    <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="480,96" sap2010:WorkflowViewState.IdRef="Sequence_41">
+                      <sap:WorkflowViewStateService.ViewState>
+                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                          <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                        </scg:Dictionary>
+                      </sap:WorkflowViewStateService.ViewState>
+                      <ui:InvokeWorkflowFile ArgumentsVariable="{x:Null}" ContinueOnError="{x:Null}" DisplayName="SystemExceptionCatch - Invoke Workflow File (SystemExceptionCatch.xaml)" sap:VirtualizedContainerService.HintSize="450,48" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_1" UnSafe="False" WorkflowFileName="SystemExceptionCatch.xaml">
+                        <ui:InvokeWorkflowFile.Arguments>
+                          <InArgument x:TypeArguments="scg:Dictionary(x:String, x:String)" x:Key="in_Config">[Config]</InArgument>
+                          <InArgument x:TypeArguments="x:String" x:Key="in_ExceptionSource">[exception.Source]</InArgument>
+                          <InArgument x:TypeArguments="x:String" x:Key="in_ExceptionMessage">[exception.Message]</InArgument>
+                          <InArgument x:TypeArguments="x:Int32" x:Key="maxRetries">[Cint(Config("MaxRetries").ToString)]</InArgument>
+                          <InOutArgument x:TypeArguments="x:Int32" x:Key="io_NumberofRetries">[intNumberofRetries]</InOutArgument>
+                        </ui:InvokeWorkflowFile.Arguments>
+                        <sap:WorkflowViewStateService.ViewState>
+                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                            <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                          </scg:Dictionary>
+                        </sap:WorkflowViewStateService.ViewState>
+                      </ui:InvokeWorkflowFile>
+                    </Sequence>
+                  </ActivityAction>
+                </Catch>
+              </TryCatch.Catches>
+              <TryCatch.Finally>
+                <Sequence DisplayName="Finally" sap:VirtualizedContainerService.HintSize="450,24" sap2010:WorkflowViewState.IdRef="Sequence_40">
+                  <sap:WorkflowViewStateService.ViewState>
+                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                      <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                      <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                    </scg:Dictionary>
+                  </sap:WorkflowViewStateService.ViewState>
+                </Sequence>
+              </TryCatch.Finally>
+            </TryCatch>
+          </Sequence>
+        </ActivityAction>
+      </ui:RetryScope.ActivityBody>
+      <ui:RetryScope.Condition>
+        <ActivityFunc x:TypeArguments="x:Boolean" />
+      </ui:RetryScope.Condition>
+      <sap:WorkflowViewStateService.ViewState>
+        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+          <x:Boolean x:Key="IsPinned">False</x:Boolean>
+        </scg:Dictionary>
+      </sap:WorkflowViewStateService.ViewState>
+    </ui:RetryScope>
+    <ui:LogMessage DisplayName="Logs successful Workday database disconnection" sap:VirtualizedContainerService.HintSize="600,48" sap2010:WorkflowViewState.IdRef="LogMessage_7" Level="Info" Message="[&quot;Workday Database Disconnected Successfully&quot;]">
+      <sap:WorkflowViewStateService.ViewState>
+        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+          <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+        </scg:Dictionary>
+      </sap:WorkflowViewStateService.ViewState>
+    </ui:LogMessage>
+  </Sequence>
+</Activity>

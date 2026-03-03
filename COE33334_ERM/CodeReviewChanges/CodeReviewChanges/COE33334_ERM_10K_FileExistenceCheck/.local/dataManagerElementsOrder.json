@@ -1,0 +1,28 @@
+{
+  "Workflows": [
+    {
+      "Path": null,
+      "SortBy": 0,
+      "VariablesSectionElementsOrder": [],
+      "ArgumentsSectionElementsOrder": null,
+      "ConstantsSectionElementsOrder": [],
+      "AddedNamespaces": null
+    },
+    {
+      "Path": "Main.xaml",
+      "SortBy": 0,
+      "VariablesSectionElementsOrder": [
+        "strSEMailtoList&Sequence_1",
+        "intRetryCount&Sequence_1",
+        "RiskScoringFile&Sequence_2",
+        "Config&Sequence_1",
+        "Internal10KFile&Sequence_1"
+      ],
+      "ArgumentsSectionElementsOrder": [
+        "out_BRException"
+      ],
+      "ConstantsSectionElementsOrder": [],
+      "AddedNamespaces": null
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "assemblyStates": {
+    "COE33334_ERM_10K_Pee.D4hpl2CUjFF1pfznojdvAI1": {
+      "namespace": "UiPath.System.Activities.ViewModels.SWEntities.COE33334_ERM_10K_PeerCompComparisonAgent_Output.Bundle",
+      "providerName": "CustomEntities",
+      "key": {
+        "name": "UiPath.System.Activities.ViewModels.SWEntities.COE33334_ERM_10K_PeerCompComparisonAgent_Output",
+        "hash": "LTI4ODcxMzg5Ng",
+        "assemblyName": "COE33334_ERM_10K_Pee.D4hpl2CUjFF1pfznojdvAI1"
+      }
+    },
+    "C9CAE7FC38F_v1_sub_w.3jC274lwd3Q17RCZs3UptlV3": {
+      "namespace": "UiPath.IntegrationService.Activities.SWEntities.C9CAE7FC38F_v1_sub_webSummary_Create.Bundle",
+      "providerName": "CustomEntities",
+      "key": {
+        "name": "UiPath.IntegrationService.Activities.SWEntities.C9CAE7FC38F_v1_sub_webSummary_Create",
+        "hash": "Tk9qa1NNSExidXkwanV2OWlYZ2xUYnE5T2Fjbllaa1dzaU1hVytJMG96ekFjUFVJT0ZjdENkU2lhczFmOUJHQ29vNkpsM0JWQW1PYjVZN21YbkZZZWc9PQ",
+        "assemblyName": "C9CAE7FC38F_v1_sub_w.3jC274lwd3Q17RCZs3UptlV3"
+      }
+    },
+    "COE33334_ERM_10K_Pee.aF9xe2zvgMC1G6Lqd6ut643": {
+      "namespace": "UiPath.System.Activities.ViewModels.SWEntities.COE33334_ERM_10K_PeerCompComparisonAgent_Input.Bundle",
+      "providerName": "CustomEntities",
+      "key": {
+        "name": "UiPath.System.Activities.ViewModels.SWEntities.COE33334_ERM_10K_PeerCompComparisonAgent_Input",
+        "hash": "LTE1MTU1MjEwNg",
+        "assemblyName": "COE33334_ERM_10K_Pee.aF9xe2zvgMC1G6Lqd6ut643"
+      }
+    },
+    "Studio.Generated.TypedDataTable1": {
+      "namespace": "System.Data",
+      "providerName": "TypedDataTable",
+      "key": {
+        "name": "Studio.Generated.TypedDataTable1",
+        "hash": "ReadRangeConnections\u00601_1|DataTable|DFtEOTdraut66sYpmwb2HaumD4cqEJWRc1urr3VilVQ",
+        "assemblyName": "Studio.Generated.TypedDataTable1"
+      }
+    }
+  }
+}

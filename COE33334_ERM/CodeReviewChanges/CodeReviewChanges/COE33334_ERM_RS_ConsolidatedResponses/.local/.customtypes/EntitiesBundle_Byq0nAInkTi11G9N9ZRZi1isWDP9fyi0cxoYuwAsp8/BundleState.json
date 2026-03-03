@@ -1,0 +1,22 @@
+{
+  "assemblyStates": {
+    "C2320C95F5F_v2_sub_g.BpCq823NYRN1tSHl43leIN74": {
+      "namespace": "UiPath.IntegrationService.Activities.SWEntities.C2320C95F5F_v2_sub_generateChatCompletion_Create.Bundle",
+      "providerName": "CustomEntities",
+      "key": {
+        "name": "UiPath.IntegrationService.Activities.SWEntities.C2320C95F5F_v2_sub_generateChatCompletion_Create",
+        "hash": "WURZQ0EydURWdHVvSVJpeXlsS2RvRGlMeDdnNncxUGI5N05EQlIzRzg5TFNBaHpJNjdvb2d2NDU4eHN2R3l6YWsxWDFodEJ3Y1BETGlmVUtSckFrRFE9PQ",
+        "assemblyName": "C2320C95F5F_v2_sub_g.BpCq823NYRN1tSHl43leIN74"
+      }
+    },
+    "C9CAE7FC38F_v2_sub_g.HmER81BWTHL12UiCK1v011Q": {
+      "namespace": "UiPath.IntegrationService.Activities.SWEntities.C9CAE7FC38F_v2_sub_generateChatCompletion_Create.Bundle",
+      "providerName": "CustomEntities",
+      "key": {
+        "name": "UiPath.IntegrationService.Activities.SWEntities.C9CAE7FC38F_v2_sub_generateChatCompletion_Create",
+        "hash": "WURZQ0EydURWdHVvSVJpeXlsS2RvRGlMeDdnNncxUGI5N05EQlIzRzg5TFNBaHpJNjdvb2d2NDU4eHN2R3l6YWsxWDFodEJ3Y1BETGlmVUtSckFrRFE9PQ",
+        "assemblyName": "C9CAE7FC38F_v2_sub_g.HmER81BWTHL12UiCK1v011Q"
+      }
+    }
+  }
+}

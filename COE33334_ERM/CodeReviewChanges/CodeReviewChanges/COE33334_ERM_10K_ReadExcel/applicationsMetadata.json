@@ -1,0 +1,18 @@
+﻿{
+  "Version": "1.0",
+  "Metadata": [
+    {
+      "ApplicationType": "WindowsApplication",
+      "ExecutablePath": {
+        "Value": "word.exe",
+        "IsExpression": false
+      },
+      "Url": null,
+      "Arguments": {
+        "Value": "C:\\Users\\akanksha.lohar\\Downloads\\0001734722-25-000007 (1).docx",
+        "IsExpression": false
+      },
+      "Version": null
+    }
+  ]
+}

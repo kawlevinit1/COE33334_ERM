@@ -1,0 +1,74 @@
+{
+  "Workflows": [
+    {
+      "Path": null,
+      "SortBy": 0,
+      "VariablesSectionElementsOrder": [],
+      "ArgumentsSectionElementsOrder": null,
+      "ConstantsSectionElementsOrder": [],
+      "AddedNamespaces": null
+    },
+    {
+      "Path": "Main.xaml",
+      "SortBy": 0,
+      "VariablesSectionElementsOrder": [
+        "ActualFilePath&Sequence_1",
+        "isSuccess&Sequence_1",
+        "NewFolderPath&Sequence_1",
+        "strUsername&Sequence_1",
+        "Config&Sequence_1",
+        "intRetryCount&Sequence_1"
+      ],
+      "ArgumentsSectionElementsOrder": [
+        "in_UserEmail"
+      ],
+      "ConstantsSectionElementsOrder": [],
+      "AddedNamespaces": null
+    },
+    {
+      "Path": "Workflows/GettingFiles_Onedrive.xaml",
+      "SortBy": 0,
+      "VariablesSectionElementsOrder": [],
+      "ArgumentsSectionElementsOrder": [
+        "in_Config",
+        "in_NewFolderPath"
+      ],
+      "ConstantsSectionElementsOrder": [],
+      "AddedNamespaces": null
+    },
+    {
+      "Path": "Workflows/AppendingDataFabicData_ExcelFile.xaml",
+      "SortBy": 0,
+      "VariablesSectionElementsOrder": [
+        "index&Sequence_1",
+        "MatchedName&Sequence_2",
+        "IndividualResponseFolder&Sequence_3",
+        "FolderPath&Sequence_2",
+        "responserecords&Sequence_2",
+        "dt_RiskData&Sequence_2",
+        "dt_ScoringData&Sequence_2",
+        "TemplateFileName&Sequence_2"
+      ],
+      "ArgumentsSectionElementsOrder": [
+        "in_Config",
+        "out_ActualFilePath",
+        "in_UserEmail",
+        "in_NewFolderPath"
+      ],
+      "ConstantsSectionElementsOrder": [],
+      "AddedNamespaces": null
+    },
+    {
+      "Path": "Workflows/UploadingData_OneDrive.xaml",
+      "SortBy": 0,
+      "VariablesSectionElementsOrder": [],
+      "ArgumentsSectionElementsOrder": [
+        "in_Folderpath",
+        "in_Config",
+        "in_ActualFilePath"
+      ],
+      "ConstantsSectionElementsOrder": [],
+      "AddedNamespaces": null
+    }
+  ]
+}

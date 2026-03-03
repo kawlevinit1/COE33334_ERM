@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Edge Apps - UiPath Orchestrator",
+  "Type": "App",
+  "Id": "kkWiLtJ0WEWLJe_JOYBz8w",
+  "Reference": "0AOrvFcbpEqFlID0gMXcwg/kkWiLtJ0WEWLJe_JOYBz8w",
+  "Created": "2026-01-20T11:16:20.6955061Z",
+  "Updated": "2026-01-20T11:16:20.6955061Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.16.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,377 @@
+{
+  "version": "2.0",
+  "resources": [
+    {
+      "activityDisplayName": "Read Range",
+      "activityId": "ReadRangeConnections`1_1",
+      "resource": "Connection",
+      "key": "4abb85b4-4108-46ce-8152-695e8dc15f2d",
+      "id": "Connection4abb85b4-4108-46ce-8152-695e8dc15f2d4abb85b4-4108-46ce-8152-695e8dc15f2dFalse",
+      "value": {
+        "ConnectionId": {
+          "defaultValue": "4abb85b4-4108-46ce-8152-695e8dc15f2d",
+          "isExpression": false,
+          "displayName": "Connection",
+          "description": "The connection to be used"
+        }
+      },
+      "metadata": {
+        "BindingsVersion": "2.2",
+        "Connector": "uipath-microsoft-onedrive",
+        "UseConnectionService": "True"
+      }
+    },
+    {
+      "activityDisplayName": "Read Range",
+      "activityId": "ReadRangeConnections`1_1",
+      "resource": "Property",
+      "key": "4abb85b4-4108-46ce-8152-695e8dc15f2d.Read Range",
+      "id": "Property4abb85b4-4108-46ce-8152-695e8dc15f2d.Read RangeC-Suite_Info-UAT.xlsxFalse013CB3LHF2IYY33XZTHVBKTAK3ED6KQ6RBFalseb!U1NykG_UHkKELp1ASq_MawilVdwR1btJqM2JxcoD2INw149iQyFnSJLv4VEuNcHPFalse",
+      "value": {
+        "FullName": {
+          "defaultValue": "C-Suite_Info-UAT.xlsx",
+          "isExpression": false,
+          "displayName": "Workbook",
+          "description": "Select the workbook to read from or use a variable and define a workbook template with the range columns. With a template, the activity can generate the ranges and the columns"
+        },
+        "ID": {
+          "defaultValue": "013CB3LHF2IYY33XZTHVBKTAK3ED6KQ6RB",
+          "isExpression": false,
+          "displayName": "Excel Workbook",
+          "description": "The Excel Workbook file to use"
+        },
+        "ParentDriveID": {
+          "defaultValue": "b!U1NykG_UHkKELp1ASq_MawilVdwR1btJqM2JxcoD2INw149iQyFnSJLv4VEuNcHP",
+          "isExpression": false,
+          "displayName": "Drive",
+          "description": "The drive (OneDrive/SharePoint) of Excel Workbook"
+        }
+      },
+      "metadata": {
+        "BindingsVersion": "2.1",
+        "ActivityName": "Read Range",
+        "ObjectName": "CuratedFile",
+        "DisplayLabel": "FullName",
+        "ParentResourceKey": "Connection.4abb85b4-4108-46ce-8152-695e8dc15f2d"
+      }
+    },
+    {
+      "activityDisplayName": "Invoke process to read configuration file",
+      "activityId": "InvokeProcess_2",
+      "resource": "process",
+      "key": "New_Finance/Finance & Accounting/COE-33334_ERM/COE33334_UNATT/COE33334_ERM_Solution.COE33334_ERM_ReadConfigFile",
+      "id": "processNew_Finance/Finance & Accounting/COE-33334_ERM/COE33334_UNATT/COE33334_ERM_Solution.COE33334_ERM_ReadConfigFileNew_Finance/Finance & Accounting/COE-33334_ERM/COE33334_UNATT/COE33334_ERM_SolutionFalseCOE33334_ERM_ReadConfigFileFalse",
+      "value": {
+        "folderPath": {
+          "defaultValue": "New_Finance/Finance & Accounting/COE-33334_ERM/COE33334_UNATT/COE33334_ERM_Solution",
+          "isExpression": false,
+          "displayName": "Folder Path"
+        },
+        "name": {
+          "defaultValue": "COE33334_ERM_ReadConfigFile",
+          "isExpression": false,
+          "displayName": "Process name"
+        }
+      },
+      "metadata": {
+        "BindingsVersion": "2.2"
+      }
+    },
+    {
+      "activityDisplayName": "Read C-Suite information from Excel Main",
+      "activityId": "ReadRangeConnections`1_7",
+      "resource": "Property",
+      "key": "4abb85b4-4108-46ce-8152-695e8dc15f2d.Read C-Suite information from Excel Main",
+      "id": "Property4abb85b4-4108-46ce-8152-695e8dc15f2d.Read C-Suite information from Excel MainC-Suite_Info.xlsxFalse013CB3LHBTMTERHTQF7BAJ62TOGJXQG5ANFalseb!U1NykG_UHkKELp1ASq_MawilVdwR1btJqM2JxcoD2INw149iQyFnSJLv4VEuNcHPFalse",
+      "value": {
+        "FullName": {
+          "defaultValue": "C-Suite_Info.xlsx",
+          "isExpression": false,
+          "displayName": "Workbook",
+          "description": "Select the workbook to read from or use a variable and define a workbook template with the range columns. With a template, the activity can generate the ranges and the columns"
+        },
+        "ID": {
+          "defaultValue": "013CB3LHBTMTERHTQF7BAJ62TOGJXQG5AN",
+          "isExpression": false,
+          "displayName": "Excel Workbook",
+          "description": "The Excel Workbook file to use"
+        },
+        "ParentDriveID": {
+          "defaultValue": "b!U1NykG_UHkKELp1ASq_MawilVdwR1btJqM2JxcoD2INw149iQyFnSJLv4VEuNcHP",
+          "isExpression": false,
+          "displayName": "Drive",
+          "description": "The drive (OneDrive/SharePoint) of Excel Workbook"
+        }
+      },
+      "metadata": {
+        "BindingsVersion": "2.1",
+        "ActivityName": "Read C-Suite information from Excel Main",
+        "ObjectName": "CuratedFile",
+        "DisplayLabel": "FullName",
+        "ParentResourceKey": "Connection.4abb85b4-4108-46ce-8152-695e8dc15f2d"
+      }
+    },
+    {
+      "activityDisplayName": "Overwrite a row in C-Suite_Info Excel file on SharePoint.",
+      "activityId": "WriteRowConnections_4",
+      "resource": "Connection",
+      "key": "4626c47f-84c8-4993-88aa-9e9da5196bc1",
+      "id": "Connection4626c47f-84c8-4993-88aa-9e9da5196bc14626c47f-84c8-4993-88aa-9e9da5196bc1False",
+      "value": {
+        "ConnectionId": {
+          "defaultValue": "4626c47f-84c8-4993-88aa-9e9da5196bc1",
+          "isExpression": false,
+          "displayName": "Connection",
+          "description": "The connection to be used"
+        }
+      },
+      "metadata": {
+        "BindingsVersion": "2.2",
+        "Connector": "uipath-microsoft-onedrive",
+        "UseConnectionService": "True"
+      }
+    },
+    {
+      "activityDisplayName": "Overwrite a row in C-Suite_Info Excel file on SharePoint.",
+      "activityId": "WriteRowConnections_4",
+      "resource": "Property",
+      "key": "4626c47f-84c8-4993-88aa-9e9da5196bc1.Overwrite a row in C-Suite_Info Excel file on SharePoint.",
+      "id": "Property4626c47f-84c8-4993-88aa-9e9da5196bc1.Overwrite a row in C-Suite_Info Excel file on SharePoint.C-Suite_Info.xlsxFalse013CB3LHBTMTERHTQF7BAJ62TOGJXQG5ANFalseb!U1NykG_UHkKELp1ASq_MawilVdwR1btJqM2JxcoD2INw149iQyFnSJLv4VEuNcHPFalse",
+      "value": {
+        "FullName": {
+          "defaultValue": "C-Suite_Info.xlsx",
+          "isExpression": false,
+          "displayName": "Workbook",
+          "description": "Select the workbook to read from or use a variable and define a workbook template with the range columns. With a template, the activity can generate the ranges and the columns"
+        },
+        "ID": {
+          "defaultValue": "013CB3LHBTMTERHTQF7BAJ62TOGJXQG5AN",
+          "isExpression": false,
+          "displayName": "Excel Workbook",
+          "description": "The Excel Workbook file to use"
+        },
+        "ParentDriveID": {
+          "defaultValue": "b!U1NykG_UHkKELp1ASq_MawilVdwR1btJqM2JxcoD2INw149iQyFnSJLv4VEuNcHP",
+          "isExpression": false,
+          "displayName": "Drive",
+          "description": "The drive (OneDrive/SharePoint) of Excel Workbook"
+        }
+      },
+      "metadata": {
+        "BindingsVersion": "2.1",
+        "ActivityName": "Overwrite a row in C-Suite_Info Excel file on SharePoint.",
+        "ObjectName": "CuratedFile",
+        "DisplayLabel": "FullName",
+        "ParentResourceKey": "Connection.4626c47f-84c8-4993-88aa-9e9da5196bc1"
+      }
+    },
+    {
+      "activityDisplayName": "Update C-Suite information in Excel from Workday data",
+      "activityId": "WriteRowConnections_3",
+      "resource": "Property",
+      "key": "4626c47f-84c8-4993-88aa-9e9da5196bc1.Update C-Suite information in Excel from Workday data",
+      "id": "Property4626c47f-84c8-4993-88aa-9e9da5196bc1.Update C-Suite information in Excel from Workday dataC-Suite_Info.xlsxFalse013CB3LHBTMTERHTQF7BAJ62TOGJXQG5ANFalseb!U1NykG_UHkKELp1ASq_MawilVdwR1btJqM2JxcoD2INw149iQyFnSJLv4VEuNcHPFalse",
+      "value": {
+        "FullName": {
+          "defaultValue": "C-Suite_Info.xlsx",
+          "isExpression": false,
+          "displayName": "Workbook",
+          "description": "Select the workbook to read from or use a variable and define a workbook template with the range columns. With a template, the activity can generate the ranges and the columns"
+        },
+        "ID": {
+          "defaultValue": "013CB3LHBTMTERHTQF7BAJ62TOGJXQG5AN",
+          "isExpression": false,
+          "displayName": "Excel Workbook",
+          "description": "The Excel Workbook file to use"
+        },
+        "ParentDriveID": {
+          "defaultValue": "b!U1NykG_UHkKELp1ASq_MawilVdwR1btJqM2JxcoD2INw149iQyFnSJLv4VEuNcHP",
+          "isExpression": false,
+          "displayName": "Drive",
+          "description": "The drive (OneDrive/SharePoint) of Excel Workbook"
+        }
+      },
+      "metadata": {
+        "BindingsVersion": "2.1",
+        "ActivityName": "Update C-Suite information in Excel from Workday data",
+        "ObjectName": "CuratedFile",
+        "DisplayLabel": "FullName",
+        "ParentResourceKey": "Connection.4626c47f-84c8-4993-88aa-9e9da5196bc1"
+      }
+    },
+    {
+      "activityDisplayName": "Read C-Suite information from Excel",
+      "activityId": "ReadRangeConnections`1_8",
+      "resource": "Property",
+      "key": "4abb85b4-4108-46ce-8152-695e8dc15f2d.Read C-Suite information from Excel",
+      "id": "Property4abb85b4-4108-46ce-8152-695e8dc15f2d.Read C-Suite information from ExcelC-Suite_Info.xlsxFalse013CB3LHBTMTERHTQF7BAJ62TOGJXQG5ANFalseb!U1NykG_UHkKELp1ASq_MawilVdwR1btJqM2JxcoD2INw149iQyFnSJLv4VEuNcHPFalse",
+      "value": {
+        "FullName": {
+          "defaultValue": "C-Suite_Info.xlsx",
+          "isExpression": false,
+          "displayName": "Workbook",
+          "description": "Select the workbook to read from or use a variable and define a workbook template with the range columns. With a template, the activity can generate the ranges and the columns"
+        },
+        "ID": {
+          "defaultValue": "013CB3LHBTMTERHTQF7BAJ62TOGJXQG5AN",
+          "isExpression": false,
+          "displayName": "Excel Workbook",
+          "description": "The Excel Workbook file to use"
+        },
+        "ParentDriveID": {
+          "defaultValue": "b!U1NykG_UHkKELp1ASq_MawilVdwR1btJqM2JxcoD2INw149iQyFnSJLv4VEuNcHP",
+          "isExpression": false,
+          "displayName": "Drive",
+          "description": "The drive (OneDrive/SharePoint) of Excel Workbook"
+        }
+      },
+      "metadata": {
+        "BindingsVersion": "2.1",
+        "ActivityName": "Read C-Suite information from Excel",
+        "ObjectName": "CuratedFile",
+        "DisplayLabel": "FullName",
+        "ParentResourceKey": "Connection.4abb85b4-4108-46ce-8152-695e8dc15f2d"
+      }
+    },
+    {
+      "activityDisplayName": "Retrieve robot asset value",
+      "activityId": "GetRobotAsset_1",
+      "resource": "asset",
+      "key": "New_Finance/Finance & Accounting/COE-33334_ERM.COE-33334_ERM_WDFollowUpSent",
+      "id": "assetNew_Finance/Finance & Accounting/COE-33334_ERM.COE-33334_ERM_WDFollowUpSentNew_Finance/Finance & Accounting/COE-33334_ERMFalseCOE-33334_ERM_WDFollowUpSentFalse",
+      "value": {
+        "folderPath": {
+          "defaultValue": "New_Finance/Finance & Accounting/COE-33334_ERM",
+          "isExpression": false
+        },
+        "name": {
+          "defaultValue": "COE-33334_ERM_WDFollowUpSent",
+          "isExpression": false
+        }
+      },
+      "metadata": {
+        "BindingsVersion": "2.2"
+      }
+    },
+    {
+      "activityDisplayName": "Retrieve Workday Action App URL asset",
+      "activityId": "GetRobotAsset_3",
+      "resource": "asset",
+      "key": "New_Finance/Finance & Accounting/COE-33334_ERM.COE-33334_ERM_WDActionAppURL",
+      "id": "assetNew_Finance/Finance & Accounting/COE-33334_ERM.COE-33334_ERM_WDActionAppURLNew_Finance/Finance & Accounting/COE-33334_ERMFalseCOE-33334_ERM_WDActionAppURLFalse",
+      "value": {
+        "folderPath": {
+          "defaultValue": "New_Finance/Finance & Accounting/COE-33334_ERM",
+          "isExpression": false
+        },
+        "name": {
+          "defaultValue": "COE-33334_ERM_WDActionAppURL",
+          "isExpression": false
+        }
+      },
+      "metadata": {
+        "BindingsVersion": "2.2"
+      }
+    },
+    {
+      "activityDisplayName": "Send an email related to Workday DB Follow Up",
+      "activityId": "SendMailConnections_2",
+      "resource": "Connection",
+      "key": "7105e89e-f00b-4254-a543-d827fba1cdce",
+      "id": "Connection7105e89e-f00b-4254-a543-d827fba1cdce7105e89e-f00b-4254-a543-d827fba1cdceFalse",
+      "value": {
+        "ConnectionId": {
+          "defaultValue": "7105e89e-f00b-4254-a543-d827fba1cdce",
+          "isExpression": false,
+          "displayName": "Connection",
+          "description": "The connection to be used"
+        }
+      },
+      "metadata": {
+        "BindingsVersion": "2.2",
+        "Connector": "uipath-microsoft-outlook365",
+        "UseConnectionService": "True"
+      }
+    },
+    {
+      "activityDisplayName": "Set Workday first run asset to false",
+      "activityId": "SetAsset_3",
+      "resource": "asset",
+      "key": "New_Finance/Finance & Accounting/COE-33334_ERM.COE-33334_ERM_WDFirstRun",
+      "id": "assetNew_Finance/Finance & Accounting/COE-33334_ERM.COE-33334_ERM_WDFirstRunNew_Finance/Finance & Accounting/COE-33334_ERMFalseCOE-33334_ERM_WDFirstRunFalse",
+      "value": {
+        "folderPath": {
+          "defaultValue": "New_Finance/Finance & Accounting/COE-33334_ERM",
+          "isExpression": false,
+          "displayName": "Orchestrator folder path"
+        },
+        "name": {
+          "defaultValue": "COE-33334_ERM_WDFirstRun",
+          "isExpression": false,
+          "displayName": "Asset Name"
+        }
+      },
+      "metadata": {
+        "BindingsVersion": "2.2"
+      }
+    },
+    {
+      "activityDisplayName": "Create a user action task",
+      "activityId": "CreateUserAction_4",
+      "resource": "app",
+      "key": "COE-33334_ERM_CSuiteInfoValidation",
+      "id": "appCOE-33334_ERM_CSuiteInfoValidationCOE-33334_ERM_CSuiteInfoValidationFalse",
+      "value": {
+        "name": {
+          "defaultValue": "COE-33334_ERM_CSuiteInfoValidation",
+          "isExpression": false
+        }
+      },
+      "metadata": {
+        "BindingsVersion": "2.2",
+        "SolutionsSupport": "true"
+      }
+    },
+    {
+      "activityDisplayName": "Create a user action task",
+      "activityId": "CreateUserAction_4",
+      "resource": "taskCatalog",
+      "id": "taskCatalogNew_Finance/Finance & Accounting/COE-33334_ERMFalseNothingFalse",
+      "value": {
+        "folderPath": {
+          "defaultValue": "New_Finance/Finance & Accounting/COE-33334_ERM",
+          "isExpression": false,
+          "displayName": "Orchestrator folder path"
+        },
+        "name": {
+          "defaultValue": "Nothing",
+          "isExpression": false
+        }
+      },
+      "metadata": {
+        "BindingsVersion": "2.2",
+        "SolutionsSupport": "true"
+      }
+    },
+    {
+      "activityDisplayName": "Get Asset",
+      "activityId": "GetRobotAsset_2",
+      "resource": "asset",
+      "key": "New_Finance/Finance & Accounting/COE-33334_ERM.COE-33334_ERM_SEMailToList",
+      "id": "assetNew_Finance/Finance & Accounting/COE-33334_ERM.COE-33334_ERM_SEMailToListNew_Finance/Finance & Accounting/COE-33334_ERMFalseCOE-33334_ERM_SEMailToListFalse",
+      "value": {
+        "folderPath": {
+          "defaultValue": "New_Finance/Finance & Accounting/COE-33334_ERM",
+          "isExpression": false
+        },
+        "name": {
+          "defaultValue": "COE-33334_ERM_SEMailToList",
+          "isExpression": false
+        }
+      },
+      "metadata": {
+        "BindingsVersion": "2.2"
+      }
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "version": "3.0.0.0",
+  "bundleHash": "DrcT1vaITEPuxcniD9DQkAg6BjGyJAndqRH2XW77RvU",
+  "addedAssemblyNames": [],
+  "discardedAssemblyNames": [
+    "DataService.gmEvWbmxL3gg",
+    "DataService.gPyku9cxN3gg"
+  ],
+  "discardedAssemblyReplacements": {
+    "DataService.gmEvWbmxL3gg": "DataService.DataService.Entities",
+    "DataService.gPyku9cxN3gg": "DataService.DataService.Entities",
+    "DataService.gAFaCKmRX3gg": "DataService.DataService.Entities"
+  },
+  "assembliesJitInfo": {
+    "DataService.gmEvWbmxL3gg": {
+      "createdAt": "2026-01-04T08:37:02.9992564+00:00",
+      "providerName": "DataService",
+      "rootNamespace": "DataService.Entities",
+      "typeNames": [
+        "ERM10KInternalCrossCheck",
+        "SystemUser",
+        "UserType"
+      ]
+    },
+    "DataService.gPyku9cxN3gg": {
+      "createdAt": "2026-01-07T09:13:02.1648185+00:00",
+      "providerName": "DataService",
+      "rootNamespace": "DataService.Entities",
+      "typeNames": [
+        "ERM10KInternalCrossCheck",
+        "SystemUser",
+        "UserType"
+      ]
+    },
+    "DataService.gAFaCKmRX3gg": {
+      "createdAt": "2026-01-19T19:38:09.161+05:30",
+      "providerName": "DataService",
+      "rootNamespace": "DataService.Entities",
+      "typeNames": [
+        "ERM10KInternalCrossCheck",
+        "SystemUser",
+        "UserType"
+      ]
+    },
+    "DataService.DataService.Entities": {
+      "createdAt": "2026-01-21T08:17:03.6075636+00:00",
+      "providerName": "DataService",
+      "rootNamespace": "DataService.Entities",
+      "typeNames": [
+        "ERM10KInternalCrossCheck",
+        "SystemUser",
+        "UserType"
+      ]
+    }
+  }
+}

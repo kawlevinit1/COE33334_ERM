@@ -1,0 +1,283 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="SurveySent_C_suite" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:isactr="http://schemas.uipath.com/workflow/integration-service-activities/isactr" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:s="clr-namespace:System;assembly=System.Private.CoreLib" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:uiascb="clr-namespace:UiPath.IntegrationService.Activities.SWEntities.CC30AFE2D18_COE33334ERmMasterTracker.Bundle;assembly=CC30AFE2D18_COE33334.upsg44UpI7I1VIQiq211qq94" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <x:Members>
+    <x:Property Name="in_Config" Type="InArgument(scg:Dictionary(x:String, x:String))" />
+  </x:Members>
+  <VisualBasic.Settings>
+    <x:Null />
+  </VisualBasic.Settings>
+  <sap2010:WorkflowViewState.IdRef>SurveySent_C_suite_1</sap2010:WorkflowViewState.IdRef>
+  <TextExpression.NamespacesForImplementation>
+    <sco:Collection x:TypeArguments="x:String">
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>Microsoft.VisualBasic.Activities</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Net.Mail</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>System.Windows.Markup</x:String>
+      <x:String>GlobalVariablesNamespace</x:String>
+      <x:String>GlobalConstantsNamespace</x:String>
+      <x:String>System.ComponentModel</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+      <x:String>System.Xml.Serialization</x:String>
+      <x:String>System.Reflection</x:String>
+      <x:String>UiPath.Excel</x:String>
+      <x:String>System.Activities.Runtime.Collections</x:String>
+      <x:String>UiPath.Excel.Activities</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Activities.Files.Enums</x:String>
+      <x:String>UiPath.Shared.Activities.Utils</x:String>
+      <x:String>UiPath.Platform.ResourceHandling</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Enums</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Files.Models</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Activities.Files.Models</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Activities.Files</x:String>
+      <x:String>UiPath.Shared.Activities</x:String>
+      <x:String>UiPath.Shared.Activities.ConnectionService.Contracts</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Activities.Contracts</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Activities.Files.Contracts</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Activities</x:String>
+      <x:String>System.Linq.Expressions</x:String>
+      <x:String>UiPath.Platform</x:String>
+      <x:String>System.Numerics</x:String>
+      <x:String>UiPath.IntegrationService.Activities.Runtime.Models.FilterBuilder</x:String>
+      <x:String>UiPath.IntegrationService.Activities.Runtime.Models</x:String>
+      <x:String>UiPath.IntegrationService.Activities.Runtime.Helpers.TypeDetailsCustomization</x:String>
+      <x:String>UiPath.IntegrationService.Activities.Runtime.Activities</x:String>
+      <x:String>UiPath.Platform.Activities</x:String>
+      <x:String>UiPath.IntegrationService.Activities.SWEntities.CC30AFE2D18_COE33334ERmMasterTracker.Bundle</x:String>
+      <x:String>UiPath.IntegrationService.Activities.SWEntities.CC30AFE2D18_COE33334ERmMasterTracker.Bundle</x:String>
+    </sco:Collection>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <sco:Collection x:TypeArguments="AssemblyReference">
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>mscorlib</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System.Data.Common</AssemblyReference>
+      <AssemblyReference>System.Data.DataSetExtensions</AssemblyReference>
+      <AssemblyReference>System.Drawing</AssemblyReference>
+      <AssemblyReference>System.Drawing.Common</AssemblyReference>
+      <AssemblyReference>System.Drawing.Primitives</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.Net.Mail</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.EventBasedAsync</AssemblyReference>
+      <AssemblyReference>PresentationFramework</AssemblyReference>
+      <AssemblyReference>WindowsBase</AssemblyReference>
+      <AssemblyReference>System.ComponentModel</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.Primitives</AssemblyReference>
+      <AssemblyReference>System.Private.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
+      <AssemblyReference>System.Private.Xml</AssemblyReference>
+      <AssemblyReference>System.Reflection.DispatchProxy</AssemblyReference>
+      <AssemblyReference>System.Reflection.TypeExtensions</AssemblyReference>
+      <AssemblyReference>System.Reflection.Metadata</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Excel</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities.Design</AssemblyReference>
+      <AssemblyReference>System.Memory.Data</AssemblyReference>
+      <AssemblyReference>System.Console</AssemblyReference>
+      <AssemblyReference>System.Security.Permissions</AssemblyReference>
+      <AssemblyReference>System.Configuration.ConfigurationManager</AssemblyReference>
+      <AssemblyReference>System.Memory</AssemblyReference>
+      <AssemblyReference>System.Private.Uri</AssemblyReference>
+      <AssemblyReference>UiPath.MicrosoftOffice365.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Mail.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+      <AssemblyReference>UiPath.MicrosoftOffice365</AssemblyReference>
+      <AssemblyReference>UiPath.DataService.Activities.Core</AssemblyReference>
+      <AssemblyReference>UiPath.Persistence.Activities</AssemblyReference>
+      <AssemblyReference>NPOI.Core</AssemblyReference>
+      <AssemblyReference>System.Linq.Async</AssemblyReference>
+      <AssemblyReference>System.Collections</AssemblyReference>
+      <AssemblyReference>System.Collections.NonGeneric</AssemblyReference>
+      <AssemblyReference>System.Linq.Expressions</AssemblyReference>
+      <AssemblyReference>UiPath.CodedWorkflows</AssemblyReference>
+      <AssemblyReference>System.IO.FileSystem.Watcher</AssemblyReference>
+      <AssemblyReference>System.IO.Packaging</AssemblyReference>
+      <AssemblyReference>System.IO.FileSystem.AccessControl</AssemblyReference>
+      <AssemblyReference>System.IO.FileSystem.DriveInfo</AssemblyReference>
+      <AssemblyReference>System.Runtime.Numerics</AssemblyReference>
+      <AssemblyReference>UiPath.IntegrationService.Activities.Runtime</AssemblyReference>
+      <AssemblyReference>CC30AFE2D18_COE33334.upsg44UpI7I1VIQiq211qq94</AssemblyReference>
+      <AssemblyReference>C2287CFAC69_COE33334.O2GbCABQPN1RLkQB2Rc4y23</AssemblyReference>
+      <AssemblyReference>System.CodeDom</AssemblyReference>
+      <AssemblyReference>Microsoft.VisualBasic.Forms</AssemblyReference>
+      <AssemblyReference>Microsoft.VisualBasic.Core</AssemblyReference>
+    </sco:Collection>
+  </TextExpression.ReferencesForImplementation>
+  <Sequence DisplayName="SurveySent_C_suite" sap:VirtualizedContainerService.HintSize="1836,2138" sap2010:WorkflowViewState.IdRef="Sequence_1">
+    <Sequence.Variables>
+      <Variable x:TypeArguments="uiascb:COE33334ERmMasterTracker[]" Name="SurveyCreatedC_Suite" />
+    </Sequence.Variables>
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <TryCatch DisplayName="Try Catch- Process risk scoring report and upload to sharepoint" sap:VirtualizedContainerService.HintSize="522,2115" sap2010:WorkflowViewState.IdRef="TryCatch_1">
+      <sap:WorkflowViewStateService.ViewState>
+        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+          <x:Boolean x:Key="IsPinned">False</x:Boolean>
+        </scg:Dictionary>
+      </sap:WorkflowViewStateService.ViewState>
+      <TryCatch.Try>
+        <Sequence sap:VirtualizedContainerService.HintSize="484,1864" sap2010:WorkflowViewState.IdRef="Sequence_13">
+          <sap:WorkflowViewStateService.ViewState>
+            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+            </scg:Dictionary>
+          </sap:WorkflowViewStateService.ViewState>
+          <ui:LogMessage DisplayName="Log fetching report entity records" sap:VirtualizedContainerService.HintSize="450,173" sap2010:WorkflowViewState.IdRef="LogMessage_12" Level="Info" Message="[&quot;Started Fetching the Report Entity Records&quot;]">
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                <x:Boolean x:Key="IsPinned">False</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+          </ui:LogMessage>
+          <isactr:ConnectorActivity Configuration="H4sIAAAAAAAACsVWzVIbORB+FdWcoMrM2obUEqo4YGM23oXYYEMOmxQlz7Q9WmukQT+GWZer8hjJ6+VJtqWZwWMMJLuHTTjEo261+vv6a6mXwRkDHuuuFIYyASo4WgYjoCpK6IRDYQyO/vzUCN5RfS3YlEE8zjPARaMsNIK+yKx59FsG72kKwVGgDVUmaASnTGec5uXqaM4ytwg6UiwzTApcfAc80ySXlmg0E5MAmTKlDfkYiI8BURBJFesQ97mDfWzFxKyIw2YYYhkMpWZluBH6i5iqPFg1CnTnMqKl8dICGhrBQHSpWNA1Cn0BJpHxkCrM1DgenGHVeATEYpc1iLg8ehOXVIac1M0bCJ1ZV0AIE4RWrgRXQJEJ1RATKUrwmDPRGUSebef/7fMXf0Qn//b5K8mUzECZPCTjhOnSXwqeE22zzJ/VkZIDFWRBuQVNdsYOJTmjXMOu2wYkhim13BQeBMM4lxrJkyLC/8yyx+J/P0txJyf+rC2GHSKBjkROaxw6Td1TYYiRRLv9ClA6sEBSq2JMPIvl5oRq5zoBot0nflHHD4vLeFgJF1wDh8hgkJ4wzOTEIGOEipgIgNhHSOgCClcXJ6IZMxjmb8/PzxYyZynb7syx3G7MUSlB7aGk9IGlNiXCphOULBJdcbhmVVrjKyAR7mPjen4rza4lWkpzqmRKWo60VrPZfEGbaPrZtMFDRoXGKOeIlG/x16vMhFf2DS53Bv4X5btkk9YYMpMUbHLqRFWxWghxza0nqpCfWrAIyu7/AWL3a9wxYWCG8GrkvULT92m5T0BtN+uHanWrSbu9y3NE4B4YgpQq0I60Z2r7b1PCF2pgzbNv0e/M3HYHvX38d9C7Si+oxm1jRaN5QcRG6q85bqBZ53zNhtQkYd9Rq3y+o7JEJ5FhCxQm6HD0wd8W7me3u988Oeu1T1uHL+YVdqyIOYQv2fFFJs/FCW2mZwcH11n/137rpn/J7tqt1t3d24MGuQHluD5uhU33h/uxx6yCYwHWKMobZGgnnEV/QD6WcxDHwnIn5Cu4Qz2Z4Gjqng/3rTMpNFS987RSRRl8qZD54r5etxlOGVWAmmn1CVVYHy+6Ms0wIM4g60EDZwoRwWPhscbLoASFx3pYeCqOMgKvZ6kQBy5bhnGSvfK/mBp8an1x0LUsT17W8TfAAYhF7nrAlqrgnDPEjtk5hHiHQ1ztKgXjhVk9BVdl8+68h/tdlwyNEkBy5NxmN74vXdKDyV+YYbEfZdqPv6O7QqBdyW0qnLKd8633vu1dXdxu+JM98suLsbBJRr7BzqRKqXkaOFg2V881xH86C8FbbWRaK3DBRkfJe6xB30Dq2MD1oWIpXthYMI8O+cBEhxiGzqBe4HY7bO5NwNCw3Wy/abWbh2GrXvEy41MsMs46k6KWj9Z6pIM34aGrsy/ED18A9bq96vdUPjg9G5MVF5cTWm+MS+7SwI/XGDynYmaRBPf+uEsSZ/COAjrHCnYTtDk5lV3Z11cWNZhClzMQ5lr7bUXrjOHBdLiM5n6UX/0DAAQyRvULAAA=" ConnectionId="21f4dd8f-0bdb-4542-8bcb-28c30afe2d18" DisplayName="Query Entity Records " sap:VirtualizedContainerService.HintSize="450,215" sap2010:WorkflowViewState.IdRef="ConnectorActivity_1" UiPathActivityTypeId="cd178e84-c8b5-3955-a5ac-f4da3e19f55c">
+            <isactr:ConnectorActivity.FieldObjects>
+              <isactr:FieldObject Name="Jit_COE33334ERmMasterTracker" Type="FieldArgument">
+                <isactr:FieldObject.Value>
+                  <OutArgument x:TypeArguments="uiascb:COE33334ERmMasterTracker[]">[SurveyCreatedC_Suite]</OutArgument>
+                </isactr:FieldObject.Value>
+              </isactr:FieldObject>
+              <isactr:FieldObject Name="start" Type="FieldArgument">
+                <isactr:FieldObject.Value>
+                  <InArgument x:TypeArguments="x:String" />
+                </isactr:FieldObject.Value>
+              </isactr:FieldObject>
+              <isactr:FieldObject Name="idDescending" Type="FieldArgument" />
+              <isactr:FieldObject Name="fieldName" Type="FieldArgument">
+                <isactr:FieldObject.Value>
+                  <InArgument x:TypeArguments="x:String" />
+                </isactr:FieldObject.Value>
+              </isactr:FieldObject>
+              <isactr:FieldObject Name="limit" Type="FieldArgument">
+                <isactr:FieldObject.Value>
+                  <InArgument x:TypeArguments="x:String" />
+                </isactr:FieldObject.Value>
+              </isactr:FieldObject>
+            </isactr:ConnectorActivity.FieldObjects>
+          </isactr:ConnectorActivity>
+          <ui:LogMessage DisplayName="Log message indicating report data is fetched" sap:VirtualizedContainerService.HintSize="450,173" sap2010:WorkflowViewState.IdRef="LogMessage_11" Level="Info" Message="[&quot;Report Data is Fetched from entity&quot;]" />
+          <ui:ForEach x:TypeArguments="uiascb:COE33334ERmMasterTracker" CurrentIndex="{x:Null}" DisplayName="For Each currentCOE33334ERmMasterTracker" sap:VirtualizedContainerService.HintSize="450,1079" sap2010:WorkflowViewState.IdRef="ForEach`1_1" Values="[SurveyCreatedC_Suite]">
+            <ui:ForEach.Body>
+              <ActivityAction x:TypeArguments="uiascb:COE33334ERmMasterTracker">
+                <ActivityAction.Argument>
+                  <DelegateInArgument x:TypeArguments="uiascb:COE33334ERmMasterTracker" Name="currentCOE33334ERmMasterTracker" />
+                </ActivityAction.Argument>
+                <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="416,933" sap2010:WorkflowViewState.IdRef="Sequence_14">
+                  <sap:WorkflowViewStateService.ViewState>
+                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                    </scg:Dictionary>
+                  </sap:WorkflowViewStateService.ViewState>
+                  <isactr:ConnectorActivity Configuration="H4sIAAAAAAAACuVZ32/bNhD+Vwg9tYDj2m6KZQHyECvO5jWuvdjOMAxFwEhXm4tMKSSVxAvyv+9ISrZqSba70E9rH5JQ391994Mn8vTiXTKIQunHXFHGQXinL94YqAjm9C4C+9A7/etrw/uNqT5PUmXWNOwLXYB3qtdv/WHvI/477l0vBlQqEBNBg3vU1vAumEwiuszA24AgA8ESxWK+BUiY5kDiu78hUCg1WSZa75SNqJo3+1zBTFCtYwzikQXQPA8Ue2SKgWyO/+hxZX/1/Y+t88te56J9Uku+2U15GEGz7nmDVGlppomcHR9Pk/5P/fZN/3f20Gm3Hx5+Pm6QGxASmZ21my39H+XTSKUCzjikStCoQUbpXcSCz7CcxPfAz3gaRejjNTykIJV3+o1GEuzfTAAmQYkU/zYZuYoD47fNyNDEx+QLFfQlLmV50yKvDe9XKqecfWMQ6gjKXNU6wzrrqxyzsCqTt8bh29714HZ7MidzIFvwpH+xzqRUgvGZVcFmKP3ijWLJMk0jwRZULL3XchS6qAslMze9vqa8GRldJCYeA1DzOBxRgc4gkTwsK4fP263PNzRioZH0BVgNm0HQMLLGkQJw051rkEnMJdQlrRuH2q0dDC6ogr1ZkAz9VirYHGRstEN4GUdR/DRNxql4hOV40CsXRgFNLJxME2IF3qHEe8eUrObzJBHxI5bDVj4WSwpg90xqq6WKicOKKTMZA1eVFVPFRINdVUxvQVlUspqvvlm7DGiUNXmuymZWj41Pzg0Oq3fhhlkydLb/es8QpPgWg5qw5o+JswA/Y0/kNNqjA+bQA3XBMpNcQ1XrqSKT4111nvrYVFdFmZLr9nzJhFSrvly1Iwyi2IvdbIuS4coIVBl35npufNDDd2DZ9MqoyT6xGGdGbbcfp6zK640XH1nh3Jqv2gYl2xb0VsM53qeJPrWGNUHPYSTHOQ3+JgkbVrkHizXyzRyYvB8+6ctSySo+IfkjF2bGQaylbUbTpKbYjNkMmu20ozR55x8Z+PvDcKmqvBoijlpvgcQAQOEP3UYmbAG+3B2XTITkMhgeI3UYZozjpRMk9rof4WaliBY7EL0r9F6qvFlvqaecmhVYd+0DVdX3vOpqq5aU+wqrbjRbWZV6zoFiVdGIf5CX+3CtLxx7BKpw43hziBrekPuUP9JshrGL3q5gFbk5CtMYgpiHW09oFuL+iFY2XXlGqzTv6pC2437u/kq+4xru/ua9Wfzl40jxju3uILLjln+Ai/33Fmu2+qZdd2ffP3EyXTKXLf433TjYHqaqcuh5mMH2/3ZmvT0bNgkVs2ozrcVPE7mC4hj7K46Bi1NsP14kqBA/XKzn2VJRHsBq0osZfvEyp9CscQut4kCM48A8FugHLqcM9cyPsh94bafSpgahWXKWWRZ/ATzts0C/hxKwaTTXD6wNhCNB7WTE/oEwF8wqZpro8Rsx6V3iOxrfP3hV+gJP+pXj02AOGJ/4Pk1wcoChRN6v+XpXxE9IqK9gka1nc3Fkr0tYD7+xsEeYcjqDoredTrN1dAeKNjutzqd2p3XSbBfdz7jhrqXkkt5Zx1ZPi5qOPzVPtNPmQ8Pee8HC98BVxBI/WiiV2Mk9Lo+mE1wyE/1T70Odrg8vLHxF3BXlsxSDgVjQLR+/f3TxBaC/GPhzfKYDnJVqX16nmBS8VUQMW9hUGjFbTxN4Vt0oDu7NR7HXfwHX0ETOPxsAAA==" ConnectionId="21f4dd8f-0bdb-4542-8bcb-28c30afe2d18" DisplayName="Update Entity Record (New)" sap:VirtualizedContainerService.HintSize="382,268" sap2010:WorkflowViewState.IdRef="ConnectorActivity_2" UiPathActivityTypeId="5d90668e-7959-37d6-98d8-0e37934717b7">
+                    <isactr:ConnectorActivity.FieldObjects>
+                      <isactr:FieldObject Name="id" Type="FieldArgument">
+                        <isactr:FieldObject.Value>
+                          <InArgument x:TypeArguments="x:String">[currentCOE33334ERmMasterTracker.Id]</InArgument>
+                        </isactr:FieldObject.Value>
+                      </isactr:FieldObject>
+                      <isactr:FieldObject Name="Jit_COE33334ERmMasterTracker" Type="FieldArgument">
+                        <isactr:FieldObject.Value>
+                          <OutArgument x:TypeArguments="uiascb:COE33334ERmMasterTracker" />
+                        </isactr:FieldObject.Value>
+                      </isactr:FieldObject>
+                      <isactr:FieldObject Name="RiskScoringSurveySentCSuite" Type="FieldArgument">
+                        <isactr:FieldObject.Value>
+                          <InArgument x:TypeArguments="x:String">[in_Config("SurveySent")]</InArgument>
+                        </isactr:FieldObject.Value>
+                      </isactr:FieldObject>
+                    </isactr:ConnectorActivity.FieldObjects>
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                        <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                  </isactr:ConnectorActivity>
+                  <ui:LogMessage DisplayName="Log survey sent information to risk owner" sap:VirtualizedContainerService.HintSize="382,173" sap2010:WorkflowViewState.IdRef="LogMessage_9" Level="Info" Message="[&quot;Survey is Sent  to : &quot;+currentCOE33334ERmMasterTracker.RiskOwner]" />
+                  <isactr:ConnectorActivity Configuration="H4sIAAAAAAAACuVZ3XPiNhD/VzR+upshHHC5aZqZPAQHWnrhoAHS6XRuMoq9B2qM7FhyEsrkf+9KssHFH3AX8dS7hyTyfvz2Qyvtau30GQS+cEMuKeMQO+drZwI09hb0PgDz0Tn/62vD+Y3JAY8SqdcU2Re6BOdcrd+5o95H/Hfau1kOqZAQT2PqPaC0hnPFRBTQVUpcRwjCi1kkWchrCAlTGEh4/zd4Ermmq0jJnbExlYvmgEuYx1TJmED8xDxoXnqSPTHJQDQnf/S4NL+67sfWZb/XuWqfVYJvdhPuB9Cs+t4gZVKaSSTmp6ezaPDToH07+J09dtrtx8efTxvkFmKByC7azZb6j/xJIJMYLjgkMqZBg4yT+4B5n2E1DR+AX/AkCNDGG3hMQEjn/BsNBJi/WQwYBBkn+LeOyHXoabtNREbaPzpeKGAgcCmNm2J5bTi/UjHj7BsDX3lQZKK2EVZR38SY+WWRvNMG3/Vuhnf1wZwugNTQk8HVNpJCxozPjQg2R+61Mw4FSyWNY7ak8cp5LXqhi7KQMzXTGSjIu55RSaL9MQS5CP0xjdEYBJK5ZWPwZbv1+ZYGzNecbgxGwq4TFBnZ0pEc4a45NyCikAuoClo39JVZexBcUQkHoyAp9VuhYHEQoZYOfj8MgvB5Fk2S+AlWk2GvmBg5amLIySwihuEdcry3DMlIvoyiOHzCdKjFY2hJjtg+kspsKUNiMWOKSCbAZWnGlCFRxLYyprekLChozVbfLF14NEiLPJdFNZvP2ibrCkflu3BHLRlZ23+9F/ASPMWgwq3ZZ2LNwS9YEzkNDqiAGemRqmARSSahrPSUgcnobVWeat+UZ0URku3y3GexkJu6XLYjNEW+FtvZFgXFpR4oU27N9Ez5sIdnYFH1RqmOPjE01pSaaj9JWJnVOwcf2dDZVV+2DQq6DdFbFWf0Lo3UrdWvcHpGRjI6q87fBWHcKg5AsaV8MwYmHkbPqlkqaMUvJPtkQ83ECxW3iWgSVSSbVpuSpjvtJIneuSea/P1xsJRlXgUQS6U3B2IIIPGHKiNTtgRX7PdLykIyHnSP5joOMsax6QSBte57sBkuotiOBO8arRcyK9Y1+ZRBMwzbqv3mrGo4I+5S/kTTpvMQnFW5VgnSfsaVF55aVIUadKQdWVKYvxOXfXdtG5ADHJXrQI7koi2cfc7JY7Hklgl4Ifdrb2iGxP4Vrai69I5Wqt7WJW1Pf26/Jd/ThtvvvHeTvXgdyffY9i4ie7r8IzT2/9VYsbV39dq7+/6Jk+mCunTxx2TjYHuUyNKh53EG2//bmXV9NEwQSmbVelqLTxOZgPwY+yuOgfNTbDdcRigQHy6282whKfdgM+nFCK+d1ChUq81CrTgQ4zgwD2O0A5cThnIWJ+kPbNupMKFB0jQ4qzSKvwDe9pmnrjURmDDq9gNzA8kRoDIyYP+AnzGmGTOL1PiN6PCu8EzG8wdbpS/wrI4cl3oLQP+ED0mEkwN0pcJtpvqGH/MUR9z1iWcy1A2DZMlVatcN7ckJ+VApC3fJRO+rfhgvqdwV7Kxbr2U74od0ofGJkOEyF2PjjW4cPmMYBhKWyhu4nr4GYMy0degPBDpGMXQO+Rh3Os3WyT1I2uy0Op/andZZs50PeooYaxUlfXpvwrn5mpd0+ql5pkKtA3FwBcjHrZauJIPwqUbKyLxX4PJ4NsUl/Y5x7lQ68cOa+Soi15TPE3QG0oI66PDVp4vHnnoncRf4TaVVukEH4ibBVMReKmBYuGdCs5ldNIUX2Q1C70E/Bb7+CxEMkyc1HAAA" ConnectionId="21f4dd8f-0bdb-4542-8bcb-28c30afe2d18" DisplayName="Update Entity Record" sap:VirtualizedContainerService.HintSize="382,268" sap2010:WorkflowViewState.IdRef="ConnectorActivity_3" UiPathActivityTypeId="5d90668e-7959-37d6-98d8-0e37934717b7">
+                    <isactr:ConnectorActivity.FieldObjects>
+                      <isactr:FieldObject Name="id" Type="FieldArgument">
+                        <isactr:FieldObject.Value>
+                          <InArgument x:TypeArguments="x:String">[currentCOE33334ERmMasterTracker.Id]</InArgument>
+                        </isactr:FieldObject.Value>
+                      </isactr:FieldObject>
+                      <isactr:FieldObject Name="Jit_COE33334ERmMasterTracker" Type="FieldArgument">
+                        <isactr:FieldObject.Value>
+                          <OutArgument x:TypeArguments="uiascb:COE33334ERmMasterTracker" />
+                        </isactr:FieldObject.Value>
+                      </isactr:FieldObject>
+                      <isactr:FieldObject Name="RiskScoringLatestSentDateCSuite" Type="FieldArgument">
+                        <isactr:FieldObject.Value>
+                          <InArgument x:TypeArguments="x:String">[Now.Date.ToShortDateString]</InArgument>
+                        </isactr:FieldObject.Value>
+                      </isactr:FieldObject>
+                    </isactr:ConnectorActivity.FieldObjects>
+                  </isactr:ConnectorActivity>
+                  <ui:LogMessage DisplayName="Log message indicating survey sent date captured" sap:VirtualizedContainerService.HintSize="382,164" sap2010:WorkflowViewState.IdRef="LogMessage_10" Level="Info" Message="[&quot;Survey Sent Date is Captured&quot;]" />
+                </Sequence>
+              </ActivityAction>
+            </ui:ForEach.Body>
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                <x:Boolean x:Key="IsPinned">False</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+          </ui:ForEach>
+          <ui:LogMessage DisplayName="Log survey sent completion message" sap:VirtualizedContainerService.HintSize="450,164" sap2010:WorkflowViewState.IdRef="LogMessage_13" Level="Info" Message="[&quot;Reporting for Survey Sent to C-Suite is Done&quot;]" />
+        </Sequence>
+      </TryCatch.Try>
+      <TryCatch.Catches>
+        <Catch x:TypeArguments="s:Exception" sap:VirtualizedContainerService.HintSize="488,22" sap2010:WorkflowViewState.IdRef="Catch`1_1">
+          <sap:WorkflowViewStateService.ViewState>
+            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+              <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+              <x:Boolean x:Key="IsPinned">False</x:Boolean>
+            </scg:Dictionary>
+          </sap:WorkflowViewStateService.ViewState>
+          <ActivityAction x:TypeArguments="s:Exception">
+            <ActivityAction.Argument>
+              <DelegateInArgument x:TypeArguments="s:Exception" Name="exception" />
+            </ActivityAction.Argument>
+            <ui:LogMessage DisplayName="Log the exception message" sap:VirtualizedContainerService.HintSize="482,141" sap2010:WorkflowViewState.IdRef="LogMessage_7" Level="Info" Message="[&quot;Exception Occurred is &quot;+exception.Message+&quot; and its type is &quot;+exception.Source]" />
+          </ActivityAction>
+        </Catch>
+      </TryCatch.Catches>
+    </TryCatch>
+  </Sequence>
+</Activity>

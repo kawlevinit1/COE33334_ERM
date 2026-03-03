@@ -1,0 +1,520 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="ConsolidatingAllUsersData" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:isactr="http://schemas.uipath.com/workflow/integration-service-activities/isactr" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:s="clr-namespace:System;assembly=System.Private.CoreLib" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:sd="clr-namespace:System.Data;assembly=System.Data.Common" xmlns:si="clr-namespace:System.IO;assembly=System.Private.CoreLib" xmlns:this="clr-namespace:" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:uiascb="clr-namespace:UiPath.IntegrationService.Activities.SWEntities.C9CAE7FC38F_v2_sub_generateChatCompletion_Create.Bundle;assembly=C9CAE7FC38F_v2_sub_g.HmER81BWTHL12UiCK1v011Q" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <x:Members>
+    <x:Property Name="in_FilePath" Type="InArgument(x:String)" />
+    <x:Property Name="in_Config" Type="InArgument(scg:Dictionary(x:String, x:String))" />
+  </x:Members>
+  <this:ConsolidatingAllUsersData.in_FilePath>
+    <InArgument x:TypeArguments="x:String" />
+  </this:ConsolidatingAllUsersData.in_FilePath>
+  <VisualBasic.Settings>
+    <x:Null />
+  </VisualBasic.Settings>
+  <sap2010:WorkflowViewState.IdRef>ConsolidatingAllUsersData_1</sap2010:WorkflowViewState.IdRef>
+  <TextExpression.NamespacesForImplementation>
+    <sco:Collection x:TypeArguments="x:String">
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>Microsoft.VisualBasic.Activities</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Net.Mail</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>System.Windows.Markup</x:String>
+      <x:String>GlobalVariablesNamespace</x:String>
+      <x:String>GlobalConstantsNamespace</x:String>
+      <x:String>System.ComponentModel</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+      <x:String>System.Xml.Serialization</x:String>
+      <x:String>UiPath.Excel</x:String>
+      <x:String>UiPath.Platform.ResourceHandling</x:String>
+      <x:String>UiPath.IntegrationService.Activities.Runtime.Models.FilterBuilder</x:String>
+      <x:String>UiPath.IntegrationService.Activities.Runtime.Models</x:String>
+      <x:String>UiPath.IntegrationService.Activities.Runtime.Helpers.TypeDetailsCustomization</x:String>
+      <x:String>System.Reflection</x:String>
+      <x:String>UiPath.Shared.Activities.Business</x:String>
+      <x:String>UiPath.Excel.Activities</x:String>
+      <x:String>UiPath.IntegrationService.Activities.Runtime.Activities</x:String>
+      <x:String>UiPath.Platform.Activities</x:String>
+      <x:String>System.Linq.Expressions</x:String>
+      <x:String>System.Text.RegularExpressions</x:String>
+      <x:String>Newtonsoft.Json</x:String>
+      <x:String>System.Numerics</x:String>
+      <x:String>System.Activities.Runtime.Collections</x:String>
+    </sco:Collection>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <sco:Collection x:TypeArguments="AssemblyReference">
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>mscorlib</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System.Data.Common</AssemblyReference>
+      <AssemblyReference>System.Data.DataSetExtensions</AssemblyReference>
+      <AssemblyReference>System.Drawing</AssemblyReference>
+      <AssemblyReference>System.Drawing.Common</AssemblyReference>
+      <AssemblyReference>System.Drawing.Primitives</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.Net.Mail</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.EventBasedAsync</AssemblyReference>
+      <AssemblyReference>PresentationFramework</AssemblyReference>
+      <AssemblyReference>WindowsBase</AssemblyReference>
+      <AssemblyReference>System.ComponentModel</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.Primitives</AssemblyReference>
+      <AssemblyReference>System.Private.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
+      <AssemblyReference>System.Private.Xml</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities.Design</AssemblyReference>
+      <AssemblyReference>UiPath.Excel</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+      <AssemblyReference>UiPath.IntegrationService.Activities.Runtime</AssemblyReference>
+      <AssemblyReference>System.Reflection.DispatchProxy</AssemblyReference>
+      <AssemblyReference>System.Reflection.TypeExtensions</AssemblyReference>
+      <AssemblyReference>System.Reflection.Metadata</AssemblyReference>
+      <AssemblyReference>UiPath.MicrosoftOffice365.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Mail.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.GSuite.Activities</AssemblyReference>
+      <AssemblyReference>System.Memory.Data</AssemblyReference>
+      <AssemblyReference>System.Console</AssemblyReference>
+      <AssemblyReference>System.Security.Permissions</AssemblyReference>
+      <AssemblyReference>System.Configuration.ConfigurationManager</AssemblyReference>
+      <AssemblyReference>System.Memory</AssemblyReference>
+      <AssemblyReference>System.Private.Uri</AssemblyReference>
+      <AssemblyReference>NPOI.Core</AssemblyReference>
+      <AssemblyReference>System.Linq.Async</AssemblyReference>
+      <AssemblyReference>System.Collections</AssemblyReference>
+      <AssemblyReference>System.Collections.NonGeneric</AssemblyReference>
+      <AssemblyReference>System.Linq.Expressions</AssemblyReference>
+      <AssemblyReference>System.IO.FileSystem.Watcher</AssemblyReference>
+      <AssemblyReference>System.IO.Packaging</AssemblyReference>
+      <AssemblyReference>System.IO.FileSystem.AccessControl</AssemblyReference>
+      <AssemblyReference>System.IO.FileSystem.DriveInfo</AssemblyReference>
+      <AssemblyReference>System.Text.RegularExpressions</AssemblyReference>
+      <AssemblyReference>System.Data.SqlClient</AssemblyReference>
+      <AssemblyReference>Newtonsoft.Json</AssemblyReference>
+      <AssemblyReference>System.CodeDom</AssemblyReference>
+      <AssemblyReference>Microsoft.VisualBasic.Forms</AssemblyReference>
+      <AssemblyReference>Microsoft.VisualBasic.Core</AssemblyReference>
+      <AssemblyReference>System.Runtime.Numerics</AssemblyReference>
+    </sco:Collection>
+  </TextExpression.ReferencesForImplementation>
+  <Sequence DisplayName="ConsolidatingAllUsersData" sap:VirtualizedContainerService.HintSize="1853,778.04" sap2010:WorkflowViewState.IdRef="Sequence_1">
+    <Sequence.Variables>
+      <Variable x:TypeArguments="sd:DataTable" Name="dt_dtOutput" />
+      <Variable x:TypeArguments="sd:DataTable" Name="dt_FtDtoutput" />
+      <Variable x:TypeArguments="sd:DataTable" Name="dt_finalDT" />
+      <Variable x:TypeArguments="x:String" Name="jsonDT" />
+      <Variable x:TypeArguments="x:String" Name="colLetter" />
+      <Variable x:TypeArguments="x:Int32" Name="firstEmptyColumnIndex" />
+      <Variable x:TypeArguments="x:String" Name="firstEmptyColumnName" />
+      <Variable x:TypeArguments="sd:DataColumn" Name="firstEmptyColumn" />
+      <Variable x:TypeArguments="sd:DataTable" Name="dt_tempDtoutput" />
+      <Variable x:TypeArguments="x:String" Name="finaljsonDT" />
+      <Variable x:TypeArguments="x:String" Name="userName" />
+      <Variable x:TypeArguments="x:String" Name="cleanjson" />
+      <Variable x:TypeArguments="x:Int32" Name="NamecolIndex" />
+    </Sequence.Variables>
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <TryCatch DisplayName="Try Catch- Process risk survey data and write to Excel" sap:VirtualizedContainerService.HintSize="456,536" sap2010:WorkflowViewState.IdRef="TryCatch_1">
+      <TryCatch.Try>
+        <Sequence DisplayName="Process risk survey data and write to Excel" sap:VirtualizedContainerService.HintSize="536,3481" sap2010:WorkflowViewState.IdRef="Sequence_3">
+          <sap:WorkflowViewStateService.ViewState>
+            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+              <x:Boolean x:Key="IsPinned">False</x:Boolean>
+            </scg:Dictionary>
+          </sap:WorkflowViewStateService.ViewState>
+          <Assign DisplayName="Assign value to NamecolIndex variable" sap:VirtualizedContainerService.HintSize="502,114" sap2010:WorkflowViewState.IdRef="Assign_1">
+            <Assign.To>
+              <OutArgument x:TypeArguments="x:Int32">[NamecolIndex]</OutArgument>
+            </Assign.To>
+            <Assign.Value>
+              <InArgument x:TypeArguments="x:Int32">3</InArgument>
+            </Assign.Value>
+          </Assign>
+          <ui:ForEachFileX DisplayName="For Each File in Folder- Process risk registration data from Excel files" Filter="*.xlsx" Folder="[path.Combine(in_FilePath,in_Config(&quot;IndividualResponseFolderName&quot;))]" sap:VirtualizedContainerService.HintSize="502,3307" sap2010:WorkflowViewState.IdRef="ForEachFileX_1" IncludeSubDirectories="False" OrderBy="NameAscFirst" SkipFolderWithoutPermission="False">
+            <ui:ForEachFileX.Body>
+              <ActivityAction x:TypeArguments="si:FileInfo, x:Int32">
+                <ActivityAction.Argument1>
+                  <DelegateInArgument x:TypeArguments="si:FileInfo" Name="CurrentFile" />
+                </ActivityAction.Argument1>
+                <ActivityAction.Argument2>
+                  <DelegateInArgument x:TypeArguments="x:Int32" Name="CurrentIndex" />
+                </ActivityAction.Argument2>
+                <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="468,3026" sap2010:WorkflowViewState.IdRef="Sequence_2">
+                  <sap:WorkflowViewStateService.ViewState>
+                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                    </scg:Dictionary>
+                  </sap:WorkflowViewStateService.ViewState>
+                  <ui:ReadRange Range="{x:Null}" WorkbookPathResource="{x:Null}" AddHeaders="True" DataTable="[dt_dtOutput]" DisplayName="Read data from Excel sheet" sap:VirtualizedContainerService.HintSize="434,57" sap2010:WorkflowViewState.IdRef="ReadRange_1" SheetName="[in_Config(&quot;ERMActualFileRenamedSheetName&quot;).Replace(&quot;{currentYear}&quot;,Now.Year.ToString.Substring(2,2))]" WorkbookPath="[CurrentFile.FullName]">
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                        <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                  </ui:ReadRange>
+                  <ui:LogMessage DisplayName="Log a message about reading the current file" sap:VirtualizedContainerService.HintSize="434,57" sap2010:WorkflowViewState.IdRef="LogMessage_1" Level="Info" Message="[&quot;Read the current File &quot;+CurrentFile.FullName +&quot; Successfully&quot;]">
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                        <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                  </ui:LogMessage>
+                  <Assign DisplayName="Assign user name from file name" sap:VirtualizedContainerService.HintSize="434,114" sap2010:WorkflowViewState.IdRef="Assign_2">
+                    <Assign.To>
+                      <OutArgument x:TypeArguments="x:String">[userName]</OutArgument>
+                    </Assign.To>
+                    <Assign.Value>
+                      <InArgument x:TypeArguments="x:String">[System.Text.RegularExpressions.Regex.Match(CurrentFile.FullName,in_Config("CurrentC-SuiteUserRegex").Replace("{currentyear}", DateTime.Now.Year.ToString().Substring(DateTime.Now.Year.ToString().Length - 2))).Value]</InArgument>
+                    </Assign.Value>
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                        <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                  </Assign>
+                  <ui:FilterDataTable DataTable="[dt_dtOutput]" DisplayName="Filter data table" FilterRowsMode="Keep" sap:VirtualizedContainerService.HintSize="434,193" sap2010:WorkflowViewState.IdRef="FilterDataTable_1" OutputDataTable="[dt_FtDtoutput]" SelectColumnsMode="Keep">
+                    <ui:FilterDataTable.Filters>
+                      <scg:List x:TypeArguments="ui:FilterOperationArgument" Capacity="4">
+                        <ui:FilterOperationArgument Column="{x:Null}" Operand="{x:Null}" BooleanOperator="And" Operator="LT" />
+                      </scg:List>
+                    </ui:FilterDataTable.Filters>
+                    <ui:FilterDataTable.SelectColumns>
+                      <scg:List x:TypeArguments="InArgument" Capacity="4">
+                        <InArgument x:TypeArguments="x:String">["Risk Impact"]</InArgument>
+                        <InArgument x:TypeArguments="x:String">["Risk Likelihood"]</InArgument>
+                        <InArgument x:TypeArguments="x:String">["Velocity of Risk"]</InArgument>
+                      </scg:List>
+                    </ui:FilterDataTable.SelectColumns>
+                  </ui:FilterDataTable>
+                  <ui:LogMessage DisplayName="Log ERM Survey Template Data Filtered" sap:VirtualizedContainerService.HintSize="434,173" sap2010:WorkflowViewState.IdRef="LogMessage_2" Level="Info" Message="[&quot;ERM Survey Template Data Is Filtered&quot;]" />
+                  <Assign DisplayName="Serialize FtDtoutput to JSON string" sap:VirtualizedContainerService.HintSize="434,114" sap2010:WorkflowViewState.IdRef="Assign_12">
+                    <Assign.To>
+                      <OutArgument x:TypeArguments="x:String">[jsonDT]</OutArgument>
+                    </Assign.To>
+                    <Assign.Value>
+                      <InArgument x:TypeArguments="x:String">[Newtonsoft.Json.JsonConvert.SerializeObject(dt_FtDtoutput)]</InArgument>
+                    </Assign.Value>
+                  </Assign>
+                  <isactr:ConnectorActivity Configuration="H4sIAAAAAAAACu1d63LbOpJ+FZT+rDMlKbZzPak6NSXLdqz4pqNLsnvmpFIwBUmMKFLDi205lcfZH/sc82L7NQBSAEmJinOdXdfUnMjsRhPobnQ3Gg3wU+3YFd4oagd+zF1fhLVXn2p9wUNnyq88oYC1V/94X691/EUSZw8+1S74XNRe1ebBSHjyd7126EYLjy815JwgzNcgETmhu4jdwAdoMBVsIvA6HrvXgrU6TJJhQcg6hywOWBKJJhtM3YhxByhuvGQjMeaJF0cEjtFetbhx46n8c+pOpiKK2T8T7hF6cBWJ8FqMWJDE6HidTYMbcS3COuNs5I7HIhR+rIk43GdXgkXCE06MJlc8ooY+3hm5YUYDnfFHLMZbXH/SZH2825nip6ISSTJTjvG48wW6HREF6ppq3QQXBssFcSaKQzTD3/0gjC/DEbG9sbdLXJJjfMu9hPAmi7jxrLnX2N/df9bY22vsPUGbsyCYJQuS0+XVR/TXlEOUwVMS8jGednk8xZ+PJyI+tzGpPUm0NjKk9/6zFJk7gbQ+AZGPDpa6c7VXcZiIeu3IJw0ZgsuXYGvojkQK6QaRqwXdDd05D5c1kJOq04I0A19rlHxyFjhcI/+RCKDWa5d+m/vXPErpdaJzEU+DUZeH6FtM3CLA53qmhD0+6Yl/JpBMQQttkKWFADENY5uFs18QzSfG/qqNQ2rtO8sPC+FzL17+VXvF9uoEmvPbD3EwE35Ez57t7sqn/gphEYoITUWx6SIM5ouY/v6r9m7qOlNMiwn33TvJJ+gxZqDUK0/wEanfQvObuUrfxsRXFoxZL7gKYtdh3TBwRBSxVhIHc0Vlp9dtPfr7XzX5RtfHoBMpGvXa/woSxkOBqeL64yBUbbjH0LVrCDrU7WIxX9AcTkJB7Xabz9TjYPFhIcfzuWaqUSc6cUcj4afiKyjAORjsLnhIoqoWuuJTQeDd7HHB5MCqhDQGwBmGJZkFQxczB488IRkTZsqyQR+e12ukOGQbUiXNj+UgGJHaZ711o26no+bMqNjnTge2JsZspsb5rr+bghPoOQyfQmKEP8Y45AhcMsx6WE3GDg07OeYeDOlqLFdBAKXx7cG8yCu3bGUKbsOEzo+YBGfMdEgPZrYgOhc4HmRawZKxRFLct1nSGcNax9IVEPdhmJeaN7DWaPq4e9KBb/A8sutzHs3IqgvInKy8L2eNdiNnZ+dNBnJq0BaRjIDrO14ywkM9wTJed+A3AjggBw4jqktYKQF+zV2PxplS0C6BsYsgFngCHXStIUmszJeNjUYYzlJ2SjoZMaoS78tK8eYs86ea+q2J9uE4QbGXeNJNfILmj2WLcsXuRG30QU4M/aJO9C4IZ2MvuDm6JasXSRFqYEpM9o3o0+Dff4b/yXUDpkPcrxupE/mSXsjn1I33W7qzB6bZTKsyhx73JwmfiDaCkdK5nyKUGvIUmM4MbdOVJaQgTU8VTKaIojIy9iBaEYL9RkFNMjej29Y4dGecQ8T1Wur6+dgcSGs+5aHrmPC5BQ/5lQ0OLXAUUfwlTITIQrgT4RV3PyIAMHHuTJyDxJugE3LmpxhXEwtD+BPYEhPuW/Ag8nPtrV60ecw9C+5wC34nnKkJtVq/Q7xpQS1VOMTQLPDIIv1aIP4w3wyFMcGhEDMDimjXgB75E88mjvDDgPcX+Zdj+pvtozjIMUbEFuN4hHjBBCcmuCvCyG4+tgZ37Pq5949dCw73aTF2bGlPJ7QbT2zOQeKO/faJxZ3XyUdEV7GpFhOr+yfiKhQ3Bnhq8f7EhSs1oVbf22EA2tbrp1bvTxK/oLZT6/2tcC5y7J9autOBWtpw1xJPxx8FPhydjTIyUd5w6IA9Az/mFBDxt01hZiGc8js+M8Uwm1ng6RzWxYBa9uGU+z6HxhtwS0NPEbPY7w4scBJi3TZlO/iBafLRfWSiWsw8XYaT5Z0Jtlh5xgMD5llvOcMqO8FMsTqCpaDVPL7Owa9N+Dnsx4RHFCFma1PLRJ1zR0BYNo35LE9jif/PTQxLo88DfxLkNGJu8fOcNB6KasDDwjtMqGUPDsBlW1fmFhMvxMI2s741YQ4TZAxMqNX5iyC8EaRpbOcgmM3/9d+eKUzfksjlyDV1JrDG0E38j/A6BnxhKWwXLLLsxsLqR5dH09hUhoXFgy48ZjJBnCTQz5DfuVY3kbI46K1DV795vkF3YDboYY2aU4PQGnsvQfRmwy1F73vBNTd9QjTLg/NWJbIY0EcPLClG1vtb3lW+g9E/rfZw2Tm4JZ/+DbhmQi3+9m8ETWkTfp1rPXXt7t2Y8AGfu54BjS3ZD4QHaZhgS0MHU25SRtLIBCbhzO5ZbI1ruJxME9PUJdYMH85C5BhtxiSWaIbhyOwaaJnAuyvL0ydWDPTWFTHlGq3JeW07JCTrAG/0sXTyXGRJRgbq3bQxpTivBH8QIs+iMiCFBrCB778iVfawinhYev3opdfCdY/8GHkFBPViEoSuiP7xt/dlizCZRXEU1rJ0IRYsdGYwj02pfCejTwsxDrTlHbKTQUiZkzHzg5gyHkjeIEli4KZJk1BcuwK2sGLVRnnz/LKNwm6ZSEsnq36Qi8wpP0+E83jybSbuFEEkwzuurEBOPr5QT03XbGRrDWzrselNRiMSr4GZPjHXIXMkkAwU9bdpHHtnBpj+MqPgLiu+pdMtec8hxPB44MotmxSRnslHBt4fiAZJhQy07JE5toMWC7EWp3xbgX0A9hSsyMP+u87xAGlZmRxIG8iHMmFgrTLgLZHB5aFpzdXTNh4WaXd8JBX9NKV9wP0Zda/lOEGCHSGNb/DJRNfYGrlIuxViWwtD4uwifUEHGW/iC9s5vOg8KtJv9VLUFLOEbEKaj2x8Sis33NYgbUtDLmsZ81vdeuwqy1AikMGA33YspPVdkY1IrZDqRDO287Y1eFRGU/6SeEBbQ48Wcdh182fY7lNiKBIaEu/XMz4lg4xsEpHfjkppaNimfrSRS6J8clFSQw3a1HoUYkcz/I+IYe2N3R9Tf1vDQwmMzhRoE5k59NeB9mzgx7lCqWYJW/AoWsBillHpatim9qQ8yMWXmMDWEEJFLr9kLAfCm7jJHBvAeiIUGh8cpZq/dWv2dn8DAQBLSGypqQdHFZqq1jrYdcMChul5qHu1077ovjEXNQe9M0JTfnYtqXb3uKQfPTxe22RlVg4ZzXVs5L22X5xZk8PeazuFR3mGilnWbm2cZZpGXsfL6FSpuiY1Fdj8nCIOCK+BWUboRGL0FcJaOutVvN1ar+K6sfL6YKp6lzbZmaFU7bB6PelcPLIp64aqnd2s5D1RgHSchzR1lIQce79lne1LnE6KUtJnLP6E7QlK6JyZDqGUCHxUD8sWQlv5KKVS3V67ZIK0L1L8zbSPhtgEu9I+uUjmaHhI0PVtK5ULFCqUC2Red/uIHwJkx2BCECObzQFrGyC7YWZxqtzl0dB23Ot9Jqiu18+jDSYYDZU+sL5wkpAklCpjv3/xiIJs2oa+5p6U4qFFVrVMG5YSJ3O4RtkHtq4fkaGvGuex0upqCR73qiSoSWnzsGHGHPf05Fs/YzQt3zCdUjVhtTvmGI8N21nSfr0Ij3vrRagbrxNj56J/dGR3okpumuLaiI7toM2//icMWL+bG9/2MtzSaR73Kpym2r1hh6lKaIEXg6vDoyqVUKSWOWNVQmizeUrJrBfn4dF6caat184ci84W/E4J5hleQm3F6iKZEyS+2Sn9J2fLT047hyWrjpNh6ruqOqh2adSIc/pWQnWLEacEK0d8Mtw0YmztIDTtSvaR9bMXcHBiLcuAdS4yVI1ZJDb0XWzm5eW60+KjKedhCRc7F6pJ1ZCzbai8dE4H3TKyh5tVuBMKbMaOVnFLN7mCrYV1UVHUTrfbLyN7lDZQ+Gtjqi+hz673t32FHZ53opALK6A16ZyVm2LdiILUDSv2s41BLO0ZLosWyX7/oMoaKSrHLuoLEMjbiYrOQD3P5yrkVmNF5990N3Zekag2p2+6VQNQlM5XrmihJWfOmjfdc+2BUrluJNEOQphNBFXlNDJwkUgWivawA0brznID06lKJ1jUoKrlPuJNN8Mon2GKjHbaWWixCr7s4OhNtzJqP0tuxfwqSMJJPjNUiLwABxUUW0qOR+aLzjaGnLrhfV8b+A3/3q/Gj+LbsZca501eQRbnVu6qyDlFZBt/ey7zV4dFEhfihv2JKJFs2ubZd/HnxtlnEqqegxd/Vs1Bk17Hl//0UKTuJ6XUFIZG2EzsHPtsmEWydFAvaksIpliXY4WzmaaeDSjmGVNtcAk9haERisS6tG25WFACjlwtbcAxWfLb6CYwDNIGF8l2TzSuRNWYZVJON5dZG5t1d8Jfo2/dgYaXq1tGZRuN626TMe0jyT1lVEnm8EqKf7a2IyfLQra1mqe9FNHEKyG9wP4sQ5raXPj16e8C0qZlqdW6ajWjyG3D7KP+Nsy+cZH5XdO71slbM59xUtW3AXdv4AbKQ5TBu/IQRTfKRNMWoe4wAqdWr/14gP+YPBq8S3EN1BKK6aKkyJnBu/ULlmHztLmFrRqeVtkqSShjhTYqWUR4cVIWcQ5P0wbrDIxNtehpLzoXl49KKW5wtpKoDuahMwu+BCnsmdKZn4y2RVQhp7hlFPvNbXV+WKnzktoWMulXywSEkASSA16vH8P+8HSThoAILYCu3REKzlccWxModHKpoWF/1Thtuz4VqseeTNgRHS1xxFwu3rBt5tAW2VGrRI0I3cBWyGsGstm/D/sl/t0q4OhE0s/05VmwdDP+oarjoaD+F6/qcAJ/rFY0gykI0ymxspIOtsJjkYMgorSsY47AcI6tszyyPB0lT0TCZyOBrg4lyWMq4yXjkTz0QrGiLN8YyfMpq+qNLNFmVm/sYWjyhBkQRgGSBqpH5oGV3eaLZw/nVe5zXgUuKPBHDydWvsUEMw5JFiZWfxnFYq6PoZTOqMjEkMVRAepKbunMSkY2Pc1yryOJe8UzqqtTnFPhLcYJqglgcKKYqhbvfbzPPpxr8CcOFqcFxgyCBZsVGNJKdyquRHwjsFLbk0bj6S4KwwbpWW51PFMjZie81U+EG3SwQh2N0wfJYZSIoU3rACRIrtjmguOTggF6YhggYDyhdKbNSBDZ/Xbn5cwD8197WK42EWSqG/vN3cbYQ9l2Y3d3D3Qh4WkYLFyn6Xg8GYnGk8azBjI6vojpMPnT3ef7u43rvVe7tfsctVszgvt4uPIj7vTwadBQQ0N3G7svGnsva9/Vvj2I5SvFskWAQvPzNeoB5QHcgq1oa4s4MTEsu6Ha2if+MkOK2e76DrIi0ergLFkV1LpgnejkTtFKS+NGbCzk8XWqQQ1uInlCXBoOmGUsxuk1CxSlxrRfldWVecEEmyFEe+YHN4j0JnSuV58nXp0NHmcXStQ1XTqKGGbLUPxxGTp0aQWsFzzCQeLMRMxuYORg4QInobVOpG6UuCIrmSw8VJfTdRSh/g3TLuuyRojJnBj7EXTQkWpVY9Rryks0KpzG04LTQCaX5nVWUWs9J3Fm6ZhbuBKqnHT9kbi1QFQQhoFGyDs7Ire++uZnyYkBBV2iHhTdjuOIBThKwOix29MdpLgVspCHR/WlI5KpaR0y2AidC7RelmtfHdoRqxZU1oxWlEIHg6gpCZSPUUXalK9m2Yun9Gb2bBd70VAhiDCYQ+YkYc+do4Bm58nu+cEjJB6SBS3d8VxdxhC9Yt3D4zp707+8qLN2/22dHV62+3U2+M+BIXHNGVPe3zCOLpnPX+3ObMW5j2/a3Kt7uaicotfVVCjrXHYnxC/Htktdp//Lsu4e2vaz1OcnaMjPFPmXDPc73ZbwYGoeTM2DqXkwNTlT83XXR42RIRXhqVgWgkcrKj+WaNhciaeFgNJCVPRkQEinXOmGIXk5E0wkRY/pMkVHkXRvXUVs/nztXW/qVcXL3tRg0qve8ljUWPmOxPOWf8ikLbbVt73vbbMJ/1mhT84X/UKxj+2hv23o8yPY9hMi7a1Z9s3CqB+oPj9WQ36ayL9gmPeMFh9MzYOpeTA1D6bmC03NuttmqyNF7Gx1S3e2FtU7W7syT7ynN7bgCK19LXVlJKwtXUxKP1HQNArmlGW297F2my+bFRvpL7bZSJeXQT7sYz3sYz1sL953H0uGT7IS1DYIHZ0Msw0CAfW15nr/KVsRlu0nVCwJX65dEkqqorgk1Nevp2tCjfb3bPH7+6fs5+fiStH/JmvDqvDVXIl/9crmb/eKbNd0oXIVc8+1yQ8Y8a+26r1nsC97851YeemntIaLEdVcr13ClLP4Qa8f9Hobj7H6FkDBaZzzW1loqcBMnUstrcjUiDq8JF+impAj0QVQ6eXiq9IxHXZKVEWcWi4xOVOXs/AS+pgAHb7JLpTHPIFtf2xUoKFwgba1xa0j1IY2u5aHd/X3AOS+NB7LnXPwAuXkMQrbr+jDCnQFM11rTkDVCE/oSnQZ9tLV56rT6ksc6TBVX6OA9uaBL2sgogCuNAzQyfTufj0GY3iV1V6/2dVez5+uq4QrlhZ9SS3c6sMIxYWDDStIWjEpLQVE5YD+/skY1bRU3RGyiNP9hZRgXpHKPppyoqrkJJWIzQUnHTE+l4IKhZjP6G8q53WjGVYaA1S37DZ/k3yVz/VrpSosYJdBSZYspgoR0Y37IyxudmBJkdtG9QyUgIcTyC/r3qO0GoWudIunkPiN8LzGSIxRRiOLWOS7xC0GBnIRlkZaX5VCe6uKCHUAwVX3yNE3AeorbdXfhVEjpgUV0LR+XCSOJ6DffeqR5qyq1JBFGnRzv+KTvdja27zS2t/dZqW1+z30qvDBkWLhS4rBDAw7IrUXqFQ7KIWJf5tMdRSC1/ojibh3WK+Km9TiZF/HAYvdEPLTecWsc6kdkvsdUI8xh7xGQtZmpfsiUh3lFSEz4bnTIJAlNqFYQPEkAl2LDihqmVDqeQUGzXMr4oqZvr9XOtN/gJCUzlyOUeZDnS2ISAsAMzxcYdhft0A0RofA1Mz18/jagoYCEx8zqcrm7e9XcuLJtyxw/Tm79f8Gwdh3CLf/b1ZePMiy8g7X3NejCkamqxF+gBu4ST9PNBWouF3AgoelHkBX5272ADH3ZoxfoUhXvwtF7PlcaJW9e/LTLH9JTfMqhp4GriM2xfgrQ+8Um5lxfhr/6oMhVLRqHY8wQsg0JFeZZhlw2T4lXUbQmRMZHU4QrVPJqwrxplKJJEB5HxItT1/mBBFKXyHgOP26lo8FQuqg+A2dPpHdIOIgRUsBGSus6eXaOKxc0E8rBb33fQQtv3D2PbcExkI+VbIhLqKzdEYcZvcLefTsS3n0Kx2j+MJTCD/1IMu3OInzb3K65f+hWKoccgSTUDAIfTyEyZOrouJif7iQJ9QyhEgf/aD53+rqj8cR3exTqbTISkL9LUAyDcrypwsB5W6zQwi6Ek2tpsye2BbERzVYxTGR/effw4jeNhJU68XThhs1ohitnEYsPIE92HDZQBkfnzfSj79qZbC5SzolMyMpNHfYw4Aqj5kSLxlsvu8ngtPIt9kdNocRwrW7c5EfR3EN2FOIbJAiosAwRbS/Uboe8avHALW+lIehil/1JU0qdJqRg7NPW5bGMQMFqKhtTL/Kupq7KtW0ysKrv9uJfN2672yqEWzSM/X5R92pfPpVfhlyzUjSqITSEjKcpgmT++CmnrPyQskgpksv1McQGHJWCJOQvpRHt0DBo+8bqUyY/iClfDRVVZpVB7Ve/ECGvXHjD9f7r16lom4jfFsFsiUxLgIPZGtfaytV8gXT1eCGLm1FNulS/YlC1lfINPWEdZGN67+TF2fTz/Zv7dbRi+P2k5fH6NOHKLn6UN6tD23KWYrmARaqnmhug1tnZdSbJ/Oj3su9g3eDk7O9/aHbPt273t3b+6PO3tKRrsD/HQET/Q/NYUORe/3dFwndlF7X9yQiyTAg8/w7mdZateC2lBBNZIhGYhdkll+ot12yqHhLP9WmnNBSOFxD6RdWaSIXTmQyp9gsr7Ubt4o/f3c1pt3qjk+H3B2RGTwAP9W0+NBWChBNMT4fW+iBTAu9qmk7rv/hbjiio+upI0k3JHW36vb++8b5chLHC2WCaWWONRO5SxoLrallUJc5uVerTmWfPqeeclSaj4ytfRrR5/T5QRjcYPHVwX6Afq4TQBiX/tZ2lzszPhEmD/ZzTEhv0ZEzlGZzq8NWk9LENKk8f9mk8E8xYwvDsD3XLuXehnqPmrAFVl72B0Zxw/U+Pm++hthZ+jlR+QXIOm28dfFnHwKgjD5WQCc8OsBb6PMeaO1PiMVaRcl3HHiBM5PM/Py/jtPd9DV/AAA=" ConnectionId="5cab6ed2-b208-4714-a69b-ef9cae7fc38f" DisplayName="Transform JSON risk data" sap:VirtualizedContainerService.HintSize="434,419" sap2010:WorkflowViewState.IdRef="ConnectorActivity_1" UiPathActivityTypeId="aba52a00-4c05-318d-8f99-5ad924b2f277">
+                    <isactr:ConnectorActivity.FieldObjects>
+                      <isactr:FieldObject Name="modelName" Type="FieldArgument">
+                        <isactr:FieldObject.Value>
+                          <InArgument x:TypeArguments="x:String">gpt-4o-2024-11-20</InArgument>
+                        </isactr:FieldObject.Value>
+                      </isactr:FieldObject>
+                      <isactr:FieldObject Name="prompt" Type="FieldArgument">
+                        <isactr:FieldObject.Value>
+                          <InArgument x:TypeArguments="x:String" xml:space="preserve">["You are given a JSON input named "+jsonDT+". 
+It contains multiple rows, each having the keys 'Risk Impact', 'Risk Likelihood', and 'Velocity of Risk'. 
+
+Apply the following transformations:
+- From 'Risk Impact' → extract the first integer value before the dash (-).
+- From 'Risk Likelihood' → extract the first integer value before the dash (-).
+- For 'Velocity of Risk':
+     • If it includes 'Increases Risk Score by 50%', set value a = 1.50
+    • If it includes 'Increases Risk Score by 25%', set value = 1.25
+    • If it includes 'Reduces Risk Score by 25%', set value = 0.75
+    • If it includes 'Doesn't modify Risk Score', set value = 1.0
+	• If it includes 'Reduces Risk Score by 50%', set value = 0.50
+
+Return only the final cleaned JSON array of objects as "+finaljsonDT]</InArgument>
+                        </isactr:FieldObject.Value>
+                      </isactr:FieldObject>
+                      <isactr:FieldObject Name="isPIIEnabled" Type="FieldArgument">
+                        <isactr:FieldObject.Value>
+                          <InArgument x:TypeArguments="x:Boolean">False</InArgument>
+                        </isactr:FieldObject.Value>
+                      </isactr:FieldObject>
+                      <isactr:FieldObject Name="isFilterPIIEnabled" Type="FieldArgument" />
+                      <isactr:FieldObject Name="languageCode" Type="FieldArgument" />
+                      <isactr:FieldObject Name="piiEntityCategories_array" Type="FieldArgument" />
+                      <isactr:FieldObject Name="confidenceThreshold" Type="FieldArgument" />
+                      <isactr:FieldObject Name="topK" Type="FieldArgument">
+                        <isactr:FieldObject.Value>
+                          <InArgument x:TypeArguments="x:Int32" />
+                        </isactr:FieldObject.Value>
+                      </isactr:FieldObject>
+                      <isactr:FieldObject Name="contextGrounding" Type="FieldArgument">
+                        <isactr:FieldObject.Value>
+                          <InArgument x:TypeArguments="x:String">None</InArgument>
+                        </isactr:FieldObject.Value>
+                      </isactr:FieldObject>
+                      <isactr:FieldObject Name="_file" Type="FieldArgument" />
+                      <isactr:FieldObject Name="folderKey" Type="FieldArgument" />
+                      <isactr:FieldObject Name="topP" Type="FieldArgument">
+                        <isactr:FieldObject.Value>
+                          <InArgument x:TypeArguments="x:Double" />
+                        </isactr:FieldObject.Value>
+                      </isactr:FieldObject>
+                      <isactr:FieldObject Name="indexID" Type="FieldArgument" />
+                      <isactr:FieldObject Name="numberOfResults" Type="FieldArgument" />
+                      <isactr:FieldObject Name="top_p" Type="FieldArgument">
+                        <isactr:FieldObject.Value>
+                          <InArgument x:TypeArguments="x:Int64">1</InArgument>
+                        </isactr:FieldObject.Value>
+                      </isactr:FieldObject>
+                      <isactr:FieldObject Name="instruction" Type="FieldArgument">
+                        <isactr:FieldObject.Value>
+                          <InArgument x:TypeArguments="x:String" xml:space="preserve">["You are a data transformation assistant. 
+Your task Is To process JSON-formatted data that is "+jsonDT+" that represents a table With three columns: 'Risk Impact', 'Risk Likelihood', And 'Velocity Of Risk'.
+
+You must:
+1. Extract only the first Integer From the 'Risk Impact' And 'Risk Likelihood' values (the number before the dash).
+2. Convert the 'Velocity Of Risk' text description Into a Double datatype risk multiplier As follows:
+    -If it includes 'Increases Risk Score by 50%', set value = 1.50
+   - If the text contains 'Increases Risk Score By 25%' → output 1.25
+   - If the text contains 'Reduces Risk Score By 25%' → output 0.75
+   - If the text contains 'Doesn't modify Risk Score' → output 1.0
+   - If it includes 'Reduces Risk Score by 50%', set value = 0.50
+
+Your output must:
+- Be valid JSON.
+- Contain an array Of objects, Each With the same three properties:
+  'Risk Impact', 'Risk Likelihood', 'Velocity of Risk'.
+- Contain only cleaned numeric values (integers) As per the rules above.
+- No explanations, no additional text — output pure JSON only into the output variable"+finaljsonDT]</InArgument>
+                        </isactr:FieldObject.Value>
+                      </isactr:FieldObject>
+                      <isactr:FieldObject Name="max_tokens" Type="FieldArgument">
+                        <isactr:FieldObject.Value>
+                          <InArgument x:TypeArguments="x:Int64">700</InArgument>
+                        </isactr:FieldObject.Value>
+                      </isactr:FieldObject>
+                      <isactr:FieldObject Name="temperature" Type="FieldArgument">
+                        <isactr:FieldObject.Value>
+                          <InArgument x:TypeArguments="x:Double">0</InArgument>
+                        </isactr:FieldObject.Value>
+                      </isactr:FieldObject>
+                      <isactr:FieldObject Name="frequency_penalty" Type="FieldArgument">
+                        <isactr:FieldObject.Value>
+                          <InArgument x:TypeArguments="x:Int64">0</InArgument>
+                        </isactr:FieldObject.Value>
+                      </isactr:FieldObject>
+                      <isactr:FieldObject Name="presence_penalty" Type="FieldArgument">
+                        <isactr:FieldObject.Value>
+                          <InArgument x:TypeArguments="x:Int64">0</InArgument>
+                        </isactr:FieldObject.Value>
+                      </isactr:FieldObject>
+                      <isactr:FieldObject Name="n" Type="FieldArgument">
+                        <isactr:FieldObject.Value>
+                          <InArgument x:TypeArguments="x:Int64">1</InArgument>
+                        </isactr:FieldObject.Value>
+                      </isactr:FieldObject>
+                      <isactr:FieldObject Name="_stop" Type="FieldArgument">
+                        <isactr:FieldObject.Value>
+                          <InArgument x:TypeArguments="x:String" />
+                        </isactr:FieldObject.Value>
+                      </isactr:FieldObject>
+                      <isactr:FieldObject Name="out_text" Type="FieldArgument">
+                        <isactr:FieldObject.Value>
+                          <OutArgument x:TypeArguments="x:String">[finaljsonDT]</OutArgument>
+                        </isactr:FieldObject.Value>
+                      </isactr:FieldObject>
+                      <isactr:FieldObject Name="out_maskedText" Type="FieldArgument">
+                        <isactr:FieldObject.Value>
+                          <OutArgument x:TypeArguments="x:String" />
+                        </isactr:FieldObject.Value>
+                      </isactr:FieldObject>
+                      <isactr:FieldObject Name="Jit_v2_sub_generateChatCompletion" Type="FieldArgument">
+                        <isactr:FieldObject.Value>
+                          <OutArgument x:TypeArguments="uiascb:v2_sub_generateChatCompletion_Create" />
+                        </isactr:FieldObject.Value>
+                      </isactr:FieldObject>
+                      <isactr:FieldObject Name="out_contextGroundingCitationsString" Type="FieldArgument">
+                        <isactr:FieldObject.Value>
+                          <OutArgument x:TypeArguments="x:String" />
+                        </isactr:FieldObject.Value>
+                      </isactr:FieldObject>
+                    </isactr:ConnectorActivity.FieldObjects>
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                        <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                  </isactr:ConnectorActivity>
+                  <Assign DisplayName="Assign value to cleanjson variable" sap:VirtualizedContainerService.HintSize="434,114" sap2010:WorkflowViewState.IdRef="Assign_4">
+                    <Assign.To>
+                      <OutArgument x:TypeArguments="x:String">[cleanjson]</OutArgument>
+                    </Assign.To>
+                    <Assign.Value>
+                      <InArgument x:TypeArguments="x:String">[finaljsonDT.Replace("```json", "").Replace("```", "").Trim]</InArgument>
+                    </Assign.Value>
+                  </Assign>
+                  <Assign DisplayName="Deserialize JSON to DataTable" sap:VirtualizedContainerService.HintSize="434,114" sap2010:WorkflowViewState.IdRef="Assign_5">
+                    <Assign.To>
+                      <OutArgument x:TypeArguments="sd:DataTable">[dt_finalDT]</OutArgument>
+                    </Assign.To>
+                    <Assign.Value>
+                      <InArgument x:TypeArguments="sd:DataTable">[Newtonsoft.Json.JsonConvert.DeserializeObject(Of System.Data.DataTable)(cleanjson)]</InArgument>
+                    </Assign.Value>
+                  </Assign>
+                  <ui:WriteCell WorkbookPathResource="{x:Null}" Cell="[UiPath.Excel.Helpers.ExcelUtilities.ConvertColumnIndexToColumnLetter(NamecolIndex) + &quot;1&quot;]" DisplayName="Write user name to Excel cell" sap:VirtualizedContainerService.HintSize="434,148" sap2010:WorkflowViewState.IdRef="WriteCell_1" SheetName="[in_Config(&quot;AggregatedActualFileSheetName&quot;)]" Text="[userName]" WorkbookPath="[path.Combine(in_FilePath,in_Config(&quot;AggregatedActualFileName&quot;).Replace(&quot;{currentYear}&quot;,Now.Year.ToString.Substring(2,2)))]" />
+                  <ui:LogMessage DisplayName="Log username writing in excel sheet is done" sap:VirtualizedContainerService.HintSize="434,173" sap2010:WorkflowViewState.IdRef="LogMessage_4" Level="Info" Message="[&quot;Writing the Username in Excel Sheet Done&quot;]" />
+                  <Assign DisplayName="Increment NamecolIndex by one" sap:VirtualizedContainerService.HintSize="434,114" sap2010:WorkflowViewState.IdRef="Assign_6">
+                    <Assign.To>
+                      <OutArgument x:TypeArguments="x:Int32">[NamecolIndex]</OutArgument>
+                    </Assign.To>
+                    <Assign.Value>
+                      <InArgument x:TypeArguments="x:Int32">[NamecolIndex +3]</InArgument>
+                    </Assign.Value>
+                  </Assign>
+                  <ui:ReadRange Range="{x:Null}" WorkbookPathResource="{x:Null}" AddHeaders="True" DataTable="[dt_tempDtoutput]" DisplayName="Read data range from Excel workbook" sap:VirtualizedContainerService.HintSize="434,120" sap2010:WorkflowViewState.IdRef="ReadRange_2" SheetName="[in_Config(&quot;AggregatedActualFileSheetName&quot;)]" WorkbookPath="[path.Combine(in_FilePath,in_Config(&quot;AggregatedActualFileName&quot;).Replace(&quot;{currentYear}&quot;,Now.Year.ToString.Substring(2,2)))]" />
+                  <Assign DisplayName="Assign the first empty column" sap:VirtualizedContainerService.HintSize="434,115" sap2010:WorkflowViewState.IdRef="Assign_7">
+                    <Assign.To>
+                      <OutArgument x:TypeArguments="sd:DataColumn">[firstEmptyColumn]</OutArgument>
+                    </Assign.To>
+                    <Assign.Value>
+                      <InArgument x:TypeArguments="sd:DataColumn" xml:space="preserve">[dt_tempDtoutput.Columns.Cast(Of DataColumn)() _
+    .FirstOrDefault(Function(c) String.IsNullOrWhiteSpace(dt_tempDtoutput.Rows(2)(c.ColumnName).ToString.Trim))]</InArgument>
+                    </Assign.Value>
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                        <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                  </Assign>
+                  <Assign DisplayName="Assign first empty column name" sap:VirtualizedContainerService.HintSize="434,114" sap2010:WorkflowViewState.IdRef="Assign_8">
+                    <Assign.To>
+                      <OutArgument x:TypeArguments="x:String">[firstEmptyColumnName]</OutArgument>
+                    </Assign.To>
+                    <Assign.Value>
+                      <InArgument x:TypeArguments="x:String">[firstEmptyColumn.ColumnName]</InArgument>
+                    </Assign.Value>
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                        <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                  </Assign>
+                  <ui:LogMessage DisplayName="Log the first empty column name" sap:VirtualizedContainerService.HintSize="434,173" sap2010:WorkflowViewState.IdRef="LogMessage_5" Level="Info" Message="[firstEmptyColumnName]">
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                        <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                  </ui:LogMessage>
+                  <Assign DisplayName="Assign the index of the first empty column" sap:VirtualizedContainerService.HintSize="434,114" sap2010:WorkflowViewState.IdRef="Assign_9">
+                    <Assign.To>
+                      <OutArgument x:TypeArguments="x:Int32">[firstEmptyColumnIndex]</OutArgument>
+                    </Assign.To>
+                    <Assign.Value>
+                      <InArgument x:TypeArguments="x:Int32">[dt_tempDtoutput.Columns.IndexOf(firstEmptyColumn)]</InArgument>
+                    </Assign.Value>
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                        <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                  </Assign>
+                  <ui:LogMessage DisplayName="Log the first empty column index" sap:VirtualizedContainerService.HintSize="434,57" sap2010:WorkflowViewState.IdRef="LogMessage_6" Level="Info" Message="[firstEmptyColumnIndex]">
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                        <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                  </ui:LogMessage>
+                  <Assign DisplayName="Assign the column letter based on index" sap:VirtualizedContainerService.HintSize="434,114" sap2010:WorkflowViewState.IdRef="Assign_10">
+                    <Assign.To>
+                      <OutArgument x:TypeArguments="x:String">[colLetter]</OutArgument>
+                    </Assign.To>
+                    <Assign.Value>
+                      <InArgument x:TypeArguments="x:String">[UiPath.Excel.Helpers.ExcelUtilities.ConvertColumnIndexToColumnLetter(firstEmptyColumnIndex + 1)]</InArgument>
+                    </Assign.Value>
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                        <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                  </Assign>
+                  <ui:LogMessage DisplayName="Log the value of the variable colLetter" sap:VirtualizedContainerService.HintSize="434,57" sap2010:WorkflowViewState.IdRef="LogMessage_7" Level="Info" Message="[colLetter]">
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                        <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                  </ui:LogMessage>
+                  <ui:WriteRange WorkbookPathResource="{x:Null}" AddHeaders="False" DataTable="[dt_finalDT]" DisplayName="Write data table to Excel range" sap:VirtualizedContainerService.HintSize="434,148" sap2010:WorkflowViewState.IdRef="WriteRange_1" SheetName="[in_Config(&quot;AggregatedActualFileSheetName&quot;)]" StartingCell="[colLetter+&quot;3&quot;]" WorkbookPath="[path.Combine(in_FilePath,in_Config(&quot;AggregatedActualFileName&quot;).Replace(&quot;{currentYear}&quot;,Now.Year.ToString.Substring(2,2)))]" />
+                  <ui:LogMessage DisplayName="Log success message after writing results to Excel" sap:VirtualizedContainerService.HintSize="434,164" sap2010:WorkflowViewState.IdRef="LogMessage_3" Level="Info" Message="[&quot;Aggregated And Summarized results of &quot;+userName+&quot; are written into Excel Successfully&quot;]" />
+                </Sequence>
+              </ActivityAction>
+            </ui:ForEachFileX.Body>
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                <x:Boolean x:Key="IsPinned">False</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+          </ui:ForEachFileX>
+        </Sequence>
+      </TryCatch.Try>
+      <TryCatch.Catches>
+        <Catch x:TypeArguments="s:Exception" sap:VirtualizedContainerService.HintSize="422,351" sap2010:WorkflowViewState.IdRef="Catch`1_1">
+          <sap:WorkflowViewStateService.ViewState>
+            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+              <x:Boolean x:Key="IsPinned">False</x:Boolean>
+            </scg:Dictionary>
+          </sap:WorkflowViewStateService.ViewState>
+          <ActivityAction x:TypeArguments="s:Exception">
+            <ActivityAction.Argument>
+              <DelegateInArgument x:TypeArguments="s:Exception" Name="exception" />
+            </ActivityAction.Argument>
+            <Sequence sap:VirtualizedContainerService.HintSize="416,281" sap2010:WorkflowViewState.IdRef="Sequence_7">
+              <sap:WorkflowViewStateService.ViewState>
+                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                </scg:Dictionary>
+              </sap:WorkflowViewStateService.ViewState>
+              <ui:LogMessage DisplayName="Log the exception message" sap:VirtualizedContainerService.HintSize="382,173" sap2010:WorkflowViewState.IdRef="LogMessage_8" Level="Info" Message="[&quot;Exception Occurred is &quot;+exception.Message+&quot; and its Source is &quot;+exception.Source]" />
+              <Rethrow DisplayName="Rethrow the current exception." sap:VirtualizedContainerService.HintSize="382,48" sap2010:WorkflowViewState.IdRef="Rethrow_1" />
+            </Sequence>
+          </ActivityAction>
+        </Catch>
+      </TryCatch.Catches>
+    </TryCatch>
+  </Sequence>
+</Activity>
